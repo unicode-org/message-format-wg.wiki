@@ -8,7 +8,7 @@ The Message Format Working Group (MFWG) is tasked with developing an industry st
 
 ## Joining
 
-We are open to professionals in the i18n/l10n industry to participate in our working group!  To join:
+We are open to professionals in the I18N/L10N industry to participate in our working group!  To join:
 
 1. Apply to join our [mailing list](https://groups.google.com/a/chromium.org/forum/#!forum/message-format-wg)
 2. Watch this repository (use the "Watch" button in the upper right corner)
@@ -20,7 +20,7 @@ We are open to professionals in the i18n/l10n industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet bi-weekly 
 (every two weeks) on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20230724T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20230807T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-07-24 USA
 * 2023-07-10 ECH, CMD
 * 2023-07-03 STA
 * 2023-06-19 TIM
@@ -48,11 +49,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-https://docs.google.com/document/d/13JVPTuhs_SJXWcsSpjFWNIVk3o-T1DQI30RX0qyeK5k/edit
+**2023-08-07** https://docs.google.com/document/d/1zCprycDdsQHHNr5X-14qS9cK2L44A8bO-qq3lYtGxj8/edit
 
 ## NOTE WELL
 
-The next call will be Monday 24 July 2023. 
+The next call will be Monday 7 August 2023. 
 
 ***This is a regularly scheduled session***
 
@@ -73,9 +74,7 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ### Topic: Action Item Review
 
-* [ ] MIH: propose text and proposed XML for default registry
 * [ ] APP: provide pro/con comparison for immutability/namespacing discussion
-* [ ] APP: provide EAO feedback on text for data model
 
 
 ## Topic: Active PR review
