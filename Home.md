@@ -109,8 +109,8 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 * https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 83 open (was 73 last time).
-* 17 are `resolved-candidate` and proposed for close.
+Currently we have 72 open (was 83 last time).
+* 3 are `resolved-candidate` and proposed for close.
 * 5 are `Agenda+` and proposed for discussion.
 
 
