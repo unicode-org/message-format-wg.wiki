@@ -87,19 +87,21 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
+| #448 | Exploration: sigils in expressions | Merge (so we can discuss) |
+| #447 | Bringing the spec description in sync with the abnf | Refactor |
+| #444 | Clarify that Reserved may also represent private-use in data model | Discuss |
+| #443 | Drop the Literal quoted flag from the data model | Merge |
+| #441 | Refactor spec | Merge |
+| #440 | Do not use variable rule within declaration | Discuss |
+| #439 | Add JSON Schema & XML DTD definitions of message data model | Merge |
+| #438 | Add details to "Missing Selector Annotation error" | Discuss |
+| #435 | (registry.dtd) Rename pattern to validationRule | Discuss |
+| #434 | Fix registry.dtd to not use alternatives in function, formatSignature, matchSignature | Merge |
+| #432 | Simplify MatchSelectorKeys() arguments | Merge |
+| #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Discuss |
 | #412 | Replace (literal / variable) with operand in definition of option | Discuss |
 | #402 | Require variable names to be globally unique | Discuss |
 | #399 | Add negative-start rule | Merge (but see discussion) |
-| #398 #397 | (two proposals for changing the open/close sigils) | Discuss |
-| #393 | Add interchange data model | Merge |
-| #432 | Simplify MatchSelectorKeys() arguments | Merge |
-| #431 | Add “Missing Selector annotation” error | Merge |
-| #429 | Refactoring sped.md (speculative) | Discuss (see also #419) |
-| #421 | Implement `private-use` separately from `reserved` | Merge |
-| #420 | First draft of some registry functions | Discuss |
-| #419 | Styling and structural changes to spec.md | Merge |
-| #415 | Fix reserved-body to use quoted rather than literal | Merge |
-| #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Discuss |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
@@ -116,35 +118,8 @@ Currently we have 83 open (was 73 last time).
 |-------|--------|-------------|----------------|
 | (#272)[https://github.com/unicode-org/message-format-wg/issues/272] | blocker-candidate | decide on formatting to something other than text | discuss (important!) |
 
-## Topic: Summary of ad-hoc of 2023-07-21
 
-A small group (@mihnita, @stasm, @eemeli, @macchiato, @aphillips) met on Friday to discuss #425, primarily the problem of "default" selectors. Let's discuss the results of that call.
-
-## Topic: Discuss whether to refactor spec.md
-
-See #429
-
-## Topic: Open/Close function syntax, naming, and immutability.
-
-We have multiple proposals for open/close function markup, including the current scheme (`+function`/`-function`). Let's resolve how to support open/close functionality. These proposal partly exist to address the problem of negative literals, given our use of `-function` currently. 
-
-We have also been discussing whether `let` statements should be immutable. If they are immutable, there is a proposal that they use a different sigil from `$` or that they use a two-character sigil (such as `$$localVar`). Note that separating the sigil allows for static analysis of local variables as called out by #403. This can be a separate concern from whether they are immutable.
-
-| PR   | Description |
-|------|-------------|
-| #398 | Use `\\open` and `/close` |
-| #397 | Use `::open` and `:/close` |
-| #399 | Keep `+` and `-`, allow negative literals |
-
-Proposals:
-
-[ ] Make local variables use a different sigil
-    [ ] If yes, use one character or two? Which character(s)?
-[ ] Make local variables immutable
-[ ] Change open and close sigils to avoid `-`?
-    [ ] If yes, what sigils or sequences to use?
-[ ] Should `name`, etc. use `Nmtoken` or some other rules?
-
+## Topic: Sigils, mutability, and namespacing
 
 ## Topic: AOB?
 
