@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20230807T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20230814T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -50,7 +50,7 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-08-07** https://docs.google.com/document/d/1zCprycDdsQHHNr5X-14qS9cK2L44A8bO-qq3lYtGxj8/edit
+**2023-08-14** https://docs.google.com/document/d/1jbtfnlk7W0egNoFA4UCDJEoBcy2aFNFqw95lQ6LrSyI/edit
 
 ## NOTE WELL
 
@@ -88,21 +88,16 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
-| #448 | Exploration: sigils in expressions | Merge (so we can discuss) |
-| #447 | Bringing the spec description in sync with the abnf | Refactor |
-| #444 | Clarify that Reserved may also represent private-use in data model | Discuss |
-| #443 | Drop the Literal quoted flag from the data model | Merge |
-| #441 | Refactor spec | Merge |
+| #448 | Exploration: sigils in expressions | Explore |
+| #447 | Bringing the spec description in sync with the abnf | Pending |
 | #440 | Do not use variable rule within declaration | Discuss |
-| #439 | Add JSON Schema & XML DTD definitions of message data model | Merge |
 | #438 | Add details to "Missing Selector Annotation error" | Discuss |
 | #435 | (registry.dtd) Rename pattern to validationRule | Discuss |
-| #434 | Fix registry.dtd to not use alternatives in function, formatSignature, matchSignature | Merge |
 | #432 | Simplify MatchSelectorKeys() arguments | Merge |
 | #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Discuss |
 | #412 | Replace (literal / variable) with operand in definition of option | Discuss |
-| #402 | Require variable names to be globally unique | Discuss |
-| #399 | Add negative-start rule | Merge (but see discussion) |
+| #402 | Require variable names to be globally unique | Blocked |
+| #399 | Add negative-start rule | Blocked |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
@@ -110,14 +105,28 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 * https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 72 open (was 83 last time).
-* 3 are `resolved-candidate` and proposed for close.
-* 5 are `Agenda+` and proposed for discussion.
+Currently we have 70 open (was 72 last time).
+* 0 are `resolved-candidate` and proposed for close.
+* 6 are `Agenda+` and proposed for discussion.
 
 
 | Issue | Status | Description | Chair's Recommendation |
 |-------|--------|-------------|----------------|
+| #446 | Agenda+ | Reconsider using `text` for `private-use` and `reserved` | Discuss |
+| #426 | Agenda+ | How to express expression locale? | Discuss |
+| #425 | Agenda+ | Selection method expectations | See below |
+| #376 | Agenda+ | Allow constraints on arguments | Discuss |
+| #375 | Agenda+ | What's left to discuss on markup? | See below |
+| #361 | Agenda+ | What does "backward-compatible with MF1" really mean? | Assign for documentation (not for spec) |
 | (#272)[https://github.com/unicode-org/message-format-wg/issues/272] | blocker-candidate | decide on formatting to something other than text | discuss (important!) |
+
+_Synopsis of #425_: This has a really long thread. There is a subsidiary issue (#433) about what we name the default selector (`:string`, `:select`, or `:equals`). A key issue in this thread is whether formatters can also be selectors and, if so, what the default selector is for a given function (e.g. is the default for `:number` the equivalent of `:plural`). We previously settled that selectors **_MUST_** have an annotation.
+
+_Recommendation_: Suggest closing this issue in favor of tasks to build the list of default registry functions, including information about which formatters are also selectors (see my comment in the issue for details).
+
+_Synopsis of #375_: This is a list of tasks that remain on "markup" (open/close) support. The only open issue in this set of tasks is #262 ("Do markup elements map to registered functions?"). The fascile answer is "yes", but we are engaged in discussions of open/close syntax which might bring changes here. 
+
+_Recommendation_: I think we should actually close both issues. Changes from our discussion of open/close can result in new, targeted issues.
 
 
 ## Topic: Sigils, mutability, and namespacing
