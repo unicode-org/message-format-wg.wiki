@@ -50,11 +50,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-08-14** https://docs.google.com/document/d/1jbtfnlk7W0egNoFA4UCDJEoBcy2aFNFqw95lQ6LrSyI/edit
+**2023-08-21** https://docs.google.com/document/d/1W5x_n--8PV9AAb5CTXwVzMW1mvmY6kTha3x6FJA7m_M/
 
 ## NOTE WELL
 
-The next call will be Monday 14 August 2023. 
+The next call will be Monday 21 August 2023. 
 
 ***This is a regularly scheduled session***
 
@@ -88,11 +88,14 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
+| #455 | (chore) Update license to Unicode v3 | Merge |
+| #454 | New process: design proposal template | Discuss |
+| #451 | Github push action enforcing Prettier styling | Discuss |
+| #450 | Define \@attributes on expressions | Discuss |
 | #448 | Exploration: sigils in expressions | Explore |
 | #447 | Bringing the spec description in sync with the abnf | Pending |
 | #440 | Do not use variable rule within declaration | Discuss |
 | #438 | Add details to "Missing Selector Annotation error" | Discuss |
-| #435 | (registry.dtd) Rename pattern to validationRule | Discuss |
 | #432 | Simplify MatchSelectorKeys() arguments | Merge |
 | #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Discuss |
 | #412 | Replace (literal / variable) with operand in definition of option | Discuss |
@@ -105,28 +108,19 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 * https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 70 open (was 72 last time).
+Currently we have 72 open (was 70 last time).
 * 0 are `resolved-candidate` and proposed for close.
-* 6 are `Agenda+` and proposed for discussion.
+* 5 are `Agenda+` and proposed for discussion.
 
 
 | Issue | Status | Description | Chair's Recommendation |
 |-------|--------|-------------|----------------|
 | #446 | Agenda+ | Reconsider using `text` for `private-use` and `reserved` | Discuss |
-| #426 | Agenda+ | How to express expression locale? | Discuss |
 | #425 | Agenda+ | Selection method expectations | See below |
 | #376 | Agenda+ | Allow constraints on arguments | Discuss |
 | #375 | Agenda+ | What's left to discuss on markup? | See below |
 | #361 | Agenda+ | What does "backward-compatible with MF1" really mean? | Assign for documentation (not for spec) |
 | (#272)[https://github.com/unicode-org/message-format-wg/issues/272] | blocker-candidate | decide on formatting to something other than text | discuss (important!) |
-
-_Synopsis of #425_: This has a really long thread. There is a subsidiary issue (#433) about what we name the default selector (`:string`, `:select`, or `:equals`). A key issue in this thread is whether formatters can also be selectors and, if so, what the default selector is for a given function (e.g. is the default for `:number` the equivalent of `:plural`). We previously settled that selectors **_MUST_** have an annotation.
-
-_Recommendation_: Suggest closing this issue in favor of tasks to build the list of default registry functions, including information about which formatters are also selectors (see my comment in the issue for details).
-
-_Synopsis of #375_: This is a list of tasks that remain on "markup" (open/close) support. The only open issue in this set of tasks is #262 ("Do markup elements map to registered functions?"). The fascile answer is "yes", but we are engaged in discussions of open/close syntax which might bring changes here. 
-
-_Recommendation_: I think we should actually close both issues. Changes from our discussion of open/close can result in new, targeted issues.
 
 
 ## Topic: Sigils, mutability, and namespacing
