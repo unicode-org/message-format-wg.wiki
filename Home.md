@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-08-14 MIH
 * 2023-08-07 MRR
 * 2023-07-24 USA
 * 2023-07-10 ECH, CMD
