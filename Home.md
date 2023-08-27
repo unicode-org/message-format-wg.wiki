@@ -123,8 +123,10 @@ Currently we have 72 open (was 70 last time).
 | #361 | Agenda+ | What does "backward-compatible with MF1" really mean? | Assign for documentation (not for spec) |
 | (#272)[https://github.com/unicode-org/message-format-wg/issues/272] | blocker-candidate | decide on formatting to something other than text | discuss (important!) |
 
+## Topic: Design Review: Expression Attribute design discussion
 
-## Topic: Sigils, mutability, and namespacing
+## Topic: Design Review: Capabilities for built-in functions
+
 
 ## Topic: AOB?
 
