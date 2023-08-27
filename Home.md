@@ -90,15 +90,14 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
-| #455 | (chore) Update license to Unicode v3 | Merge |
-| #454 | New process: design proposal template | Discuss |
-| #451 | Github push action enforcing Prettier styling | Discuss |
-| #450 | Define \@attributes on expressions | Discuss |
+| #458 | **Design doc** Expression attributes | Discuss |
+| #457 | **Design doc** Add capabilities for built-in functions | Discuss |
+| #456 | Allow expressions without annotations to choose a function | Discuss |
+| #450 | Define \@attributes on expressions | Blocked by #458 |
 | #448 | Exploration: sigils in expressions | Explore |
 | #447 | Bringing the spec description in sync with the abnf | Pending |
 | #440 | Do not use variable rule within declaration | Discuss |
 | #438 | Add details to "Missing Selector Annotation error" | Discuss |
-| #432 | Simplify MatchSelectorKeys() arguments | Merge |
 | #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Discuss |
 | #412 | Replace (literal / variable) with operand in definition of option | Discuss |
 | #402 | Require variable names to be globally unique | Blocked |
