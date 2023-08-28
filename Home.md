@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20230828T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=202300904T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-08-28 TIM
 * 2023-08-21 MRR
 * 2023-08-14 MIH
 * 2023-08-07 MRR
@@ -52,11 +53,15 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-08-28** https://docs.google.com/document/d/12-uKeSY72f81Q335c5qcogZHcTP1ZjgcHBiKNV6ltmU/edit
+**2023-09-04** https://docs.google.com/document/d/1FHGbWMaNjNPugF3f7Rg2DPwvCwqEtKHy9NRf_yb9keM/edit
 
 ## NOTE WELL
 
-The next call will be Monday 28 August 2023. 
+The next call will be Monday 04 September 2023.  This will be an abbreviated call with a focus of preparing for F2F.
+
+_This is US Labor Day_
+
+There will be no call on 11 September. We will meet face-to-face in Seville, Spain, later in that week.
 
 ***This is a regularly scheduled session***
 
@@ -77,7 +82,6 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ### Topic: Action Item Review
 
-* [ ] APP: provide pro/con comparison for immutability/namespacing discussion
 
 
 ## Topic: Active PR review
@@ -123,10 +127,19 @@ Currently we have 72 open (was 70 last time).
 | #361 | Agenda+ | What does "backward-compatible with MF1" really mean? | Assign for documentation (not for spec) |
 | (#272)[https://github.com/unicode-org/message-format-wg/issues/272] | blocker-candidate | decide on formatting to something other than text | discuss (important!) |
 
-## Topic: Design Review: Expression Attribute design discussion
+### Topic: Design Review: Capabilities for built-in functions
+- See #457
 
-## Topic: Design Review: Capabilities for built-in functions
+### Topic: Do not use variable rule outside declaration
+- #440
 
+### Topic: Hitting our date: getting to done by the end of the year
+
+### Topic: Design Review: Expression Attribute design discussion
+- See #458
+
+### Topic: Allowing expressions without annotations to dynamically choose a function
+- #456
 
 ## Topic: AOB?
 
