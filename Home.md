@@ -94,16 +94,18 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
+| #466 | Bringing spec description in sync with the abnf | Discuss |
+| #465 | Explain why we use `|` and not `"` and `'` | Merge with edits |
+| #463 | Add design doc for formatted parts | Discuss |
+| #462 | Specify pattern resolution behavior for patterns with syntax errors | Discuss |
 | #458 | **Design doc** Expression attributes | Discuss |
 | #457 | **Design doc** Add capabilities for built-in functions | Discuss |
 | #456 | Allow expressions without annotations to choose a function | Discuss |
 | #450 | Define \@attributes on expressions | Blocked by #458 |
 | #448 | Exploration: sigils in expressions | Explore |
-| #447 | Bringing the spec description in sync with the abnf | Pending |
 | #440 | Do not use variable rule within declaration | Discuss |
 | #438 | Add details to "Missing Selector Annotation error" | Discuss |
-| #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Discuss |
-| #412 | Replace (literal / variable) with operand in definition of option | Discuss |
+| #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Reject |
 | #402 | Require variable names to be globally unique | Blocked |
 | #399 | Add negative-start rule | Blocked |
 
