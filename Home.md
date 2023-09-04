@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-09-04 USA
 * 2023-08-28 TIM
 * 2023-08-21 MRR
 * 2023-08-14 MIH
@@ -57,13 +58,9 @@ Recent scribes:
 
 ## NOTE WELL
 
-The next call will be Monday 04 September 2023.  This will be an abbreviated call with a focus of preparing for F2F.
+The next meeting will be a Face-to-Face in Seville, Spain, on Sunday 9 September 2023. Details to follow.
 
-_This is US Labor Day_
-
-There will be no call on 11 September. We will meet face-to-face in Seville, Spain, later in that week.
-
-***This is a regularly scheduled session***
+There will be no call on 11 September. Our next scheduled phone call will be 18 September.
 
 ## Homework
 
