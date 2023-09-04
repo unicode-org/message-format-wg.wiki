@@ -95,7 +95,7 @@ Discussion of active PRs. We will merge or reject them in the call.
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
 | #466 | Bringing spec description in sync with the abnf | Discuss |
-| #465 | Explain why we use `|` and not `"` and `'` | Merge with edits |
+| #465 | Explain why we use `\|` and not `"` and `'` | Merge with edits |
 | #463 | Add design doc for formatted parts | Discuss |
 | #462 | Specify pattern resolution behavior for patterns with syntax errors | Discuss |
 | #458 | **Design doc** Expression attributes | Discuss |
