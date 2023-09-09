@@ -29,7 +29,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 - Decide if format and selector functions are distinct
 - Resolve list of required functions
 - Resolve options for each function
-- 
+- Resolve if we provide "optional" options, such as skeletons
 
 # Default Registry
 
@@ -42,6 +42,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 
 - Create complete tests for syntax
 - Create complete tests for formatting
+- Create complete tests for selection
 - Create complete tests for each default registry entry
 
 # Informative Annexes
@@ -66,3 +67,7 @@ This includes:
 - Convert specification parts into a single HTML document (plus ancillary files as appropriate)
 - Linkfy terms to definitions
 - Publish to unicode.org
+
+# Later?
+
+- Develop a user guide
