@@ -3,9 +3,9 @@ This page is to keep track of all of the items that are needed in order to ship 
 # Global
 
 - Resolve the `open`/`close`/`standalone` design
-- #298: are implementations allowed to override default registry functions?
+- [#298](https://github.com/unicode-org/message-format-wg/issues/298): are implementations allowed to override default registry functions?
   - are implementations allowed to _extend_ default registry functions? Example: providing date skeletons
-- #272: decide on formatting to something other than text
+- [#272](https://github.com/unicode-org/message-format-wg/issues/272): decide on formatting to something other than text
   - this is proposed for close by @eemeli's design document #463, in which format-to-parts is non-normative
 
 # ABNF
@@ -17,7 +17,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 - Resolve mutability of external values
 - Resolve mutability of local variables
 - Resolve `name` pattern and questions about the semi-adoption of `Nmtoken`
-- Address #299 (when do we evaluate declarations)
+- Address [#299](https://github.com/unicode-org/message-format-wg/issues/299) (when do we evaluate declarations)
 
 
 # Formatting
