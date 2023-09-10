@@ -7,6 +7,7 @@ This page is to keep track of all of the items that are needed in order to ship 
   - are implementations allowed to _extend_ default registry functions? Example: providing date skeletons
 - [#272](https://github.com/unicode-org/message-format-wg/issues/272): decide on formatting to something other than text
   - this is proposed for close by @eemeli's design document [#463](https://github.com/unicode-org/message-format-wg/pull/463), in which format-to-parts is non-normative
+- Stability policy
 
 # ABNF
 
