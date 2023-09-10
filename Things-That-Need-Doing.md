@@ -18,6 +18,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 - Resolve mutability of local variables
 - Resolve `name` pattern and questions about the semi-adoption of `Nmtoken`
 - Address [#299](https://github.com/unicode-org/message-format-wg/issues/299) (when do we evaluate declarations)
+- Expression attributes
 
 
 # Formatting
