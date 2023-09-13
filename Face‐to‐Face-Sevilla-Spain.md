@@ -2,6 +2,10 @@
 
 **_September 2023_**
 
+Logo:
+
+## {&#xfffd;}
+
 Participants: @aphillips, @eemeli, @mihnita, @stasm
 
 ## Checklist
@@ -24,3 +28,4 @@ Participants: @aphillips, @eemeli, @mihnita, @stasm
 - [x] lazy/eager evaluation - we will not prescribe it and will attempt to avoid forcing eager - annotations are available post declaration
 - [x] TAG review is a goal for ~November
 - [x] Received valuable external input and actually listened to it
+
