@@ -21,8 +21,9 @@ Participants: @aphillips, @eemeli, @mihnita, @stasm
 - [x] expression attributes use cases
   - [ ] design
 - [x] logo
-- [ ] Nmtoken
-- [ ] Overriding functions, extending functions, potentially namespacing
+- [ ] Nmtoken (deferred pending next item)
+- [x] Overriding functions, extending functions, potentially namespacing
+    -[ ] design document (in progress)
 - [x] have a stability policy
   - [ ] actual stability policy (in progress)
 - [x] lazy/eager evaluation - we will not prescribe it and will attempt to avoid forcing eager - annotations are available post declaration
