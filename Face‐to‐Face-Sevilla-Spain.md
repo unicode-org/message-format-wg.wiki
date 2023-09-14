@@ -1,12 +1,21 @@
-# Face-to-Face Sevilla Spain
+### September 2023
 
-**_September 2023_**
+This face-to-face meeting of the MessageFormat working group was held in the same location 
+as W3C TPAC between 9 September and 13 September 2023.
 
-Logo:
+### Participants: 
+- Addison Phillips - Unicode (APP) - chair
+- Eemeli Aro - Mozilla (EAO)
+- Mihai Niță - Google (MIH)
+- Staś Małolepszy - Google (STA)
+
+### We has Logo
+
+As a weird side effect of this meeting, we proposed the following as a logo for MF2:
 
 ## {&#xfffd;}
 
-Participants: @aphillips, @eemeli, @mihnita, @stasm
+
 
 ## Checklist
 
