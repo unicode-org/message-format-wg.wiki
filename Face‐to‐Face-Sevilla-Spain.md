@@ -14,8 +14,8 @@ Participants: @aphillips, @eemeli, @mihnita, @stasm
 - [x] spannable and standalone non-placeholders
    - [ ] proposed syntax with three sigils +/-/# (in progress)
 - [x] non mutable shared namespace using input and local keywords
-- [x] start in text mode for messages with no declarations and match
-- [x] need to write set of core example messages
+- [x] start in text mode for messages with no declarations or selector (`match`)
+   - [x] need to write set of core example messages
 - [x] format to parts
   - [ ] design for shape of formatted parts for embedded (in progress)
 - [x] expression attributes use cases
