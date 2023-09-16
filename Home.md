@@ -104,13 +104,19 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
-| #466 | Bringing spec description in sync with the abnf | Discuss |
+| #476 | Clarify eager vs. lazy evaluation | Merge |
+| #475 | (Design) Extending functions, options, namespacing | Not Ready |
+| #474 | (Design) Add message parse mode (code vs. text) | Discuss |
+| #473 | (Design) Expand and accept expression attribute design | Discuss |
+| #472 | Add stability policy | Merge |
+| #471 | (Design) Number selection | Discuss |
+| #470 | (Design) Open/Close expressions | Discuss (affected by F2F consensus) |
+| #469 | (Design) Mutability and namespacing | Discuss (affected by F2F consensus) |
+| #466 | Change open/close from function to expression | Reject |
 | #465 | Explain why we use `\|` and not `"` and `'` | Merge with edits |
-| #463 | Add design doc for formatted parts | Discuss |
+| #463 | (Design) Format to parts | Discuss |
 | #462 | Specify pattern resolution behavior for patterns with syntax errors | Discuss |
-| #458 | **Design doc** Expression attributes | Discuss |
 | #457 | **Design doc** Add capabilities for built-in functions | Discuss |
-| #456 | Allow expressions without annotations to choose a function | Discuss |
 | #450 | Define \@attributes on expressions | Blocked by #458 |
 | #448 | Exploration: sigils in expressions | Explore |
 | #440 | Do not use variable rule within declaration | Discuss |
