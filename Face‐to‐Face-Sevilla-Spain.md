@@ -13,7 +13,7 @@ as W3C TPAC between 9 September and 13 September 2023.
 
 As a weird side effect of this meeting, we proposed the following as a logo for MF2:
 
-## {&#xfffd;}
+## <span style="color:blue">{&#xfffd;}</span>
 
 
 
