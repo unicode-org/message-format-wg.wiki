@@ -58,9 +58,7 @@ Recent scribes:
 
 ## NOTE WELL
 
-The next meeting will be a Face-to-Face in Seville, Spain, on Sunday 9 September 2023. Details to follow.
-
-There will be no call on 11 September. Our next scheduled phone call will be 18 September.
+The next meeting will be 18 September 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -80,6 +78,21 @@ To request that the chair add an agenda item, send email to the message-format-w
 ### Topic: Action Item Review
 
 
+## What Happened in Seville?
+
+_A summary of the various discussions and agreements._
+_Pay particular note to:_
+- https://github.com/unicode-org/message-format-wg/wiki/Face%E2%80%90to%E2%80%90Face-Sevilla-Spain
+
+## Variable Mutability and Shared/Non-shared Namespace
+
+## "Markup" and Spannable
+
+## Starting in Text Mode
+
+## Format-to-Parts
+
+## Stability Policy
 
 ## Topic: Active PR review
 
@@ -119,26 +132,12 @@ Currently we have 72 open (was 70 last time).
 
 | Issue | Status | Description | Chair's Recommendation |
 |-------|--------|-------------|----------------|
-| #446 | Agenda+ | Reconsider using `text` for `private-use` and `reserved` | Discuss |
-| #425 | Agenda+ | Selection method expectations | See below |
-| #376 | Agenda+ | Allow constraints on arguments | Discuss |
-| #375 | Agenda+ | What's left to discuss on markup? | See below |
-| #361 | Agenda+ | What does "backward-compatible with MF1" really mean? | Assign for documentation (not for spec) |
 | (#272)[https://github.com/unicode-org/message-format-wg/issues/272] | blocker-candidate | decide on formatting to something other than text | discuss (important!) |
 
 ### Topic: Design Review: Capabilities for built-in functions
 - See #457
 
-### Topic: Do not use variable rule outside declaration
-- #440
-
 ### Topic: Hitting our date: getting to done by the end of the year
-
-### Topic: Design Review: Expression Attribute design discussion
-- See #458
-
-### Topic: Allowing expressions without annotations to dynamically choose a function
-- #456
 
 ## Topic: AOB?
 
