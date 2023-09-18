@@ -104,6 +104,7 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
+| #477 | (Design) Document the design of quoted literals | Merge with edits |
 | #476 | Clarify eager vs. lazy evaluation | Merge |
 | #475 | (Design) Extending functions, options, namespacing | Not Ready |
 | #474 | (Design) Add message parse mode (code vs. text) | Discuss |
