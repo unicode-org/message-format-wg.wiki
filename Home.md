@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-09-18 SCA
 * 2023-09-04 USA
 * 2023-08-28 TIM
 * 2023-08-21 MRR
@@ -54,11 +55,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-09-18** https://docs.google.com/document/d/1bzYnq46HzBSEjznJi6f2IBNkMRJem11iz1ZmgvCZa3A/edit
+**2023-09-25** https://docs.google.com/document/d/1lAF54Ylafy3jFKd3DGr4PyQ-q_R8wp__ncz9d2V2mZs/edit
 
 ## NOTE WELL
 
-The next meeting will be 18 September 2023 and is a regularly scheduled teleconference.
+The next meeting will be 25 September 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -77,22 +78,19 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ### Topic: Action Item Review
 
+## Topic: Text mode design issues
 
-## What Happened in Seville?
+- https://github.com/unicode-org/message-format-wg/pull/474
 
-_A summary of the various discussions and agreements._
-_Pay particular note to:_
-- https://github.com/unicode-org/message-format-wg/wiki/Face%E2%80%90to%E2%80%90Face-Sevilla-Spain
+We need to resolve the key issues surrounding the switch to text mode.
 
-## Variable Mutability and Shared/Non-shared Namespace
+Effectively this is a discussion about two things:
+1. how to quote whitespace onto a pattern
+2. how to delimit expressions
 
-## "Markup" and Spannable
+Please read #474
 
-## Starting in Text Mode
 
-## Format-to-Parts
-
-## Stability Policy
 
 ## Topic: Active PR review
 
@@ -104,22 +102,23 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
-| #477 | (Design) Document the design of quoted literals | Merge with edits |
-| #476 | Clarify eager vs. lazy evaluation | Merge |
-| #475 | (Design) Extending functions, options, namespacing | Not Ready |
+| #483 | Allow colon in `name-start`, matching XML-Name | Discuss |
+| #481 | Prefer single quotes in Prettier | Discuss |
+| #480 | Fix stability policy | Merge |
+| #477 | (Design) Document the design of quoted literals | Merge (proposed) |
+| #475 | (Design) Extending functions, options, namespacing | Merge (proposed) |
 | #474 | (Design) Add message parse mode (code vs. text) | Discuss |
-| #473 | (Design) Expand and accept expression attribute design | Discuss |
-| #472 | Add stability policy | Merge |
-| #471 | (Design) Number selection | Discuss |
+| #473 | (Design) Expand and accept expression attribute design | Merge (proposed) |
+| #471 | (Design) Number selection | Merge (proposed) |
 | #470 | (Design) Open/Close expressions | Discuss (affected by F2F consensus) |
-| #469 | (Design) Mutability and namespacing | Discuss (affected by F2F consensus) |
+| #469 | (Design) Mutability and (variable) namespacing | Merge (accepted) |
 | #466 | Change open/close from function to expression | Reject |
 | #465 | Explain why we use `\|` and not `"` and `'` | Merge with edits |
-| #463 | (Design) Format to parts | Discuss |
-| #462 | Specify pattern resolution behavior for patterns with syntax errors | Discuss |
-| #457 | **Design doc** Add capabilities for built-in functions | Discuss |
+| #463 | (Design) Format to parts | Merge |
+| #462 | Specify pattern resolution behavior for patterns with syntax errors | Stale? |
+| #457 | (Design) Add capabilities for built-in functions | Merge |
 | #450 | Define \@attributes on expressions | Blocked by #458 |
-| #448 | Exploration: sigils in expressions | Explore |
+| #448 | Exploration: sigils in expressions | Stale? |
 | #440 | Do not use variable rule within declaration | Discuss |
 | #438 | Add details to "Missing Selector Annotation error" | Discuss |
 | #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Reject |
