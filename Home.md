@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=202300904T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20231002T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-09-25 STA
 * 2023-09-18 SCA
 * 2023-09-04 USA
 * 2023-08-28 TIM
@@ -55,11 +56,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-09-25** https://docs.google.com/document/d/1lAF54Ylafy3jFKd3DGr4PyQ-q_R8wp__ncz9d2V2mZs/edit
+**2023-10-02** https://docs.google.com/document/d/1ZJg5tTFNkm_nh9WxqF42IfGDNyzTFRgDBDGUDUcTa2Q/edit
 
 ## NOTE WELL
 
-The next meeting will be 25 September 2023 and is a regularly scheduled teleconference.
+The next meeting will be 2 October 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
