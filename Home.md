@@ -103,9 +103,9 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
+| #485 | Beauty contest | Ponder |
 | #483 | Allow colon in `name-start`, matching XML-Name | Discuss |
 | #481 | Prefer single quotes in Prettier | Discuss |
-| #480 | Fix stability policy | Merge |
 | #477 | (Design) Document the design of quoted literals | Merge (proposed) |
 | #475 | (Design) Extending functions, options, namespacing | Merge (proposed) |
 | #474 | (Design) Add message parse mode (code vs. text) | Discuss |
