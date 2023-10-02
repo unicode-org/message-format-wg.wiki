@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-10-02 ECH
 * 2023-09-25 STA
 * 2023-09-18 SCA
 * 2023-09-04 USA
@@ -56,11 +57,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-10-02** https://docs.google.com/document/d/1ZJg5tTFNkm_nh9WxqF42IfGDNyzTFRgDBDGUDUcTa2Q/edit
+**2023-10-09** 
 
 ## NOTE WELL
 
-The next meeting will be 2 October 2023 and is a regularly scheduled teleconference.
+The next meeting will be 9 October 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -82,6 +83,8 @@ To request that the chair add an agenda item, send email to the message-format-w
 ## Topic: Text mode design issues
 
 - https://github.com/unicode-org/message-format-wg/pull/474
+- [Beauty Contest](https://github.com/unicode-org/message-format-wg/pull/485)
+- [Whitespace](https://github.com/unicode-org/message-format-wg/pull/486)
 
 We need to resolve the key issues surrounding the switch to text mode.
 
