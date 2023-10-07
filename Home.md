@@ -84,7 +84,7 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 - https://github.com/unicode-org/message-format-wg/pull/474
 - [Beauty Contest](https://github.com/unicode-org/message-format-wg/pull/485)
-- [Whitespace](https://github.com/unicode-org/message-format-wg/pull/486)
+- [Whitespace](https://github.com/unicode-org/message-format-wg/pull/487)
 
 We need to resolve the key issues surrounding the switch to text mode.
 
