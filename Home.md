@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-10-09 MRR
 * 2023-10-02 ECH
 * 2023-09-25 STA
 * 2023-09-18 SCA
@@ -61,7 +62,7 @@ Recent scribes:
 
 ## NOTE WELL
 
-The next meeting will be 9 October 2023 and is a regularly scheduled teleconference.
+The next meeting will be 16 October 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -80,20 +81,11 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ### Topic: Action Item Review
 
-## Topic: Text mode design issues
+## Topic: Syntax and the Beauty Contest
 
-- https://github.com/unicode-org/message-format-wg/pull/474
-- [Beauty Contest](https://github.com/unicode-org/message-format-wg/pull/485)
-- [Whitespace](https://github.com/unicode-org/message-format-wg/pull/487)
+_We will review the results of voting, gather additional votes, discuss, and choose a basis for syntax going forwards._
 
-We need to resolve the key issues surrounding the switch to text mode.
-
-Effectively this is a discussion about two things:
-1. how to quote whitespace onto a pattern
-2. how to delimit expressions
-
-Please read #474
-
+https://github.com/unicode-org/message-format-wg/issues/493
 
 
 ## Topic: Active PR review
