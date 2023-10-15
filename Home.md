@@ -58,7 +58,7 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-10-09** [here](https://docs.google.com/document/d/1GaFadYbRpNVama4zZAjC79953JeQX50lhsCaFz--Fl4/edit)
+**2023-10-16** [here](https://docs.google.com/document/d/1vgHJYFB-d3cMlUBtxtVXzIfIRYRQ6lAdLS05v4BxI2M/edit)
 
 ## NOTE WELL
 
