@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-10-16 USA
 * 2023-10-09 MRR
 * 2023-10-02 ECH
 * 2023-09-25 STA
@@ -58,11 +59,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-10-16** [here](https://docs.google.com/document/d/1vgHJYFB-d3cMlUBtxtVXzIfIRYRQ6lAdLS05v4BxI2M/edit)
+**2023-10-23** https://docs.google.com/document/d/1QZmuEUR2YJ71z3BkUfw9pX5NOvO_inXzaP8BjzEZS-U/edit
 
 ## NOTE WELL
 
-The next meeting will be 16 October 2023 and is a regularly scheduled teleconference.
+The next meeting will be 23 October 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -81,11 +82,11 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ### Topic: Action Item Review
 
-## Topic: Syntax and the Beauty Contest
+## Topic: Syntax Decision
 
 _We will review the results of voting, gather additional votes, discuss, and choose a basis for syntax going forwards._
 
-https://github.com/unicode-org/message-format-wg/issues/493
+https://github.com/unicode-org/message-format-wg/issues/499
 
 
 ## Topic: Active PR review
@@ -98,21 +99,16 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
-| #485 | Beauty contest | Ponder |
+| #495 | Data driven tests proposal | Merge |
 | #483 | Allow colon in `name-start`, matching XML-Name | Discuss |
-| #481 | Prefer single quotes in Prettier | Discuss |
 | #477 | (Design) Document the design of quoted literals | Merge (proposed) |
 | #475 | (Design) Extending functions, options, namespacing | Merge (proposed) |
 | #474 | (Design) Add message parse mode (code vs. text) | Discuss |
 | #473 | (Design) Expand and accept expression attribute design | Merge (proposed) |
 | #471 | (Design) Number selection | Merge (proposed) |
 | #470 | (Design) Open/Close expressions | Discuss (affected by F2F consensus) |
-| #469 | (Design) Mutability and (variable) namespacing | Merge (accepted) |
-| #466 | Change open/close from function to expression | Reject |
-| #465 | Explain why we use `\|` and not `"` and `'` | Merge with edits |
 | #463 | (Design) Format to parts | Merge |
 | #462 | Specify pattern resolution behavior for patterns with syntax errors | Stale? |
-| #457 | (Design) Add capabilities for built-in functions | Merge |
 | #450 | Define \@attributes on expressions | Blocked by #458 |
 | #448 | Exploration: sigils in expressions | Stale? |
 | #440 | Do not use variable rule within declaration | Discuss |
@@ -127,7 +123,7 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 * https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 66 open (was 72 last time).
+Currently we have 59 open (was 57 last time).
 * 0 are `resolved-candidate` and proposed for close.
 * 5 are `Agenda+` and proposed for discussion.
 
