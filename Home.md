@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-10-23 MIH
 * 2023-10-16 USA
 * 2023-10-09 MRR
 * 2023-10-02 ECH
@@ -59,11 +60,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-10-23** https://docs.google.com/document/d/1QZmuEUR2YJ71z3BkUfw9pX5NOvO_inXzaP8BjzEZS-U/edit
+**2023-10-30** https://docs.google.com/document/d/1AxDxxSS9kjJ5_-RZgHFjF06-i_5fuYcRqLTGcDjmwho/edit
 
 ## NOTE WELL
 
-The next meeting will be 23 October 2023 and is a regularly scheduled teleconference.
+The next meeting will be 30 October 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -82,11 +83,20 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ### Topic: Action Item Review
 
-## Topic: Syntax Decision
+- EAO: Send link
+- ECH/MIH: produce unquoted-variant-pattern doc
 
-_We will review the results of voting, gather additional votes, discuss, and choose a basis for syntax going forwards._
+## Topic: Undelimited Patterns Decision
 
-https://github.com/unicode-org/message-format-wg/issues/499
+_We will review the options for whether to permit patterns that are not delimited._
+
+https://github.com/unicode-org/message-format-wg/pull/503
+https://github.com/unicode-org/message-format-wg/pull/504
+
+## Topic: Allow option values to be optional, defaulting to true
+
+_Discuss #502_
+
 
 
 ## Topic: Active PR review
@@ -99,6 +109,9 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description | Recommendation |
 |------|-------------|----------------|
+| #504 | Should we allow undelimited patterns? | Discuss |
+| #503 | (Design) Message pattern quoting | Discuss |
+| #502 | (Design) Make option values optional, defaulting to true | Discuss |
 | #495 | Data driven tests proposal | Merge |
 | #483 | Allow colon in `name-start`, matching XML-Name | Discuss |
 | #477 | (Design) Document the design of quoted literals | Merge (proposed) |
@@ -110,7 +123,6 @@ Discussion of active PRs. We will merge or reject them in the call.
 | #463 | (Design) Format to parts | Merge |
 | #462 | Specify pattern resolution behavior for patterns with syntax errors | Stale? |
 | #450 | Define \@attributes on expressions | Blocked by #458 |
-| #448 | Exploration: sigils in expressions | Stale? |
 | #440 | Do not use variable rule within declaration | Discuss |
 | #438 | Add details to "Missing Selector Annotation error" | Discuss |
 | #414 | Use `”` or `’` instead of `\|` for literals (This is a change to WG consensus) | Reject |
@@ -123,7 +135,7 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 * https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 59 open (was 57 last time).
+Currently we have 59 open (was 59 last time).
 * 0 are `resolved-candidate` and proposed for close.
 * 5 are `Agenda+` and proposed for discussion.
 
@@ -132,10 +144,6 @@ Currently we have 59 open (was 57 last time).
 |-------|--------|-------------|----------------|
 | (#272)[https://github.com/unicode-org/message-format-wg/issues/272] | blocker-candidate | decide on formatting to something other than text | discuss (important!) |
 
-### Topic: Design Review: Capabilities for built-in functions
-- See #457
-
-### Topic: Hitting our date: getting to done by the end of the year
 
 ## Topic: AOB?
 
