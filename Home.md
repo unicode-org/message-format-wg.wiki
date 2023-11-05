@@ -125,23 +125,21 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 |  PR  |                                Description                               |                                         Recommendation                                        |
 |:----:|:------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
-| #504 | Should we allow undelimited patterns?                                    | Discuss                                                                                       |
-| #503 | (Design) Message pattern quoting                                         | Discuss                                                                                       |
-| #502 | (Design) Make option values optional, defaulting to true                 | Discuss                                                                                       |
-| #495 | Data driven tests proposal                                               | Merge                                                                                         |
-| #483 | Allow colon in name-start, matching XML-Name                             | Discuss                                                                                       |
-| #477 | (Design) Document the design of quoted literals                          | Merge (accepted)Waiting on stanislaw@malolepszy.org                                           |
+| #511 | Clarify declaration immutability | Merge |
+| #502 | (Design) Make option values optional, defaulting to true                 | Discuss |
+| #495 | Data driven tests proposal                                               | Merge    |
+| #483 | Allow colon in name-start, matching XML-Name                             | Discuss  |
+| #477 | (Design) Document the design of quoted literals                          | Merge (accepted)
+Waiting on stanislaw@malolepszy.org                                           |
 | #475 | (Design) Extending functions, options, namespacing                       | Merge (proposed)                                                                              |
 | #473 | (Design) Expand and accept expression attribute design                   | Merge (proposed)                                                                              |
 | #471 | (Design) Number selection                                                | Merge (proposed)                                                                              |
 | #470 | (Design) Open/Close expressions                                          | Discuss (affected by F2F consensus)                                                           |
 | #463 | (Design) Format to parts                                                 | Merge                                                                                         |
-| #462 | Specify pattern resolution behavior for patterns with syntax errors      | Stale?                                                                                        |
 | #450 | Define @attributes on expressions                                        | Blocked by #458                                                                               |
 | #440 | Do not use variable rule within declaration                              | Reject (obsolete?)                                                                            |
 | #438 | Add details to "Missing Selector Annotation error"                       | Discuss                                                                                       |
 | #414 | Use ” or ’ instead of \| for literals (This is a change to WG consensus) | Reject                                                                                        |
-| #402 | Require variable names to be globally unique                             | Reject/Refactor (needs a rebase and may be obsolete, although we accepted the idea behind it) |
 | #399 | Add negative-start rule                                                  | Blocked                                                                                       |
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
