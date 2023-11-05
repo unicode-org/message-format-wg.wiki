@@ -151,9 +151,17 @@ Currently we have 59 open (was 59 last time).
 * 5 are `Agenda+` and proposed for discussion.
 
 
-| Issue | Status | Description | Chair's Recommendation |
-|-------|--------|-------------|----------------|
-| (#272)[https://github.com/unicode-org/message-format-wg/issues/272] | blocker-candidate | decide on formatting to something other than text | discuss (important!) |
+| Issue |  Status |                      Description                      |                            Chair's Recommendation                            |
+|:-----:|:-------:|:-----------------------------------------------------:|:----------------------------------------------------------------------------:|
+| #512  | New     | Document the introduction to text-first mode          | Low priority.                                                                |
+| #507  | New     | Discussion thread for delimiting pattern boundaries.  | Resolve                                                                      |
+| #505  | New     | BALLOT                                                | Resolve                                                                      |
+| #501  | New     | Adopt RFC7405 (case sensitive support in ABNF)        | Accept                                                                       |
+| #498  | New     | Consider U+3000 as foldable whitespace                | Need to discuss the definition of syntax whitespace and whether to expand it |
+| #425  | Agenda+ | Selection method expectations                         |                                                                              |
+| #376  | Agenda+ | Allow constraints on arguments                        |                                                                              |
+| #375  | Agenda+ | What’s left to discuss on markup?                     | Addressed by #470                                                            |
+| #361  | Agenda+ | What does “backward-compatible with MF1” really mean? | Resolve                                                                      |
 
 
 ## Topic: AOB?
