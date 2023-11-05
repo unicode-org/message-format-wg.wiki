@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-10-30 MRR
 * 2023-10-23 MIH
 * 2023-10-16 USA
 * 2023-10-09 MRR
@@ -60,11 +61,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-10-30** https://docs.google.com/document/d/1AxDxxSS9kjJ5_-RZgHFjF06-i_5fuYcRqLTGcDjmwho/edit
+**2023-11-06** https://docs.google.com/document/d/1Sx3t-MWWn5RgUHpOOpwzC5HBmjKJpAG85NOfUxCDCtE/edit
 
 ## NOTE WELL
 
-The next meeting will be 30 October 2023 and is a regularly scheduled teleconference.
+The next meeting will be 6 November 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -83,15 +84,30 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ### Topic: Action Item Review
 
-- EAO: Send link
-- ECH/MIH: produce unquoted-variant-pattern doc
 
 ## Topic: Undelimited Patterns Decision
 
-_We will review the options for whether to permit patterns that are not delimited._
+_We will review the results of the balloting_
 
-https://github.com/unicode-org/message-format-wg/pull/503
-https://github.com/unicode-org/message-format-wg/pull/504
+[Ballot](https://github.com/unicode-org/message-format-wg/issues/505)
+
+```
+Round #1:
+
+3 candidates and 20 ballots.
+
+Number of first votes per candidate:
+"1 Always quote": 11
+"3 Permit quote": 5
+"4 Quote whitespace": 4
+
+"1 Always quote" has the highest number of votes with 11 votes (55.00%)
+"4 Quote whitespace" has the lowest number of votes with 4 votes (20.00%)
+
+"1 Always quote" won!
+```
+
+## Topic: Beautification of the Syntax
 
 ## Topic: Allow option values to be optional, defaulting to true
 
