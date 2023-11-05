@@ -129,11 +129,10 @@ Discussion of active PRs. We will merge or reject them in the call.
 | #502 | (Design) Make option values optional, defaulting to true                 | Discuss |
 | #495 | Data driven tests proposal                                               | Merge    |
 | #483 | Allow colon in name-start, matching XML-Name                             | Discuss  |
-| #477 | (Design) Document the design of quoted literals                          | Merge (accepted)
-Waiting on stanislaw@malolepszy.org                                           |
-| #475 | (Design) Extending functions, options, namespacing                       | Merge (proposed)                                                                              |
-| #473 | (Design) Expand and accept expression attribute design                   | Merge (proposed)                                                                              |
-| #471 | (Design) Number selection                                                | Merge (proposed)                                                                              |
+| #477 | (Design) Document the design of quoted literals                          | Merge (accepted) Waiting on @stasm                                          |
+| #475 | (Design) Extending functions, options, namespacing                       | Discuss                                                                              |
+| #473 | (Design) Expand and accept expression attribute design                   | Discuss                                                                              |
+| #471 | (Design) Number selection                                                | Discuss                                                                              |
 | #470 | (Design) Open/Close expressions                                          | Discuss (affected by F2F consensus)                                                           |
 | #463 | (Design) Format to parts                                                 | Merge                                                                                         |
 | #450 | Define @attributes on expressions                                        | Blocked by #458                                                                               |
