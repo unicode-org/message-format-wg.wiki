@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20231009T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20231113T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -62,7 +62,7 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-11-06** https://docs.google.com/document/d/1Sx3t-MWWn5RgUHpOOpwzC5HBmjKJpAG85NOfUxCDCtE/edit
+**2023-11-13** https://docs.google.com/document/d/1ajo6HGKmvXu-ZrcK8GjnS0FSKvajxL0n7dYe28QosGU/edit
 
 ## NOTE WELL
 
@@ -77,72 +77,72 @@ To request that the chair add an _issue_ to the agenda, add the label `Agenda+`
 To request that the chair add an agenda item, send email to the message-format-wg group email.
 
 
-### Topic: Agenda Review
+## Topic: Agenda Review
+## Topic: Info Share
+Addison’s UTW Slides as PDF: https://drive.google.com/file/d/1rssYrWk0PmeCE7EeLys750YxOnzNlJZw/view?usp=drive_link
 
+## Topic: Action Item Review
 
-### Topic: Info Share
-
-
-### Topic: Action Item Review
-
+- APP: Provide code mode sigil design
+- MIH: Comment on #463
 
 ## Topic: Beautification of the Syntax
 
-## Topic: Allow option values to be optional, defaulting to true
+Having decided the above, changes to remove uglification of the syntax.
 
-_Discuss #502_
+Code-Mode Introducer Design: https://github.com/unicode-org/message-format-wg/pull/521 
 
-## Topic: Discuss Open/Close
+## Topic: Allow option values to be optional
 
-## Topic: Discuss Expression Attributes
+Discuss #502
 
 ## Topic: Active PR review
 
 Discussion of active PRs. We will merge or reject them in the call.
-
-The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
-
+The recommendation "discuss" is to ensure there is WG consensus before merging. 
+The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-|  PR  |                                Description                               |                                         Recommendation                                        |
-|:----:|:------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
-| #511 | Clarify declaration immutability | Merge |
-| #502 | (Design) Make option values optional, defaulting to true                 | Discuss |
-| #495 | Data driven tests proposal                                               | Merge    |
-| #483 | Allow colon in name-start, matching XML-Name                             | Discuss  |
-| #477 | (Design) Document the design of quoted literals                          | Merge (accepted) Waiting on @stasm                                          |
-| #475 | (Design) Extending functions, options, namespacing                       | Discuss                                                                              |
-| #473 | (Design) Expand and accept expression attribute design                   | Discuss                                                                              |
-| #471 | (Design) Number selection                                                | Discuss                                                                              |
-| #470 | (Design) Open/Close expressions                                          | Discuss (affected by F2F consensus)                                                           |
-| #463 | (Design) Format to parts                                                 | Merge                                                                                         |
-| #450 | Define @attributes on expressions                                        | Blocked by #458                                                                               |
-| #440 | Do not use variable rule within declaration                              | Reject (obsolete?)                                                                            |
-| #438 | Add details to "Missing Selector Annotation error"                       | Discuss                                                                                       |
-| #414 | Use ” or ’ instead of \| for literals (This is a change to WG consensus) | Reject                                                                                        |
-| #399 | Add negative-start rule                                                  | Blocked                                                                                       |
+
+|  PR  |                                Description                               |            Recommendation           |
+|:----:|:------------------------------------------------------------------------:|:-----------------------------------:|
+| #511 | Clarify declaration immutability                                         | Merge                               |
+| #521 | (Design) Code Mode Introducer choice                                     | Discuss                             |
+| #517 | Open/close design: Add two more alternatives                             | Discuss                             |
+| #516 | Open/close design: A familiar HTML-like syntax                           | Discuss                             |
+| #502 | (Design) Make option values optional, defaulting to true                 | Discuss                             |
+| #495 | Data driven tests proposal                                               | Merge                               |
+| #483 | Allow colon in name-start, matching XML-Name                             | Discuss                             |
+| #477 | (Design) Document the design of quoted literals                          | Merge (accepted) Waiting on @stasm  |
+| #475 | (Design) Extending functions, options, namespacing                       | Discuss                             |
+| #473 | (Design) Expand and accept expression attribute design                   | Discuss                             |
+| #471 | (Design) Number selection                                                | Discuss                             |
+| #470 | (Design) Open/Close expressions                                          | Discuss (affected by F2F consensus) |
+| #463 | (Design) Format to parts                                                 | Merge                               |
+| #450 | Define @attributes on expressions                                        | Blocked by #458                     |
+| #438 | Add details to "Missing Selector Annotation error"                       | Discuss                             |
+| #414 | Use ” or ’ instead of \| for literals (This is a change to WG consensus) | Reject                              |
+| #399 | Add negative-start rule                                                  | Discuss                             |
+
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
 ## Topic: Open Issue Review
 
-* https://github.com/unicode-org/message-format-wg/issues
+https://github.com/unicode-org/message-format-wg/issues
+Currently we have 62 open (was 62 last time).
+7 are resolved-candidate and proposed for close.
+3 are Agenda+ and proposed for discussion.
 
-Currently we have 59 open (was 59 last time).
-* 7 are `resolved-candidate` and proposed for close.
-* 5 are `Agenda+` and proposed for discussion.
 
 
-| Issue |  Status |                      Description                      |                            Chair's Recommendation                            |
-|:-----:|:-------:|:-----------------------------------------------------:|:----------------------------------------------------------------------------:|
-| #512  | New     | Document the introduction to text-first mode          | Low priority.                                                                |
-| #507  | New     | Discussion thread for delimiting pattern boundaries.  | Resolve                                                                      |
-| #505  | New     | BALLOT                                                | Resolve                                                                      |
-| #501  | New     | Adopt RFC7405 (case sensitive support in ABNF)        | Accept                                                                       |
-| #498  | New     | Consider U+3000 as foldable whitespace                | Need to discuss the definition of syntax whitespace and whether to expand it |
-| #425  | Agenda+ | Selection method expectations                         |                                                                              |
-| #376  | Agenda+ | Allow constraints on arguments                        |                                                                              |
-| #375  | Agenda+ | What’s left to discuss on markup?                     | Addressed by #470                                                            |
-| #361  | Agenda+ | What does “backward-compatible with MF1” really mean? | Resolve                                                                      |
+| Issue |  Status |                      Description                     |                            Chair's Recommendation                            |
+|:-----:|:-------:|:----------------------------------------------------:|:----------------------------------------------------------------------------:|
+| #512  | New     | Document the introduction to text-first mode         | Low priority.                                                                |
+| #507  | New     | Discussion thread for delimiting pattern boundaries. | Resolve                                                                      |
+| #505  | New     | BALLOT                                               | Resolve                                                                      |
+| #498  | New     | Consider U+3000 as foldable whitespace               | Need to discuss the definition of syntax whitespace and whether to expand it |
+| #425  | Agenda+ | Selection method expectations                        |                                                                              |
+| #376  | Agenda+ | Allow constraints on arguments                       |                                                                              |
 
 
 ## Topic: AOB?
