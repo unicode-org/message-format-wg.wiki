@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20231113T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20231127T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -64,11 +64,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-11-13** https://docs.google.com/document/d/1ajo6HGKmvXu-ZrcK8GjnS0FSKvajxL0n7dYe28QosGU/edit
+**2023-11-27** https://docs.google.com/document/d/1HQj_5buxXl9YlyxnsntXZtYD0qMicRX9w9FXGSuByds/edit
 
 ## NOTE WELL
 
-The next meeting will be 6 November 2023 and is a regularly scheduled teleconference.
+The next meeting will be 27 November 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -81,18 +81,10 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ## Topic: Agenda Review
 ## Topic: Info Share
-Addison’s UTW Slides as PDF: https://drive.google.com/file/d/1rssYrWk0PmeCE7EeLys750YxOnzNlJZw/view?usp=drive_link
 
 ## Topic: Action Item Review
 
-- APP: Provide code mode sigil design
-- MIH: Comment on #463
-
 ## Topic: Beautification of the Syntax
-
-Having decided the above, changes to remove uglification of the syntax.
-
-Code-Mode Introducer Design: https://github.com/unicode-org/message-format-wg/pull/521 
 
 ## Topic: Allow option values to be optional
 
