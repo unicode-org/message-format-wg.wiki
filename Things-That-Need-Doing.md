@@ -1,5 +1,10 @@
 This page is to keep track of all of the items that are needed in order to ship MF2.0
 
+# Chair Resources
+
+Nudge the CLA server:
+* http://cla-assistant.io/check/unicode-org/message-format-wg?pullRequest=###
+
 # Global
 
 - Resolve the `open`/`close`/`standalone` design
