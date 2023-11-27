@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-11-27 ECH
 * 2023-11-20 TIM
 * 2023-11-15 MRR
 * 2023-11-06 STA
@@ -64,11 +65,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-11-27** https://docs.google.com/document/d/1HQj_5buxXl9YlyxnsntXZtYD0qMicRX9w9FXGSuByds/edit
+**2023-12-04** https://docs.google.com/document/d/1qWhzCa7MEy4o5gTjWxTB6AY2_b13bKOFAxsD8SY_dJk/edit
 
 ## NOTE WELL
 
-The next meeting will be 27 November 2023 and is a regularly scheduled teleconference.
+The next meeting will be 4 December 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -84,11 +85,13 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ## Topic: Action Item Review
 
-## Topic: Beautification of the Syntax
+## Topic: Progressing to Done
 
-## Topic: Allow option values to be optional
+## Implementation of code mode
 
-Discuss #502
+## Spannables
+
+## Format to Parts
 
 ## Topic: Active PR review
 
