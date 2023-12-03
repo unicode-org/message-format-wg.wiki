@@ -84,14 +84,51 @@ To request that the chair add an agenda item, send email to the message-format-w
 ## Topic: Info Share
 
 ## Topic: Action Item Review
-
+## Face-to-Face update and logistics
 ## Topic: Progressing to Done
 
-## Implementation of code mode
+The main blockers appear to be the following:
+- ~~Beautification of the syntax discussion~~
+- ~~What’s in a name? (Does NCName fix our woes? Go to UAX31? what?)~~
+- ~~Quoting~~
+- Spannables
+- Format-to-Parts
+- Expression Attributes
+- Registry and default functions
+- Implementation and testing
 
-## Spannables
+## Registry Locale Overrides (#539)
 
-## Format to Parts
+Discuss the registry’s handling of locale-base variation and locale matching. The PR needs some edits following recent conversation but is mostly in good shape. Topic to ensure WG visibility.
+
+## Define function aliases (#532)
+
+Discuss adding function aliases such as `:integer` for `:number`. This should be non-controversial??
+
+
+## Discussion of unquoted literals (#518)
+
+Discuss what contents should be permitted in an unquoted literal. Please review issue #518 for relevant discussion.
+
+
+## Should we remove unresolved options from the map? (#545)
+
+Discuss what to do with unresolved options.
+
+## Implementation of code mode introducer
+
+Discuss merging the syntax.md and formatting.md text proposed in #548 and then iterating the prose.
+
+## Open/close/spannables: where are we?
+
+Let’s discuss the design document and progress we’ve made here.
+
+## Format to Parts (#463)
+
+Discuss how to handle format to parts and whether to include it in our specification as informative, normative, or what.
+
+
+
 
 ## Topic: Active PR review
 
@@ -101,25 +138,23 @@ The recommendation "merge with edits" is to merge once existing comments have be
 Discussion of active PRs. We will merge or reject them in the call.
 
 
-|  PR  |                                Description                               |            Recommendation           |
-|:----:|:------------------------------------------------------------------------:|:-----------------------------------:|
-| #511 | Clarify declaration immutability                                         | Merge                               |
-| #521 | (Design) Code Mode Introducer choice                                     | Discuss                             |
-| #517 | Open/close design: Add two more alternatives                             | Discuss                             |
-| #516 | Open/close design: A familiar HTML-like syntax                           | Discuss                             |
-| #502 | (Design) Make option values optional, defaulting to true                 | Discuss                             |
-| #495 | Data driven tests proposal                                               | Merge                               |
-| #483 | Allow colon in name-start, matching XML-Name                             | Discuss                             |
-| #477 | (Design) Document the design of quoted literals                          | Merge (accepted) Waiting on @stasm  |
-| #475 | (Design) Extending functions, options, namespacing                       | Discuss                             |
-| #473 | (Design) Expand and accept expression attribute design                   | Discuss                             |
-| #471 | (Design) Number selection                                                | Discuss                             |
-| #470 | (Design) Open/Close expressions                                          | Discuss (affected by F2F consensus) |
-| #463 | (Design) Format to parts                                                 | Merge                               |
-| #450 | Define @attributes on expressions                                        | Blocked by #458                     |
-| #438 | Add details to "Missing Selector Annotation error"                       | Discuss                             |
-| #414 | Use ” or ’ instead of \| for literals (This is a change to WG consensus) | Reject                              |
-| #399 | Add negative-start rule                                                  | Discuss                             |
+|  PR  |                                   Description                                   |         Recommendation         |
+|:----:|:-------------------------------------------------------------------------------:|:------------------------------:|
+| #548 | Update specification to match ABNF                                              | Merge and iterate              |
+| #545 | Formatting: don’t remove unresolved options from the map passed to the function | Discuss                        |
+| #542 | Document option questions around standalone markup                              | Merge with edits               |
+| #541 | Accept open/close design doc                                                    | Merge                          |
+| #539 | Clarify fallback resolution                                                     | Merge with edits               |
+| #534 | Refactor registry locale overrides                                              | Merge (discuss topic above)    |
+| #533 | Include input and option descriptions as data in registry                       | Merge                          |
+| #532 | Define function aliases in registry, initially including `:integer`             | Merge (discuss topic above)    |
+| #502 | Make option values optional, defaulting to true                                 | Discuss                        |
+| #473 | Expand expression attributes proposal                                           | Discuss                        |
+| #471 | (Design) Number Selection                                                       | Discuss with #532              |
+| #463 | (Design) Formatted Parts                                                        | Discuss                        |
+| #450 | Define @attributes on expressions                                               | Discuss                        |
+| #438 | Add details to “Missing Selector Annotation error” section                      | Needs work?                    |
+| #399 | Add negative-start rule                                                         | Discuss (see #518 topic above) |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
@@ -132,15 +167,15 @@ Currently we have 62 open (was 62 last time).
 
 
 
-| Issue |  Status |                      Description                     |                            Chair's Recommendation                            |
-|:-----:|:-------:|:----------------------------------------------------:|:----------------------------------------------------------------------------:|
-| #512  | New     | Document the introduction to text-first mode         | Low priority.                                                                |
-| #507  | New     | Discussion thread for delimiting pattern boundaries. | Resolve                                                                      |
-| #505  | New     | BALLOT                                               | Resolve                                                                      |
-| #498  | New     | Consider U+3000 as foldable whitespace               | Need to discuss the definition of syntax whitespace and whether to expand it |
-| #425  | Agenda+ | Selection method expectations                        |                                                                              |
-| #376  | Agenda+ | Allow constraints on arguments                       |                                                                              |
-
+| Issue |           Status           |            Description            |                  Chair's Recommendation                 |
+|:-----:|:--------------------------:|:---------------------------------:|:-------------------------------------------------------:|
+| #547  | Agenda+                    | Consider reserve syntax some more | Approve making reserved declaration only                |
+| #537  | Agenda+                    | [Discussion] {{Spannables}}       |                                                         |
+| #519  | Agenda+                    | Name syntax should align with XML | Close as part of #518/519 discussion above              |
+| #518  | Agenda+                    |                                   | See above                                               |
+| #425  | Agenda+, resolve-candidate | Selection method expectations     | Close in favor of specific issues                       |
+| #376  | Agenda+                    | Allow constraints on arguments    | Reject                                                  |
+| #375  | Agenda+                    | What’s left to discuss on markup? | Close (we have a design document and discussion thread) |
 
 ## Topic: AOB?
 
