@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-12-04 RGN
 * 2023-11-27 ECH
 * 2023-11-20 TIM
 * 2023-11-15 MRR
@@ -65,11 +66,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2023-12-04** https://docs.google.com/document/d/1qWhzCa7MEy4o5gTjWxTB6AY2_b13bKOFAxsD8SY_dJk/edit
+**2023-12-11** https://docs.google.com/document/d/1OTH25mGnZN2LgXDw6iXPapk8lvAzVVjQN3XkL-tIzG0/edit
 
 ## NOTE WELL
 
-The next meeting will be 4 December 2023 and is a regularly scheduled teleconference.
+The next meeting will be 11 December 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -97,37 +98,6 @@ The main blockers appear to be the following:
 - Registry and default functions
 - Implementation and testing
 
-## Registry Locale Overrides (#539)
-
-Discuss the registry’s handling of locale-base variation and locale matching. The PR needs some edits following recent conversation but is mostly in good shape. Topic to ensure WG visibility.
-
-## Define function aliases (#532)
-
-Discuss adding function aliases such as `:integer` for `:number`. This should be non-controversial??
-
-
-## Discussion of unquoted literals (#518)
-
-Discuss what contents should be permitted in an unquoted literal. Please review issue #518 for relevant discussion.
-
-
-## Should we remove unresolved options from the map? (#545)
-
-Discuss what to do with unresolved options.
-
-## Implementation of code mode introducer
-
-Discuss merging the syntax.md and formatting.md text proposed in #548 and then iterating the prose.
-
-## Open/close/spannables: where are we?
-
-Let’s discuss the design document and progress we’ve made here.
-
-## Format to Parts (#463)
-
-Discuss how to handle format to parts and whether to include it in our specification as informative, normative, or what.
-
-
 
 
 ## Topic: Active PR review
@@ -138,23 +108,19 @@ The recommendation "merge with edits" is to merge once existing comments have be
 Discussion of active PRs. We will merge or reject them in the call.
 
 
-|  PR  |                                   Description                                   |         Recommendation         |
-|:----:|:-------------------------------------------------------------------------------:|:------------------------------:|
-| #548 | Update specification to match ABNF                                              | Merge and iterate              |
-| #545 | Formatting: don’t remove unresolved options from the map passed to the function | Discuss                        |
-| #542 | Document option questions around standalone markup                              | Merge with edits               |
-| #541 | Accept open/close design doc                                                    | Merge                          |
-| #539 | Clarify fallback resolution                                                     | Merge with edits               |
-| #534 | Refactor registry locale overrides                                              | Merge (discuss topic above)    |
-| #533 | Include input and option descriptions as data in registry                       | Merge                          |
-| #532 | Define function aliases in registry, initially including `:integer`             | Merge (discuss topic above)    |
-| #502 | Make option values optional, defaulting to true                                 | Discuss                        |
-| #473 | Expand expression attributes proposal                                           | Discuss                        |
-| #471 | (Design) Number Selection                                                       | Discuss with #532              |
-| #463 | (Design) Formatted Parts                                                        | Discuss                        |
-| #450 | Define @attributes on expressions                                               | Discuss                        |
-| #438 | Add details to “Missing Selector Annotation error” section                      | Needs work?                    |
-| #399 | Add negative-start rule                                                         | Discuss (see #518 topic above) |
+|  PR  |                                   Description                                   | Recommendation |                  Chair's Recommendation                 |
+|:----:|:-------------------------------------------------------------------------------:|:--------------:|:-------------------------------------------------------:|
+| #558 | Add <when> to help select the right <match>                                     | Discuss        | Approve making reserved declaration only                |
+| #557 | (Design) Exact Match Selector Options                                           | Discuss        |                                                         |
+| #545 | Formatting: Don’t remove unresolved options from the map passed to the function | Discuss        | Close as part of #518/519 discussion above              |
+| #542 | (Design) Document the open questions around standalone markup                   | Merge          | See above                                               |
+| #541 | Accept open/close design doc                                                    | Merge          | Close in favor of specific issues                       |
+| #533 | Include input & option descriptions as data in registry                         | Discuss        | Reject                                                  |
+| #502 | Make option values optional, defaulting to true                                 | Discuss        | Close (we have a design document and discussion thread) |
+| #473 | Expand expression attributes proposal                                           | Discuss        |                                                         |
+| #471 | (Design) Number Selection                                                       | Merge          |                                                         |
+| #450 | Define @attributes on expressions                                               | Discuss        |                                                         |
+| #438 | Add details to “Missing Selector Annotation error” section                      | Needs work?    |                                                         |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
@@ -172,10 +138,10 @@ Currently we have 62 open (was 62 last time).
 | #547  | Agenda+                    | Consider reserve syntax some more | Approve making reserved declaration only                |
 | #537  | Agenda+                    | [Discussion] {{Spannables}}       |                                                         |
 | #519  | Agenda+                    | Name syntax should align with XML | Close as part of #518/519 discussion above              |
-| #518  | Agenda+                    |                                   | See above                                               |
 | #425  | Agenda+, resolve-candidate | Selection method expectations     | Close in favor of specific issues                       |
 | #376  | Agenda+                    | Allow constraints on arguments    | Reject                                                  |
 | #375  | Agenda+                    | What’s left to discuss on markup? | Close (we have a design document and discussion thread) |
+| #169  | Agenda+, resolve-candidate | Clarifications needed on XLIFF m  | Close (discuss)                                         |
 
 ## Topic: AOB?
 
