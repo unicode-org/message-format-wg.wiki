@@ -1,6 +1,10 @@
 # Face-to-Face February 2024
 
-Registration opens Monday or Tuesday 11/12 December and closes 27 December. Link to follow.
+Registration opens Monday 11 December and closes 27 December. 
+
+[Register Here](https://secure.lglforms.com/form_engine/s/XXOvrVQBIr9lAVQ7a5Hd4w)
+
+Questions to the chair via Slack or email or send questions to events@unicode.org
 
 ## Date
 
