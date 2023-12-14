@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-12-11 SCA
 * 2023-12-04 RGN
 * 2023-11-27 ECH
 * 2023-11-20 TIM
@@ -70,7 +71,7 @@ Recent scribes:
 
 ## NOTE WELL
 
-The next meeting will be 11 December 2023 and is a regularly scheduled teleconference.
+The next meeting will be 18 December 2023 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -93,7 +94,7 @@ The main blockers appear to be the following:
 - ~~What’s in a name? (Does NCName fix our woes? Go to UAX31? what?)~~
 - ~~Quoting~~
 - Spannables
-- Format-to-Parts
+- ~~Format-to-Parts~~
 - Expression Attributes
 - Registry and default functions
 - Implementation and testing
