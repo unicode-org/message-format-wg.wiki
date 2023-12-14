@@ -113,6 +113,10 @@ _What syntax do we use for standalone?_
 ## Topic: U+3000 as foldable whitespace (Issue #498)
 _Let's briefly discuss this_
 
+## Topic: Expression Attributes
+_In or out for 2.0?_
+
+## Topic: XLIFF compatibility
 
 ## Topic: Active PR review
 
