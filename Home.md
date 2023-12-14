@@ -99,6 +99,19 @@ The main blockers appear to be the following:
 - Registry and default functions
 - Implementation and testing
 
+Proposed schedule:
+1. No new LDML45 issues after 15 January.
+2. All LDML45 issues resolved by end of F2F. Balloting alpha spec to occur 11 February.
+3. Beta spec and registry by 11 March.
+4. Can make limited changes thereafter, for issues discovered by implementers.
+5. Release 10 April as part of LDML45
+
+## Topic: Spannables
+_Can we resolve on hash-and-slash?_
+_What syntax do we use for standalone?_
+
+## Topic: U+3000 as foldable whitespace (Issue #498)
+_Let's briefly discuss this_
 
 
 ## Topic: Active PR review
