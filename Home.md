@@ -118,6 +118,12 @@ _In or out for 2.0?_
 
 ## Topic: XLIFF compatibility
 
+## Topic: Stability policy relaxation
+See Issue #586
+
+## Topic: Default registry and MF1 compatibility matrix
+See PR #564
+
 ## Topic: Active PR review
 
 Discussion of active PRs. We will merge or reject them in the call.
