@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2023-12-18 ECH, MED
 * 2023-12-11 SCA
 * 2023-12-04 RGN
 * 2023-11-27 ECH
@@ -43,35 +44,15 @@ Recent scribes:
 * 2023-09-25 STA
 * 2023-09-18 SCA
 * 2023-09-04 USA
-* 2023-08-28 TIM
-* 2023-08-21 MRR
-* 2023-08-14 MIH
-* 2023-08-07 MRR
-* 2023-07-24 USA
-* 2023-07-10 ECH, CMD
-* 2023-07-03 STA
-* 2023-06-19 TIM
-* 2023-06-05 RGN
-* 2023-05-22 ECH
-* 2023-05-08 MIH
-* 2023-04-24 SCL
-* 2023-04-10 TIM
-* 2023-03-31 ECH, APP
-* 2023-03-27 STA
-* 2023-03-13 ECH
-* 2023-03-06 SCL
-* 2023-02-27 MIH
-* 2023-02-13 MOC, SLC, ECH
-* 2023-02-06 RGN, ECH
-* 2023-01-23 STA, ECH
+(removing pre-September history)
 
 ## Notes Document for The Upcoming Call
 
-**2023-12-11** https://docs.google.com/document/d/1OTH25mGnZN2LgXDw6iXPapk8lvAzVVjQN3XkL-tIzG0/edit
+**2024-01-08** 
 
 ## NOTE WELL
 
-The next meeting will be 18 December 2023 and is a regularly scheduled teleconference.
+The next meeting will be 08 January 2024 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -93,13 +74,13 @@ The main blockers appear to be the following:
 - ~~Beautification of the syntax discussion~~
 - ~~What’s in a name? (Does NCName fix our woes? Go to UAX31? what?)~~
 - ~~Quoting~~
-- Spannables
 - ~~Format-to-Parts~~
+- Spannables
 - Expression Attributes
 - Registry and default functions
 - Implementation and testing
 
-Proposed schedule:
+Official Schedule:
 1. No new LDML45 issues after 15 January.
 2. All LDML45 issues resolved by end of F2F. Balloting alpha spec to occur 11 February.
 3. Beta spec and registry by 11 March.
@@ -110,16 +91,11 @@ Proposed schedule:
 _Can we resolve on hash-and-slash?_
 _What syntax do we use for standalone?_
 
-## Topic: U+3000 as foldable whitespace (Issue #498)
-_Let's briefly discuss this_
 
 ## Topic: Expression Attributes
 _In or out for 2.0?_
 
 ## Topic: XLIFF compatibility
-
-## Topic: Stability policy relaxation
-See Issue #586
 
 ## Topic: Default registry and MF1 compatibility matrix
 See PR #564
