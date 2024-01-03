@@ -48,7 +48,7 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-01-08** 
+**2024-01-08** https://docs.google.com/document/d/1d7jJI4sk9fPvMaDVNNMLsCwrAJfh3ndD-e5bklkFBmw/edit
 
 ## NOTE WELL
 
