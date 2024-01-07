@@ -88,8 +88,7 @@ Official Schedule:
 5. Release 10 April as part of LDML45
 
 ## Topic: Spannables
-_Can we resolve on hash-and-slash?_
-_What syntax do we use for standalone?_
+_Resolve questions about the spec implementation_
 
 
 ## Topic: Expression Attributes
