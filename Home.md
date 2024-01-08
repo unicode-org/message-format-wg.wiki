@@ -107,40 +107,39 @@ The recommendation "merge with edits" is to merge once existing comments have be
 Discussion of active PRs. We will merge or reject them in the call.
 
 
-|  PR  |                                   Description                                   | Recommendation |                  Chair's Recommendation                 |
-|:----:|:-------------------------------------------------------------------------------:|:--------------:|:-------------------------------------------------------:|
-| #558 | Add <when> to help select the right <match>                                     | Discuss        | Approve making reserved declaration only                |
-| #557 | (Design) Exact Match Selector Options                                           | Discuss        |                                                         |
-| #545 | Formatting: Don’t remove unresolved options from the map passed to the function | Discuss        | Close as part of #518/519 discussion above              |
-| #542 | (Design) Document the open questions around standalone markup                   | Merge          | See above                                               |
-| #541 | Accept open/close design doc                                                    | Merge          | Close in favor of specific issues                       |
-| #533 | Include input & option descriptions as data in registry                         | Discuss        | Reject                                                  |
-| #502 | Make option values optional, defaulting to true                                 | Discuss        | Close (we have a design document and discussion thread) |
-| #473 | Expand expression attributes proposal                                           | Discuss        |                                                         |
-| #471 | (Design) Number Selection                                                       | Merge          |                                                         |
-| #450 | Define @attributes on expressions                                               | Discuss        |                                                         |
-| #438 | Add details to “Missing Selector Annotation error” section                      | Needs work?    |                                                         |
+|  PR  |                                           Description                                          |        Recommendation       | Comment |
+|:----:|:----------------------------------------------------------------------------------------------:|:---------------------------:|---------|
+| #580 | Add missing Forward Reference data model error                                                 | Discuss                     |         |
+| #577 | Clarify that Duplicate Option Name is a data model error                                       | Discuss                     |         |
+| #576 | Forbid the logo as a valid expression                                                          | Merge                       |         |
+| #574 | Add markup as designed                                                                         | Merge                       |         |
+| #570 | Add :date and :time aliases                                                                    | Discuss                     |         |
+| #566 | Improve bidi isolation requirements                                                            | Discuss                     |         |
+| #564 | (Design) Default registry and MF1 compatibility matrix                                         | Discuss                     |         |
+| #562 | Add content-char as common root of simple-start-char, text-char, quoted-char and reserved-char | Discuss                     |         |
+| #560 | Add a <matchSIgnature> for :number, together with :ordinal and :plural aliases                 | Discuss                     |         |
+| #558 | Add <when> to help select the right <match>                                                    | Discuss                     |         |
+| #502 | Make option values options, defaulting to true                                                 | Discuss                     |         |
+| #450 | Define @attributes on expressions                                                              | Discuss (with #473)         |         |
+| #438 | Add details to “Missing Selector Annotation error” section                                     | Close (per 2023-12-11 call) |         |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
 ## Topic: Open Issue Review
 
 https://github.com/unicode-org/message-format-wg/issues
-Currently we have 62 open (was 62 last time).
-7 are resolved-candidate and proposed for close.
-3 are Agenda+ and proposed for discussion.
+Currently we have 38 open (was 46 last time).
+5 are resolved-candidate and proposed for close.
+6 are Agenda+ and proposed for discussion.
 
-
-
-| Issue |           Status           |            Description            |                  Chair's Recommendation                 |
-|:-----:|:--------------------------:|:---------------------------------:|:-------------------------------------------------------:|
-| #547  | Agenda+                    | Consider reserve syntax some more | Approve making reserved declaration only                |
-| #537  | Agenda+                    | [Discussion] {{Spannables}}       |                                                         |
-| #519  | Agenda+                    | Name syntax should align with XML | Close as part of #518/519 discussion above              |
-| #425  | Agenda+, resolve-candidate | Selection method expectations     | Close in favor of specific issues                       |
-| #376  | Agenda+                    | Allow constraints on arguments    | Reject                                                  |
-| #375  | Agenda+                    | What’s left to discuss on markup? | Close (we have a design document and discussion thread) |
-| #169  | Agenda+, resolve-candidate | Clarifications needed on XLIFF m  | Close (discuss)                                         |
+| Issue |           Status           |               Description              |   Chair's Recommendation   |
+|:-----:|:--------------------------:|:--------------------------------------:|:--------------------------:|
+| #579  | Agenda+                    | Security considerations section        | Discuss                    |
+| #547  | Agenda+                    | Consider reserve syntax some more      | Discuss                    |
+| #537  | Agenda+                    | [Discussion] {{Spannables}}            | Discuss                    |
+| #519  | Agenda+                    | Name syntax should align with XML      | Close (waiting on PR #574) |
+| #376  | Agenda+                    | Allow constraints on arguments         | Reject                     |
+| #169  | Agenda+, resolve-candidate | Clarifications needed on XLIFF mapping | Close (discuss)            |
 
 ## Topic: AOB?
 
