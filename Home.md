@@ -64,11 +64,14 @@ To request that the chair add an _issue_ to the agenda, add the label `Agenda+`
 To request that the chair add an agenda item, send email to the message-format-wg group email.
 
 
-## Topic: Agenda Review
-## Topic: Info Share
-
 ## Topic: Action Item Review
-## Face-to-Face update and logistics
+Write security considerations section (APP)
+Split errors and data model from formatting (APP)
+
+## Info Share
+
+## Face-to-Face replacement
+
 ## Topic: Progressing to Done
 
 The main blockers appear to be the following:
@@ -76,66 +79,67 @@ The main blockers appear to be the following:
 - ~~What’s in a name? (Does NCName fix our woes? Go to UAX31? what?)~~
 - ~~Quoting~~
 - ~~Format-to-Parts~~
-- Spannables
-- Expression Attributes
+- ~~Spannables~~
+- ~~Expression Attributes~~
 - Registry and default functions
 - Implementation and testing
 
-Official Schedule:
+
+Schedule:
 1. No new LDML45 issues after 15 January.
 2. All LDML45 issues resolved by end of F2F. Balloting alpha spec to occur 11 February.
 3. Beta spec and registry by 11 March.
 4. Can make limited changes thereafter, for issues discovered by implementers.
 5. Release 10 April as part of LDML45
 
-## Topic: Spannables
-_Resolve questions about the spec implementation_
-
+## Topic: Closing off scope for LDML45
 
 ## Topic: Default registry and MF1 compatibility matrix
-See PR #564
+
+## Topic: :string selector
 
 ## Topic: Active PR review
-
 Discussion of active PRs. We will merge or reject them in the call.
-The recommendation "discuss" is to ensure there is WG consensus before merging. 
-The recommendation "merge with edits" is to merge once existing comments have been addressed.
+The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
 
-|  PR  |                                           Description                                          |        Recommendation       | Comment |
-|:----:|:----------------------------------------------------------------------------------------------:|:---------------------------:|---------|
-| #580 | Add missing Forward Reference data model error                                                 | Discuss                     |         |
-| #577 | Clarify that Duplicate Option Name is a data model error                                       | Discuss                     |         |
-| #576 | Forbid the logo as a valid expression                                                          | Merge                       |         |
-| #574 | Add markup as designed                                                                         | Merge                       |         |
-| #570 | Add :date and :time aliases                                                                    | Discuss                     |         |
-| #566 | Improve bidi isolation requirements                                                            | Discuss                     |         |
-| #564 | (Design) Default registry and MF1 compatibility matrix                                         | Discuss                     |         |
-| #562 | Add content-char as common root of simple-start-char, text-char, quoted-char and reserved-char | Discuss                     |         |
-| #560 | Add a <matchSIgnature> for :number, together with :ordinal and :plural aliases                 | Discuss                     |         |
-| #558 | Add <when> to help select the right <match>                                                    | Discuss                     |         |
-| #502 | Make option values options, defaulting to true                                                 | Discuss                     |         |
-| #450 | Define @attributes on expressions                                                              | Discuss (with #473)         |         |
-| #438 | Add details to “Missing Selector Annotation error” section                                     | Close (per 2023-12-11 call) |         |
+
+|  PR  |                                           Description                                          |          Recommendation         |
+|:----:|:----------------------------------------------------------------------------------------------:|:-------------------------------:|
+| #594 |                              Add :string as formatter and selector                             |             Discuss             |
+| #593 |                               Split errors into their own section                              |              Merge              |
+| #588 |                               Add security considerations section                              |              Merge              |
+| #584 |                                    Add new terms to glossary                                   |        Discuss (post 45)        |
+| #582 |                          Allow options on closing markup placeholders                          |             Discuss             |
+| #577 | Clarify the Duplication Option Name is a data model error                                      | Merge (resolve needed)          |
+| #570 | Add :date and :time aliases                                                                    | Discuss                         |
+| #566 | Improve bidi isolation requirements                                                            |                                 |
+| #562 | Add content-char as common root of simple-start-char, text-char, quoted-char and reserved-char | Discuss                         |
+| #560 | Add a <matchSignature> for :number together with :ordinal and :plural aliases                  | Discuss                         |
+| #558 | Add <when> to help select the right <match>                                                    | Discuss (separate call pending) |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
 ## Topic: Open Issue Review
-
 https://github.com/unicode-org/message-format-wg/issues
-Currently we have 38 open (was 46 last time).
-5 are resolved-candidate and proposed for close.
+Currently we have 36 open (was 38 last time).
+7 are resolved-candidate and proposed for close.
 6 are Agenda+ and proposed for discussion.
+8 are Future (nor for this release)
+21 are LDML45
+8 require release triage
 
-| Issue |           Status           |               Description              |   Chair's Recommendation   |
-|:-----:|:--------------------------:|:--------------------------------------:|:--------------------------:|
-| #579  | Agenda+                    | Security considerations section        | Discuss                    |
-| #547  | Agenda+                    | Consider reserve syntax some more      | Discuss                    |
-| #537  | Agenda+                    | [Discussion] {{Spannables}}            | Discuss                    |
-| #519  | Agenda+                    | Name syntax should align with XML      | Close (waiting on PR #574) |
-| #376  | Agenda+                    | Allow constraints on arguments         | Reject                     |
-| #169  | Agenda+, resolve-candidate | Clarifications needed on XLIFF mapping | Close (discuss)            |
+
+
+| Issue |  Status |                   Description                   |   Chair's Recommendation  |
+|:-----:|:-------:|:-----------------------------------------------:|:-------------------------:|
+| #579  | Agenda+ | Security considerations section                 | Close (addressed by #588) |
+| #547  | Agenda+ | Consider syntax of reserved-statement some more | Close (obsolete?)         |
+| #519  | Agenda+ | Name syntax should align with XML               | Close (obsolete?)         |
+| #433  | Agenda+ | How to name string-match selector               | Discuss                   |
+| #408  | Agenda+ | Validate runtime types through the registry     | Discuss                   |
+| #407  | Agenda+ | Are regexes good enough to validate literals?   | Discuss                   |
 
 ## Topic: AOB?
 
