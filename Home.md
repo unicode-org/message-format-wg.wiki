@@ -29,7 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
-* 2024-01-08 STA
+* 2024-01-08 SCA
 * 2023-12-18 ECH, MED
 * 2023-12-11 SCA
 * 2023-12-04 RGN
