@@ -108,6 +108,13 @@ _We need to close this topic, which is the last material ABNF change under consi
 ## Topic: A name other than `:number` for plural selection
 _@mihnita filed #605 about the default selector behavior of `:number` (which is identical to `:plural`). Do we want to revisit that decision?_
 
+## Topic: MF1 formatters to **_not_** support
+_In #565 @aphillips proposes that we **not** support the following functionality that is in ICU MF1._
+* `spellout` (spells out numbers)
+* `duration` (formats long values as a time, that is, 123456 => 34:17:36) (_who uses this?!?_)
+* `choice` (deprecated by MF1)
+* number skeletons, date skeletons (we previously discussed that these could be `icu:skeleton` i.e. *NOT* in the default registry)
+
 ## Topic: Active PR review
 Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
