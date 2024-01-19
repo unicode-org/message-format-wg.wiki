@@ -71,8 +71,6 @@ Split errors and data model from formatting (APP)
 
 ## Info Share
 
-## Face-to-Face replacement
-
 ## Topic: Progressing to Done
 
 The main blockers appear to be the following:
@@ -93,11 +91,22 @@ Schedule:
 4. Can make limited changes thereafter, for issues discovered by implementers.
 5. Release 10 April as part of LDML45
 
-## Topic: Closing off scope for LDML45
-
 ## Topic: Default registry and MF1 compatibility matrix
 
-## Topic: :string selector
+## Topic: Pattern Initial Whitespace (#610)
+_Should we support whitespace before a complex message start? With what effect on simple messages?_
+
+## Topic: Modifying Our Goals
+_@macchiati is working on sending out a call for review to the wider CLDR and Unicode Member community. As part of that, he and I started to revise some of our documentation. In #609, we modify a number of our documented goals. Are we cool with these changes?_
+
+## Topic: Testing
+_@eemeli has brought us some starter tests. They are helpful, but incomplete. Let's discuss our testing approach and get volunteers to ensure we build a hearty test suite. Note that @echeran has an info share related to this._
+
+## Topic: Allow Options on Closing Markup Placeholders
+_We need to close this topic, which is the last material ABNF change under consideration._
+
+## Topic: A name other than `:number` for plural selection
+_@mihnita filed #605 about the default selector behavior of `:number` (which is identical to `:plural`). Do we want to revisit that decision?_
 
 ## Topic: Active PR review
 Discussion of active PRs. We will merge or reject them in the call.
