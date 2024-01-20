@@ -50,7 +50,7 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-01-15** 
+**2024-01-22** https://docs.google.com/document/d/1us_qISCknZksYuusDGN-cCC6zUIhhpReZEOGPw_QtDk/edit
 
 ## NOTE WELL
 
