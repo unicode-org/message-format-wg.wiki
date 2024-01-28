@@ -100,10 +100,13 @@ Schedule:
 
 
 ## Topic: Allow Options on Closing Markup Placeholders
-_We need to close this topic, which is the last material ABNF change under consideration._
 
-## Topic: Should we allow `*` if variant keys exhaust all possibilities
+## Topic: Should we require “*” if the variant keys exhaust all possibilities (#603)
 
+
+## Topic: Type validation in the registry (#408) and using regex to validate literals (#407)
+
+## Topic: Move design docs around (#616)
 
 ## Topic: MF1 formatters to **_not_** support
 _In #565 @aphillips proposes that we **not** support the following functionality that is in ICU MF1._
@@ -118,42 +121,38 @@ The recommendation "discuss" is to ensure there is WG consensus before merging. 
 Discussion of active PRs. We will merge or reject them in the call.
 
 
-
-|  PR  |                                           Description                                          |          Recommendation         |
-|:----:|:----------------------------------------------------------------------------------------------:|:-------------------------------:|
-| #594 |                              Add :string as formatter and selector                             |             Discuss             |
-| #593 |                               Split errors into their own section                              |              Merge              |
-| #588 |                               Add security considerations section                              |              Merge              |
-| #584 |                                    Add new terms to glossary                                   |        Discuss (post 45)        |
-| #582 |                          Allow options on closing markup placeholders                          |             Discuss             |
-| #577 | Clarify the Duplication Option Name is a data model error                                      | Merge (resolve needed)          |
-| #570 | Add :date and :time aliases                                                                    | Discuss                         |
-| #566 | Improve bidi isolation requirements                                                            |                                 |
-| #562 | Add content-char as common root of simple-start-char, text-char, quoted-char and reserved-char | Discuss                         |
-| #560 | Add a <matchSignature> for :number together with :ordinal and :plural aliases                  | Discuss                         |
-| #558 | Add <when> to help select the right <match>                                                    | Discuss (separate call pending) |
+|  PR  |                                  Description                                  |         Recommendation         |
+|:----:|:-----------------------------------------------------------------------------:|:------------------------------:|
+| #618 |                       Clean up MF1 compatibility matrix                       |              Merge             |
+| #616 |                     Add docs/design with accepted/rejected                    |             Discuss            |
+| #584 |                           Add new terms to glossary                           |             Future             |
+| #582 |                  Allow options on closing markup placeholders                 |             Discuss            |
+| #570 | Add :date and :time aliases                                                   | Discuss                        |
+| #560 | Add a <matchSignature> for :number together with :ordinal and :plural aliases | Discuss                        |
+| #558 | Add <when> to help select the right <match>                                   | Future (separate call pending) |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
-Currently we have 36 open (was 38 last time).
-7 are resolved-candidate and proposed for close.
-6 are Agenda+ and proposed for discussion.
-8 are Future (nor for this release)
-21 are LDML45
-8 require release triage
+
+Currently we have 29 open (was 36 last time).
+- 3 are resolved-candidate and proposed for close.
+- 6 are Agenda+ and proposed for discussion.
+- 12 are Future (nor for this release)
+- 14 are LDML45
+- 2 require release triage (#598, #561)
 
 
-
-| Issue |  Status |                   Description                   |   Chair's Recommendation  |
-|:-----:|:-------:|:-----------------------------------------------:|:-------------------------:|
-| #579  | Agenda+ | Security considerations section                 | Close (addressed by #588) |
-| #547  | Agenda+ | Consider syntax of reserved-statement some more | Close (obsolete?)         |
-| #519  | Agenda+ | Name syntax should align with XML               | Close (obsolete?)         |
-| #433  | Agenda+ | How to name string-match selector               | Discuss                   |
-| #408  | Agenda+ | Validate runtime types through the registry     | Discuss                   |
-| #407  | Agenda+ | Are regexes good enough to validate literals?   | Discuss                   |
+| Issue |                    Status                   |                            Description                            |                                Chair's Recommendation                                |
+|:-----:|:-------------------------------------------:|:-----------------------------------------------------------------:|:------------------------------------------------------------------------------------:|
+| #603  | Agenda+                                     | We should not require * if variant keys exhaust all possibilities | Discuss                                                                              |
+| #598  | Agenda+                                     | Reserved locally declared patterns                                | Discuss (recommend out-of-scope and nudge Unicode to make message-resource official) |
+| #565  | Agenda+                                     | Missing MF1 functionality to consider for MF2                     | Discuss                                                                              |
+| #561  | Agenda+                                     | Extending the registry is not defined and difficult               | Triage (recommend Future)                                                            |
+| #408  | Agenda+                                     | Validate runtime types through the registry                       | Discuss                                                                              |
+| #407  | Agenda+                                     | Are regexes good enough to validate literals?                     | Discuss                                                                              |
+| #558  | Add <when> to help select the right <match> | Future (separate call pending)                                    |                                                                                      |
 
 ## Topic: AOB?
 
