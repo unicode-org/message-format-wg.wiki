@@ -29,6 +29,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2024-01-22 STA
 * 2024-01-15 MIH
 * 2024-01-08 SCA
 * 2023-12-18 ECH, MED
@@ -50,11 +51,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-01-22** https://docs.google.com/document/d/1us_qISCknZksYuusDGN-cCC6zUIhhpReZEOGPw_QtDk/edit
+**2024-01-29** https://docs.google.com/document/d/1JbgYc4qp2OeoEaopSCJ67i5nNbx3P5BB8DIhYSNkd5Y/edit
 
 ## NOTE WELL
 
-The next meeting will be 15 January 2024 and is a regularly scheduled teleconference.
+The next meeting will be 29 January 2024 and is a regularly scheduled teleconference.
 
 ## Homework
 
@@ -66,8 +67,9 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 
 ## Topic: Action Item Review
-Write security considerations section (APP)
-Split errors and data model from formatting (APP)
+
+- Testing: please coordinate with ECH and EAO (MRR)
+- Please work on documenting the use-cases for options on markup close (MIH and STA)
 
 ## Info Share
 
@@ -93,20 +95,15 @@ Schedule:
 
 ## Topic: Default registry and MF1 compatibility matrix
 
-## Topic: Pattern Initial Whitespace (#610)
-_Should we support whitespace before a complex message start? With what effect on simple messages?_
-
-## Topic: Modifying Our Goals
-_@macchiati is working on sending out a call for review to the wider CLDR and Unicode Member community. As part of that, he and I started to revise some of our documentation. In #609, we modify a number of our documented goals. Are we cool with these changes?_
 
 ## Topic: Testing
-_@eemeli has brought us some starter tests. They are helpful, but incomplete. Let's discuss our testing approach and get volunteers to ensure we build a hearty test suite. Note that @echeran has an info share related to this._
+
 
 ## Topic: Allow Options on Closing Markup Placeholders
 _We need to close this topic, which is the last material ABNF change under consideration._
 
-## Topic: A name other than `:number` for plural selection
-_@mihnita filed #605 about the default selector behavior of `:number` (which is identical to `:plural`). Do we want to revisit that decision?_
+## Topic: Should we allow `*` if variant keys exhaust all possibilities
+
 
 ## Topic: MF1 formatters to **_not_** support
 _In #565 @aphillips proposes that we **not** support the following functionality that is in ICU MF1._
