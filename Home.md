@@ -29,6 +29,8 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2024-02-12 MIH
+* 2024-02-05 SCA
 * 2024-01-29 TIM
 * 2024-01-22 STA
 * 2024-01-15 MIH
@@ -52,11 +54,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-02-05** https://docs.google.com/document/d/1pwWoK9b-RfA3ZiJlkp7YDOOvw-gETMN_sHt7_r5WXmM/edit
+
 
 ## NOTE WELL
 
-The next meeting will be 5 February 2024 and is a regularly scheduled teleconference.
+The next meeting will be 13 February 2024 and is a **_Virtual Face-to-Face_** call.
 
 ## Homework
 
@@ -69,8 +71,7 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ## Topic: Action Item Review
 
-- Testing: please coordinate with ECH and EAO (MRR)
-- Please work on documenting the use-cases for options on markup close (MIH and STA)
+
 
 ## Info Share
 
