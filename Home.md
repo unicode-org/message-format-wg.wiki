@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240213T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240214T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -56,9 +56,11 @@ Recent scribes:
 
 **2024-02-13** _Face to Face_ https://docs.google.com/document/d/1NSeimrSFzuKxne7BHmuo4Nseusa1Gfoif0fBdbF2obU/edit
 
+**2024-02-14** _Face to Face_ https://docs.google.com/document/d/1f2l5J5G8HS42JSO_uu1E_XozrrsnOnduQhZT1_B7obc/edit
+
 ## NOTE WELL
 
-The next meeting will be 13 February 2024 and is a **_Virtual Face-to-Face_** call.
+The next meeting will be 14 February 2024 and is a **_Virtual Face-to-Face_** call.
 
 ## Homework
 
