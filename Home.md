@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240214T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240226T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -29,6 +29,8 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+
+* 2024-02-xx everyone
 * 2024-02-12 MIH
 * 2024-02-05 SCA
 * 2024-01-29 TIM
@@ -54,13 +56,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-02-13** _Face to Face_ https://docs.google.com/document/d/1NSeimrSFzuKxne7BHmuo4Nseusa1Gfoif0fBdbF2obU/edit
-
-**2024-02-14** _Face to Face_ https://docs.google.com/document/d/1f2l5J5G8HS42JSO_uu1E_XozrrsnOnduQhZT1_B7obc/edit
+**2024-02-26** _Regular Teleconference_ https://docs.google.com/document/d/12Xq8-EYKZ8P6ietYJ7UyZI-2kYeT4yHRTxmQA5l8gw0/edit
 
 ## NOTE WELL
 
-The next meeting will be 14 February 2024 and is a **_Virtual Face-to-Face_** call.
+The next meeting will be 26 February 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -97,66 +97,50 @@ Schedule:
 4. Can make limited changes thereafter, for issues discovered by implementers.
 5. Release 10 April as part of LDML45
 
-## Topic: Default registry and MF1 compatibility matrix
-
-
-## Topic: Testing
-
-
-## Topic: Allow Options on Closing Markup Placeholders
-
-## Topic: Should we require “*” if the variant keys exhaust all possibilities (#603)
-
-
-## Topic: Type validation in the registry (#408) and using regex to validate literals (#407)
-
-## Topic: Move design docs around (#616)
-
-## Topic: MF1 formatters to **_not_** support
-_In #565 @aphillips proposes that we **not** support the following functionality that is in ICU MF1._
-* `spellout` (spells out numbers)
-* `duration` (formats long values as a time, that is, 123456 => 34:17:36) (_who uses this?!?_)
-* `choice` (deprecated by MF1)
-* number skeletons, date skeletons (we previously discussed that these could be `icu:skeleton` i.e. *NOT* in the default registry)
 
 ## Topic: Active PR review
 Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-
-|  PR  |                                  Description                                  |         Recommendation         |
-|:----:|:-----------------------------------------------------------------------------:|:------------------------------:|
-| #618 |                       Clean up MF1 compatibility matrix                       |              Merge             |
-| #616 |                     Add docs/design with accepted/rejected                    |             Discuss            |
-| #584 |                           Add new terms to glossary                           |             Future             |
-| #582 |                  Allow options on closing markup placeholders                 |             Discuss            |
-| #570 | Add :date and :time aliases                                                   | Discuss                        |
-| #560 | Add a <matchSignature> for :number together with :ordinal and :plural aliases | Discuss                        |
-| #558 | Add <when> to help select the right <match>                                   | Future (separate call pending) |
+| PR   | Description                                                                        | Recommendation |
+|------|------------------------------------------------------------------------------------|----------------|
+| #688 | Reserved the “u” namespace                                                         | Merge          |
+| #687 | Require ISO8601 date or datetime literals                                          | Discuss        |
+| #686 | Add note to “Function Resolution” section about function argument and result types | Discuss        |
+| #684 | Address #683: make registry data model non-TP                                      | Merge          |
+| #682 | Require null characters to be escaped as \0                                        | Discuss        |
+| #681 | Add note about XML C0 characters adding restrictions                               | Merge          |
+| #673 | Fix whitespace conformance to match UAX31                                          | Discuss        |
+| #651 | Review data model                                                                  | Close          |
+| #646 | Update spec as if PR #645 were accepted                                            | LDML46         |
+| #645 | Add design doc for dataflow composability (#515)                                   | LDML46.        |
+| #634 | Design doc to capture registry maintenance                                         | LDML46         |
+| #584 | Add new terms to glossary                                                          | Future         |
+| #558 | Add <when> to help select the right <match>                                        | Future         |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 29 open (was 36 last time).
-- 3 are resolved-candidate and proposed for close.
-- 6 are Agenda+ and proposed for discussion.
-- 12 are Future (nor for this release)
-- 14 are LDML45
-- 2 require release triage (#598, #561)
+Currently we have 39 open (was 26 last time).
+- 0 are resolved-candidate and proposed for close.
+- 8 are Agenda+ and proposed for discussion.
+- 15 are Future or LDML46
+- 13 are LDML45
 
 
-| Issue |                    Status                   |                            Description                            |                                Chair's Recommendation                                |
-|:-----:|:-------------------------------------------:|:-----------------------------------------------------------------:|:------------------------------------------------------------------------------------:|
-| #603  | Agenda+                                     | We should not require * if variant keys exhaust all possibilities | Discuss                                                                              |
-| #598  | Agenda+                                     | Reserved locally declared patterns                                | Discuss (recommend out-of-scope and nudge Unicode to make message-resource official) |
-| #565  | Agenda+                                     | Missing MF1 functionality to consider for MF2                     | Discuss                                                                              |
-| #561  | Agenda+                                     | Extending the registry is not defined and difficult               | Triage (recommend Future)                                                            |
-| #408  | Agenda+                                     | Validate runtime types through the registry                       | Discuss                                                                              |
-| #407  | Agenda+                                     | Are regexes good enough to validate literals?                     | Discuss                                                                              |
-| #558  | Add <when> to help select the right <match> | Future (separate call pending)                                    |                                                                                      |
+| Issue | Description                                                             | Recommendation |
+|-------|-------------------------------------------------------------------------|----------------|
+| #689  | [FEEDBACK] the `2-digit` datetime field option values need to be quoted | Discuss        |
+| #683  | Update status of registry spec for TP                                   | See PR #684    |
+| #680  | Restrict literals for :date and :time                                   | Discuss        |
+| #678  | Define `resolved value` formally`                                       | Discuss        |
+| #665  | Bring back option `timeZone` and restrict literals for :date and :time` | Discuss        |
+| #664  | Remove :number (etc) support for notation and compactDisplay            | Discuss        |
+| #661  | [FEEDBACK] Improve bidi layout                                          | See PR #673    |
+| #635  | Some red flags with the current grammar for reserved-statement          | Discuss        |
 
 ## Topic: AOB?
 
