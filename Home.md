@@ -86,13 +86,13 @@ The main blockers appear to be the following:
 - ~~Format-to-Parts~~
 - ~~Spannables~~
 - ~~Expression Attributes~~
-- Registry and default functions
+- ~~Registry and default functions~~
 - Implementation and testing
 
 
 Schedule:
 1. No new LDML45 issues after 15 January.
-2. All LDML45 issues resolved by end of F2F. Balloting alpha spec to occur 11 February.
+2. All LDML45 issues resolved by end of F2F. Balloting alpha spec to occur ~~11 February~~.
 3. Beta spec and registry by 11 March.
 4. Can make limited changes thereafter, for issues discovered by implementers.
 5. Release 10 April as part of LDML45
