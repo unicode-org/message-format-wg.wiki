@@ -58,13 +58,12 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-03-18** _Regular Teleconference_ 
+**2024-03-18** _Regular Teleconference_ https://docs.google.com/document/d/1SJJto1s-qqqIo5oMSZTQhnAiQEFvc_v8aMX-AepjX4E/edit
 
 ## NOTE WELL
 
 The next meeting will be 18 March 2024 and is a **_Regular WG Teleconference_** call.
 
-The meeting of 11 March 2024 is **CANCELLED**
 
 ## Homework
 
@@ -83,23 +82,7 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ## Topic: Progressing to Done
 
-The main blockers appear to be the following:
-- ~~Beautification of the syntax discussion~~
-- ~~What’s in a name? (Does NCName fix our woes? Go to UAX31? what?)~~
-- ~~Quoting~~
-- ~~Format-to-Parts~~
-- ~~Spannables~~
-- ~~Expression Attributes~~
-- ~~Registry and default functions~~
-- Implementation and testing
-
-
-Schedule:
-1. No new LDML45 issues after 15 January.
-2. All LDML45 issues resolved by end of F2F. Balloting alpha spec to occur ~~11 February~~.
-3. Beta spec and registry by 11 March.
-4. Can make limited changes thereafter, for issues discovered by implementers.
-5. Release 10 April as part of LDML45
+The final spec for Tech Preview is due 9 April.
 
 
 ## Topic: Active PR review
@@ -109,12 +92,10 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 | PR   | Description                                                                        | Recommendation |
 |------|------------------------------------------------------------------------------------|----------------|
-| #688 | Reserved the “u” namespace                                                         | Merge          |
-| #687 | Require ISO8601 date or datetime literals                                          | Discuss        |
-| #686 | Add note to “Function Resolution” section about function argument and result types | Discuss        |
-| #684 | Address #683: make registry data model non-TP                                      | Merge          |
-| #682 | Require null characters to be escaped as \0                                        | Discuss        |
-| #681 | Add note about XML C0 characters adding restrictions                               | Merge          |
+| #730/#731 | Disallow whitespace as the first character of reserved-body in reserved-statement | Discuss    |
+| #728 | Add "resolved values" section to formatting                                        | Discuss        |
+| #719 | Remove references to "RangeError" in tests                                         | Merge          |
+| #704 | Address #703: make syntax/data model fallback clear                                | LDML46         |
 | #673 | Fix whitespace conformance to match UAX31                                          | Discuss        |
 | #651 | Review data model                                                                  | Close          |
 | #646 | Update spec as if PR #645 were accepted                                            | LDML46         |
@@ -128,23 +109,19 @@ Discussion of active PRs. We will merge or reject them in the call.
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 39 open (was 26 last time).
-- 0 are resolved-candidate and proposed for close.
-- 8 are Agenda+ and proposed for discussion.
-- 15 are Future or LDML46
-- 13 are LDML45
+Currently we have 50 open (was 39 last time).
+- 12 are `Preview-Feedback`
+- 1 is `resolve-candidate` and proposed for close.
+- 2 are `Agenda+` and proposed for discussion.
+- 20 are `Future` or `LDML46`
+- 11 are LDML45
 
 
 | Issue | Description                                                             | Recommendation |
 |-------|-------------------------------------------------------------------------|----------------|
-| #689  | [FEEDBACK] the `2-digit` datetime field option values need to be quoted | Discuss        |
-| #683  | Update status of registry spec for TP                                   | See PR #684    |
-| #680  | Restrict literals for :date and :time                                   | Discuss        |
-| #678  | Define `resolved value` formally`                                       | Discuss        |
-| #665  | Bring back option `timeZone` and restrict literals for :date and :time` | Discuss        |
-| #664  | Remove :number (etc) support for notation and compactDisplay            | Discuss        |
-| #661  | [FEEDBACK] Improve bidi layout                                          | See PR #673    |
-| #635  | Some red flags with the current grammar for reserved-statement          | Discuss        |
+| #711  | Acknowledgements list                                                   | Discuss        |
+| #706  | We needs a list of possible error codes                                 | Discuss        |
+| #586  | Normative requirements for markup handling                              | Discuss        |
 
 ## Topic: AOB?
 
