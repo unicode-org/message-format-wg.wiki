@@ -30,6 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-03-18 MIH
 * 2024-03-04 RGN
 * 2024-02-26 ECH
 * 2024-02-xx everyone
