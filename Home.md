@@ -30,6 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-03-25 TIM
 * 2024-03-18 MIH
 * 2024-03-04 RGN
 * 2024-02-26 ECH
@@ -59,12 +60,13 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-03-25** _Regular Teleconference_ https://docs.google.com/document/d/1NKbalmwt3PLThWwXsB9iYYYHwgTgY5NaaYGlaypa49o/edit
+**2024-04-08** _Regular Teleconference_ https://docs.google.com/document/d/1vBJRMKhKgmTqTeP-xoUEuhOqeH64AzW4mWx4qrElSZE/edit
 
 ## NOTE WELL
 
-The next meeting will be 25 March 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 8 April 2024 and is a **_Regular WG Teleconference_** call.
 
+There will be no meeting on 1 April in observation of Easter / April Fool's Day.
 
 ## Homework
 
