@@ -91,26 +91,25 @@ Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-|  PR  |                                    Description                                    |          Recommendation         |
-|:----:|:---------------------------------------------------------------------------------:|:-------------------------------:|
-| #762 | Remove registry.dtd and registry.xml from Tech Preview                            | Merge                           |
-| #761 | Tests for invalid number literals                                                 | Merge                           |
-| #760 | Remove expected output from date/time formatter tests                             | Merge (but discuss)             |
-| #757 | Tech Preview Blog Post                                                            | Merge                           |
-| #755 | [DESIGN] Effect of selectors on placeholders                                      | Not ready                       |
-| #754 | [DESIGN] Bidi usability                                                           | Merge                           |
-| #753 | Add design doc on function composition                                            | Discuss                         |
-| #745 | A few proposed tweaks…                                                            | Discuss                         |
-| #744 | Fix design doc                                                                    | Merge                           |
-| #743 | Collapse all escapes                                                              | Future?                         |
-| #741 | Define non-negative integer option                                                | Discuss                         |
-| #740 | Remove tests…                                                                     | Close                           |
-| #731 | Disallow whitespace as the first character of reserved-body in reserved-statement | Merge, update text PR to follow |
-| #728 | Add "resolved values" section to formatting                                       | Discuss                         |
-| #719 | Remove references to "RangeError" in tests                                        | Merge                           |
-| #704 | Address #703: make syntax/data model fallback clear                               | LDML46                          |
-| #673 | Fix whitespace conformance to match UAX31                                         | Discuss                         |
-| #646 | Update spec as if PR #645 were accepted                                           | LDML46                          |
+|  PR  |                       Description                      |              Recommendation             |
+|:----:|:------------------------------------------------------:|:---------------------------------------:|
+| #762 | Remove registry.dtd and registry.xml from Tech Preview | Merge                                   |
+| #761 | Tests for invalid number literals                      | Merge                                   |
+| #760 | Remove expected output from date/time formatter tests  | Merge (but discuss)                     |
+| #757 | Tech Preview Blog Post                                 | Merge                                   |
+| #755 | [DESIGN] Effect of selectors on placeholders           | Not ready                               |
+| #754 | [DESIGN] Bidi usability                                | Merge                                   |
+| #753 | Add design doc on function composition                 | LDML46                                  |
+| #744 | Fix design doc                                         | Merge (approved, waiting on bearfriend) |
+| #743 | Collapse all escape sequence rules into one            | LDML46                                  |
+| #728 | Add "resolved values" section to formatting            | LDML46                                  |
+| #704 | Address #703: make syntax/data model fallback clear    | LDML46                                  |
+| #673 | Fix whitespace conformance to match UAX31              | LDML46                                  |
+| #646 | Update spec as if PR #645 were accepted                | LDML46                                  |
+| #645 | Add design doc for dataflow for composability          | LDML46                                  |
+| #634 | Design doc to capture registry maintenance             | LDML46                                  |
+| #584 | Add new terms to glossary                              | LDML46                                  |
+| #558 | Add <when> to help select the right <match>            | LDML46                                  |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
