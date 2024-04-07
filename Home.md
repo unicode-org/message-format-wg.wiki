@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240325T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240408T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -66,8 +66,6 @@ Recent scribes:
 
 The next meeting will be 8 April 2024 and is a **_Regular WG Teleconference_** call.
 
-There will be no meeting on 1 April in observation of Easter / April Fool's Day.
-
 ## Homework
 
 
@@ -93,38 +91,45 @@ Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-| PR   | Description                                                                        | Recommendation |
-|------|------------------------------------------------------------------------------------|----------------|
-| #730/#731 | Disallow whitespace as the first character of reserved-body in reserved-statement | Discuss    |
-| #728 | Add "resolved values" section to formatting                                        | Discuss        |
-| #719 | Remove references to "RangeError" in tests                                         | Merge          |
-| #704 | Address #703: make syntax/data model fallback clear                                | LDML46         |
-| #673 | Fix whitespace conformance to match UAX31                                          | Discuss        |
-| #651 | Review data model                                                                  | Close          |
-| #646 | Update spec as if PR #645 were accepted                                            | LDML46         |
-| #645 | Add design doc for dataflow composability (#515)                                   | LDML46.        |
-| #634 | Design doc to capture registry maintenance                                         | LDML46         |
-| #584 | Add new terms to glossary                                                          | Future         |
-| #558 | Add <when> to help select the right <match>                                        | Future         |
+|  PR  |                                    Description                                    |          Recommendation         |
+|:----:|:---------------------------------------------------------------------------------:|:-------------------------------:|
+| #762 | Remove registry.dtd and registry.xml from Tech Preview                            | Merge                           |
+| #761 | Tests for invalid number literals                                                 | Merge                           |
+| #760 | Remove expected output from date/time formatter tests                             | Merge (but discuss)             |
+| #757 | Tech Preview Blog Post                                                            | Merge                           |
+| #755 | [DESIGN] Effect of selectors on placeholders                                      | Not ready                       |
+| #754 | [DESIGN] Bidi usability                                                           | Merge                           |
+| #753 | Add design doc on function composition                                            | Discuss                         |
+| #745 | A few proposed tweaks…                                                            | Discuss                         |
+| #744 | Fix design doc                                                                    | Merge                           |
+| #743 | Collapse all escapes                                                              | Future?                         |
+| #741 | Define non-negative integer option                                                | Discuss                         |
+| #740 | Remove tests…                                                                     | Close                           |
+| #731 | Disallow whitespace as the first character of reserved-body in reserved-statement | Merge, update text PR to follow |
+| #728 | Add "resolved values" section to formatting                                       | Discuss                         |
+| #719 | Remove references to "RangeError" in tests                                        | Merge                           |
+| #704 | Address #703: make syntax/data model fallback clear                               | LDML46                          |
+| #673 | Fix whitespace conformance to match UAX31                                         | Discuss                         |
+| #646 | Update spec as if PR #645 were accepted                                           | LDML46                          |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 50 open (was 39 last time).
-- 12 are `Preview-Feedback`
-- 1 is `resolve-candidate` and proposed for close.
-- 2 are `Agenda+` and proposed for discussion.
-- 20 are `Future` or `LDML46`
-- 11 are LDML45
+Currently we have 56 open (was 53 last time).
+- 14 are Preview-Feedback
+- 0 are resolve-candidate and proposed for close.
+- 1 is Agenda+ and proposed for discussion.
+- 29 are Future or LDML46
+- 9 are LDML45
 
 
-| Issue | Description                                                             | Recommendation |
-|-------|-------------------------------------------------------------------------|----------------|
-| #711  | Acknowledgements list                                                   | Discuss        |
-| #706  | We needs a list of possible error codes                                 | Discuss        |
-| #586  | Normative requirements for markup handling                              | Discuss        |
+| Issue |                  Description                  |         Recommendation         |
+|:-----:|:---------------------------------------------:|:------------------------------:|
+| #706  | We needs a list of possible error codes       | Discuss                        |
+| #626  | Fix “function resolution” to handle selectors | Discuss (propose moving to 46) |
+| #589  | Consider forbidding pass-through .local       | Discuss (propose reject)       |
 
 ## Topic: AOB?
 
