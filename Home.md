@@ -82,9 +82,14 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ## Info Share
 
-## Topic: Progressing to Done
+## Topic: Tech Preview
+We are now in the Tech Preview period.
+- `LDML45-Tech-Preview` branch created
+- release created
 
-The final spec for Tech Preview is due 9 April.
+## Adding a new test schema (#767)
+
+## Planning for v46 work
 
 
 ## Topic: Active PR review
@@ -92,37 +97,36 @@ Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-|  PR  |                       Description                      |              Recommendation             |
-|:----:|:------------------------------------------------------:|:---------------------------------------:|
-| #762 | Remove registry.dtd and registry.xml from Tech Preview | Merge                                   |
-| #761 | Tests for invalid number literals                      | Merge                                   |
-| #760 | Remove expected output from date/time formatter tests  | Merge (but discuss)                     |
-| #757 | Tech Preview Blog Post                                 | Merge                                   |
-| #755 | [DESIGN] Effect of selectors on placeholders           | Not ready                               |
-| #754 | [DESIGN] Bidi usability                                | Merge                                   |
-| #753 | Add design doc on function composition                 | LDML46                                  |
-| #744 | Fix design doc                                         | Merge (approved, waiting on bearfriend) |
-| #743 | Collapse all escape sequence rules into one            | LDML46                                  |
-| #728 | Add "resolved values" section to formatting            | LDML46                                  |
-| #704 | Address #703: make syntax/data model fallback clear    | LDML46                                  |
-| #673 | Fix whitespace conformance to match UAX31              | LDML46                                  |
-| #646 | Update spec as if PR #645 were accepted                | LDML46                                  |
-| #645 | Add design doc for dataflow for composability          | LDML46                                  |
-| #634 | Design doc to capture registry maintenance             | LDML46                                  |
-| #584 | Add new terms to glossary                              | LDML46                                  |
-| #558 | Add <when> to help select the right <match>            | LDML46                                  |
+|  PR  |                     Description                     |              Recommendation             |
+|:----:|:---------------------------------------------------:|:---------------------------------------:|
+| #768 | Provide link to MDN for options and their values    | Discuss                                 |
+| #767 | Add new test schema                                 | Discuss                                 |
+| #765 | Linkify the specification                           | Merge (non-normative)                   |
+| #757 | Tech Preview Blog Post                              | Merge                                   |
+| #755 | [DESIGN] Effect of selectors on placeholders        | Not ready                               |
+| #754 | [DESIGN] Bidi usability                             | Merge                                   |
+| #753 | Add design doc on function composition              | LDML46                                  |
+| #744 | Fix design doc                                      | Merge (approved, waiting on bearfriend) |
+| #743 | Collapse all escape sequence rules into one         | LDML46                                  |
+| #728 | Add "resolved values" section to formatting         | LDML46                                  |
+| #704 | Address #703: make syntax/data model fallback clear | LDML46                                  |
+| #673 | Fix whitespace conformance to match UAX31           | LDML46                                  |
+| #646 | Update spec as if PR #645 were accepted             | LDML46                                  |
+| #645 | Add design doc for dataflow for composability       | LDML46                                  |
+| #634 | Design doc to capture registry maintenance          | LDML46                                  |
+| #584 | Add new terms to glossary                           | LDML46                                  |
+| #558 | Add <when> to help select the right <match>         | LDML46                                  |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 56 open (was 53 last time).
+Currently we have 56 open (was 56 last time).
 - 14 are Preview-Feedback
 - 0 are resolve-candidate and proposed for close.
-- 1 is Agenda+ and proposed for discussion.
-- 29 are Future or LDML46
-- 9 are LDML45
+- 0 are Agenda+ and proposed for discussion.
+- 3 are LDML45
 
 
 | Issue |                  Description                  |         Recommendation         |
