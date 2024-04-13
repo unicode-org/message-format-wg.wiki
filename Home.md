@@ -65,7 +65,7 @@ Recent scribes:
 
 ## NOTE WELL
 
-The next meeting will be 8 April 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 15 April 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
