@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240415T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240422T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -30,6 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-04-15 MIH
 * 2024-04-08 MRR
 * 2024-03-25 TIM
 * 2024-03-18 MIH
@@ -61,11 +62,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-04-15** _Regular Teleconference_ https://docs.google.com/document/d/1GpM1hsYQ_lHEuqQrtCxC9fNmHJ4t-h91AUyAjxJ2ths/edit
+**2024-04-22** _Regular Teleconference_ https://docs.google.com/document/d/1XieJeRJTNmxNfrZRaJYLPEq_JEJzU99xUVy_PsjarXM/edit
 
 ## NOTE WELL
 
-The next meeting will be 15 April 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 22 April 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
