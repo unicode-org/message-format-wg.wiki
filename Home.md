@@ -99,32 +99,33 @@ Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-|  PR  |                     Description                     |              Recommendation             |
-|:----:|:---------------------------------------------------:|:---------------------------------------:|
-| #768 | Provide link to MDN for options and their values    | Discuss                                 |
-| #767 | Add new test schema                                 | Discuss                                 |
-| #765 | Linkify the specification                           | Merge (non-normative)                   |
-| #757 | Tech Preview Blog Post                              | Merge                                   |
-| #755 | [DESIGN] Effect of selectors on placeholders        | Not ready                               |
-| #754 | [DESIGN] Bidi usability                             | Merge                                   |
-| #753 | Add design doc on function composition              | LDML46                                  |
-| #744 | Fix design doc                                      | Merge (approved, waiting on bearfriend) |
-| #743 | Collapse all escape sequence rules into one         | LDML46                                  |
-| #728 | Add "resolved values" section to formatting         | LDML46                                  |
-| #704 | Address #703: make syntax/data model fallback clear | LDML46                                  |
-| #673 | Fix whitespace conformance to match UAX31           | LDML46                                  |
-| #646 | Update spec as if PR #645 were accepted             | LDML46                                  |
-| #645 | Add design doc for dataflow for composability       | LDML46                                  |
-| #634 | Design doc to capture registry maintenance          | LDML46                                  |
-| #584 | Add new terms to glossary                           | LDML46                                  |
-| #558 | Add <when> to help select the right <match>         | LDML46                                  |
+|  PR  |                         Description                         |              Recommendation             |
+|:----:|:-----------------------------------------------------------:|:---------------------------------------:|
+| #776 | Avoid presumptive use of ‘always’                           | Merge                                   |
+| #775 | Define missing definitions for ‘variables’                  | Merge                                   |
+| #774 | Refactor errors, adding section for Message Function Errors | Discuss                                 |
+| #773 | Add note about updates adding options causing errors        | Merge                                   |
+| #769 | Add test:number and test:plural function definitions        | Discuss                                 |
+| #767 | Add new test schema                                         | Discuss                                 |
+| #755 | [DESIGN] Effect of selectors on placeholders                | Discuss                                 |
+| #753 | Add design doc on function composition                      | LDML46                                  |
+| #744 | Fix design doc                                              | Merge (approved, waiting on bearfriend) |
+| #743 | Collapse all escape sequence rules into one                 | LDML46                                  |
+| #728 | Add "resolved values" section to formatting                 | LDML46                                  |
+| #704 | Address #703: make syntax/data model fallback clear         | LDML46                                  |
+| #673 | Fix whitespace conformance to match UAX31                   | LDML46                                  |
+| #646 | Update spec as if PR #645 were accepted                     | LDML46                                  |
+| #645 | Add design doc for dataflow for composability               | LDML46                                  |
+| #634 | Design doc to capture registry maintenance                  | LDML46                                  |
+| #584 | Add new terms to glossary                                   | LDML46                                  |
+| #558 | Add <when> to help select the right <match>                 | LDML46                                  |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 56 open (was 56 last time).
+Currently we have 55 open (was 56 last time).
 - 14 are Preview-Feedback
 - 0 are resolve-candidate and proposed for close.
 - 0 are Agenda+ and proposed for discussion.
@@ -133,9 +134,7 @@ Currently we have 56 open (was 56 last time).
 
 | Issue |                  Description                  |         Recommendation         |
 |:-----:|:---------------------------------------------:|:------------------------------:|
-| #706  | We needs a list of possible error codes       | Discuss                        |
-| #626  | Fix “function resolution” to handle selectors | Discuss (propose moving to 46) |
-| #589  | Consider forbidding pass-through .local       | Discuss (propose reject)       |
+| #738  | Is it an error to pass a bad option to a function? | Addressed by #774         |
 
 ## Topic: AOB?
 
