@@ -139,6 +139,34 @@ Currently we have 55 open (was 56 last time).
 |:-----:|:---------------------------------------------:|:------------------------------:|
 | #738  | Is it an error to pass a bad option to a function? | Addressed by #774         |
 
+## Topic: Design Status
+
+What is the status of our various design docs?
+
+|                   Doc                  |                                                                Description                                                               |       Status      |
+|:--------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------:|:-----------------:|
+| beauty-contest                         | Choose between syntax options                                                                                                            | Closed - obsolete |
+| bidi-usability                         | Manage bidi isolation                                                                                                                    | Proposed          |
+| builtin-registry-capabilities          | Tech Preview default registry definition                                                                                                 | Accepted          |
+| code-mode-introducer                   | Choose the pattern for complex messages                                                                                                  | Accepted (*)      |
+| data-driven-tests                      | Capture the planned approach for the test suite                                                                                          | Proposed          |
+| default-registry-and-mf1-compatibility | Define the functions necessary for the tech preview                                                                                      | Accepted          |
+| delimiting-variant-patterns            | Balloting of complex message handling                                                                                                    | Accepted          |
+| exact-match-selector-options           | Choose the name for the “exact match” selector function (this is `:string`)                                                              | Accepted          |
+| expression-attributes                  | Define how attributes may be attached to expressions                                                                                     | Proposed          |
+| formatted-parts                        | Define how format-to-parts works                                                                                                         | NOT accepted      |
+| number-selection                       | Define how selection on numbers happens                                                                                                  | Accepted          |
+| open-close-placeholders                | Describe the use cases and requirements for placeholders that enclose parts of a pattern                                                 | Accepted          |
+| overriding-extending-namespacing       | Defines how externally-authored functions can appear in a message; how externally authored options can appear; and effect of namespacing | Accepted          |
+| pattern-exterior-whitespace            | Specify how whitespace inside of a pattern (at the start/end) works                                                                      | Accepted          |
+| quoted-literals                        | Document the rationale for including quoted literals in MF and for choosing the \| as the quote symbol                                   | Accepted (*)      |
+| selection-declaration                  | Define what effect (if any) the annotation of a selector has on subsequence placeholders                                                 | Proposed          |
+| selection-matching-options             | Discussion doc used in choosing the type of matching used                                                                                | Obsolete          |
+| string-selection-formatting            | Define how selection and formatting of string values takes place.                                                                        | Accepted          |
+| syntax-exploration-2                   | Balloting of the revised syntax used in the Tech Preview                                                                                 | Obsolete          |
+| variable-mutability                    | Describe how variables are named and how externally passed variables and internally defined variables interact                           | Accepted          |
+| variants                               | A collection of message examples which require a branching logic to handle grammatical variations                                        | Obsolete          |
+
 ## Topic: AOB?
 
 
