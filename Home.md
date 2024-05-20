@@ -148,13 +148,13 @@ What is the status of our various design docs?
 | builtin-registry-capabilities          | Tech Preview default registry definition                                                                                                 | Accepted          |
 | code-mode-introducer                   | Choose the pattern for complex messages                                                                                                  | Accepted (*)      |
 | data-driven-tests                      | Capture the planned approach for the test suite                                                                                          | Proposed          |
-| dataflow-composability |               | Define how functions can consume results from other functions (composition) | Proposed |
+| dataflow-composability                 | Define how functions can consume results from other functions (composition) | Proposed |
 | default-registry-and-mf1-compatibility | Define the functions necessary for the tech preview                                                                                      | Accepted          |
 | delimiting-variant-patterns            | Balloting of complex message handling                                                                                                    | Accepted          |
 | exact-match-selector-options           | Choose the name for the “exact match” selector function (this is `:string`)                                                              | Accepted          |
 | expression-attributes                  | Define how attributes may be attached to expressions                                                                                     | Proposed          |
 | formatted-parts                        | Define how format-to-parts works                                                                                                         | NOT accepted      |
-| function-composition-part-1 |          | Provide background for specifying the meaning of function composition | Proposed |
+| function-composition-part-1            | Provide background for specifying the meaning of function composition | Proposed |
 | number-selection                       | Define how selection on numbers happens                                                                                                  | Accepted          |
 | open-close-placeholders                | Describe the use cases and requirements for placeholders that enclose parts of a pattern                                                 | Accepted          |
 | overriding-extending-namespacing       | Defines how externally-authored functions can appear in a message; how externally authored options can appear; and effect of namespacing | Accepted          |
