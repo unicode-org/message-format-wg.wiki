@@ -1,50 +1,50 @@
 This page is to keep track of all of the items that are needed in order to ship MF2.0
 
-# Chair Resources
+# Answer the TP list
+- How best to define value resolution https://github.com/unicode-org/message-format-wg/issues/678
+- How to perform non-integer exact number selection https://github.com/unicode-org/message-format-wg/issues/675
+- Whether markup should support additional spaces https://github.com/unicode-org/message-format-wg/issues/650
+- Whether "attribute-like" behavior is needed and what form it should take https://github.com/unicode-org/message-format-wg/issues/642
+- Whether to relax constraints on complex message start https://github.com/unicode-org/message-format-wg/issues/610
+- Whether omitting the * variant key should be permitted https://github.com/unicode-org/message-format-wg/issues/603
 
-Nudge the CLA server:
-* http://cla-assistant.io/check/unicode-org/message-format-wg?pullRequest=###
+# Address all `Preview-Feedback` issues
+- Close all of these: https://github.com/unicode-org/message-format-wg/issues?q=is%3Aissue+is%3Aopen+label%3APreview-Feedback
 
-# Global
+# Function Interaction and Resolved Values
 
-- Resolve the `open`/`close`/`standalone` design
-- [#298](https://github.com/unicode-org/message-format-wg/issues/298): are implementations allowed to override default registry functions?
-  - are implementations allowed to _extend_ default registry functions? Example: providing date skeletons
-- [#272](https://github.com/unicode-org/message-format-wg/issues/272): decide on formatting to something other than text
-  - this is proposed for close by @eemeli's design document [#463](https://github.com/unicode-org/message-format-wg/pull/463), in which format-to-parts is non-normative
-- Create a stability policy section
-  - Review stability policies
+- Specify the handling of "resolved values" 
+- Specify the interaction of declarations, selectors, and variable references.
+- Create tests
 
-# ABNF
+# Error handling
 
-- Incorporate changes as needed
+- Ensure that a complete enumeration and error types is in place
+- Fix requirements for error handling
+- Update tests to match
 
-# Syntax
+# Bidi and whitespace handling
 
-- Resolve mutability of external values. _External values can be annotated or masked, but are otherwise immutable._
-- Resolve mutability of local variables. _Variables are immutable_
-- Resolve `name` pattern and questions about the semi-adoption of `Nmtoken`
-- Address [#299](https://github.com/unicode-org/message-format-wg/issues/299) (when do we evaluate declarations)
-- Expression attributes
+- Finish design of bidi isolation support in the message syntax
+- Address the handling of pattern-exterior whitespace (PEWS) with regard to UAX..
+
+# Interchange Data Model
+- Specify the **Interchange Data Model**
+   - Are namespaces separated from the name or all-one-field?
+- Ensure that there are implementations
+- Update tests
+
+# Function Registry
+- Specify the **Registry Data Model**
+- Establish registry maintenance procedures
+- Address default registry options not included in Tech Preview
+- Update tests
+
+# Markup
+
+# Expression Attributes
 
 
-# Formatting
-
-- 
-
-# Registry Spec
-
-- Decide if format and selector functions are distinct
-- Resolve list of required functions
-- Resolve options for each function
-- Resolve if we provide "optional" options, such as skeletons
-
-# Default Registry
-
-- Set criteria for inclusion in the default registry "ever"
-  - is there a registration process?
-- Set criteria for inclusion in the 2.0 registry
-- Create complete registry
 
 # Tests
 
@@ -57,17 +57,6 @@ Nudge the CLA server:
 
 This includes:
 - format to parts
-- data model
-- 
-
-
-# Implementations
-
-- Identify (at least) two implementations
-  - (#1): _name here_
-  - (#2): _name here_
-  - ...
-- Demonstrate two implementations passing the tests
 
 
 # Publication
@@ -80,3 +69,10 @@ This includes:
 # Later?
 
 - Develop a user guide
+
+
+
+# Chair Resources
+
+Nudge the CLA server:
+* http://cla-assistant.io/check/unicode-org/message-format-wg?pullRequest=###
