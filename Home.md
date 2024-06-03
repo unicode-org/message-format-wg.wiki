@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=202400603T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=202400610T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -48,30 +48,14 @@ Recent scribes:
 * 2024-01-22 STA
 * 2024-01-15 MIH
 * 2024-01-08 SCA
-* 2023-12-18 ECH, MED
-* 2023-12-11 SCA
-* 2023-12-04 RGN
-* 2023-11-27 ECH
-* 2023-11-20 TIM
-* 2023-11-15 MRR
-* 2023-11-06 STA
-* 2023-10-30 MRR
-* 2023-10-23 MIH
-* 2023-10-16 USA
-* 2023-10-09 MRR
-* 2023-10-02 ECH
-* 2023-09-25 STA
-* 2023-09-18 SCA
-* 2023-09-04 USA
-(removing pre-September history)
+(removing pre-2024 history)
 
 ## Notes Document for The Upcoming Call
 
 **2024-06-03** _Regular Teleconference_ https://docs.google.com/document/d/1xQMAkZCvY_WGoMYyPerdVDCw5zzKj0erxtxSPFdvIZU/edit
+**2024-06-10** _Regular Teleconference_ 
 
 ## NOTE WELL
-
-**_There will be no call on 27 May due to the US Memorial Day holiday._**
 
 The next meeting will be 3 June 2024 and is a **_Regular WG Teleconference_** call.
 
