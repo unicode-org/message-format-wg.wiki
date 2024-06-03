@@ -1,6 +1,6 @@
 This page is to keep track of all of the items that are needed in order to ship MF2.0
 
-# Answer the TP list
+# Answer the TechPreview list
 - How best to define value resolution https://github.com/unicode-org/message-format-wg/issues/678
 - How to perform non-integer exact number selection https://github.com/unicode-org/message-format-wg/issues/675
 - Whether markup should support additional spaces https://github.com/unicode-org/message-format-wg/issues/650
