@@ -87,24 +87,22 @@ Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-|              PR             |                                                   Description                                                  |              Recommendation             |
-|:---------------------------:|:--------------------------------------------------------------------------------------------------------------:|:---------------------------------------:|
-| #795                        | Fix #782: give implementations more flexibility in error handling                                              | Discuss                                 |
-| #794                        | Update readme with list of normative changes during TP                                                         | Merge                                   |
-| #793                        | Recommend not escaping all the things                                                                          | Merge                                   |
-| #792                        | [DESIGN] Add user stories / build-out expression attributes                                                    | Discuss (Merge)                         |
-| #791                        | Update design docs and their status                                                                            | Merge                                   |
-| #780                        | [DESIGN] Contextual options in the `u:` namespace                                                              | Discuss                                 |
-| #753                        | Add design doc on function composition                                                                         | Discuss                                 |
-| #744                        | Fix design doc                                                                                                 | Merge (approved, waiting on bearfriend) |
-| #728                        | Add "resolved values" section to formatting                                                                    | Discuss                                 |
-| #673                        | Fix whitespace conformance to match UAX31                                                                      | Discuss; related to 781                 |
-| #646                        | Update spec as if PR #645 were accepted                                                                        | Depends on 645                          |
-| #645                        | Add design doc for dataflow for composability                                                                  | Merge design doc to enable discussion   |
-| #634                        | Design doc to capture registry maintenance                                                                     | Discuss                                 |
-| #616                        | Add docs/design etc.                                                                                           | Discuss (Reject?)                       |
-| #584                        | Add new terms to glossary                                                                                      | Discuss                                 |
-| #558                        | Add &lt;when&gt; to help select the right &lt;match&gt;                                                        | Depends on registry changes             |
+|  PR  |                            Description                            |              Recommendation             |
+|:----:|:-----------------------------------------------------------------:|:---------------------------------------:|
+| #806 | DESIGN: Add alternative designs to function composition           | Discuss                                 |
+| #804 | Error handling                                                    | Discuss                                 |
+| #799 | Unify input and local declarations in model                       | Merge                                   |
+| #798 | Define function composition for :string values                    | Discuss                                 |
+| #795 | Fix #782: give implementations more flexibility in error handling | Blocked by #804                         |
+| #780 | [DESIGN] Contextual options in the `u:` namespace                 | Discuss                                 |
+| #744 | Fix design doc                                                    | Merge (approved, waiting on bearfriend) |
+| #728 | Add "resolved values" section to formatting                       | Blocked by #806 and #798                |
+| #673 | Fix whitespace conformance to match UAX31                         | Discuss (no longer blocked)             |
+| #646 | Update spec as if PR #645 were accepted                           | Depends on 645                          |
+| #634 | Design doc to capture registry maintenance                        | Discuss                                 |
+| #616 | Add docs/design etc.                                              | Discuss (Reject?)                       |
+| #584 | Add new terms to glossary                                         | Discuss                                 |
+| #558 | Add &lt;when&gt; to help select the right &lt;match&gt;           | Discuss                                 |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
