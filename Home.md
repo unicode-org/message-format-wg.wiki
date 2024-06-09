@@ -76,8 +76,6 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ## Topic: Tech Preview
 
-## Adding a new test schema (#767)
-
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
@@ -109,8 +107,8 @@ Discussion of active PRs. We will merge or reject them in the call.
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 55 open (was 56 last time).
-- 14 are Preview-Feedback
+Currently we have 61 open (was 62 last time).
+- 16 are Preview-Feedback
 - 0 are resolve-candidate and proposed for close.
 - 0 are Agenda+ and proposed for discussion.
 - 3 are LDML45
@@ -118,7 +116,7 @@ Currently we have 55 open (was 56 last time).
 
 | Issue |                  Description                  |         Recommendation         |
 |:-----:|:---------------------------------------------:|:------------------------------:|
-| #738  | Is it an error to pass a bad option to a function? | Addressed by #774         |
+|   |  |          |
 
 ## Topic: Design Status
 
@@ -126,7 +124,7 @@ What is the status of our various design docs?
 
 |                   Doc                  |                                                                  Description                                                                 |     Status    |
 |:--------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
-| bidi-usability                         | Manage bidi isolation                                                                                                                        | Proposed      |
+| bidi-usability                         | Manage bidi isolation                                                                                                                        | Proposed, Discuss      |
 | data-driven-tests                      | Capture the planned approach for the test suite                                                                                              | Proposed      |
 | error-handling                         | Decide whether and what implementations do after a runtime error                                                                             | Proposed, NEW |
 | expression-attributes                  | Define how   attributes may be attached to expressions                                                                                       | Proposed      |
