@@ -30,6 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-06-17 ECH
 * 2024-06-10 n/a
 * 2024-06-03 MRR
 * 2024-05-20 MIH
@@ -54,11 +55,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-06-17** _Regular Teleconference_ https://docs.google.com/document/d/1tqoU9IrVcACJo149oXaqMBtlXnqclKs9BA0-4lBqLyw/edit
+**2024-06-24** _Regular Teleconference_ https://docs.google.com/document/d/1v4n0L1L3BkEV9E7z-63ivTxucqXtHR0YqVxccSQyYPw/edit
 
 ## NOTE WELL
 
-The next meeting will be 17 June 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 24 June 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -126,7 +127,6 @@ What is the status of our various design docs?
 |                   Doc                  |                                                                  Description                                                                 |     Status    |
 |:--------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
 | bidi-usability                         | Manage bidi isolation                                                                                                                        | Proposed, Discuss      |
-| data-driven-tests                      | Capture the planned approach for the test suite                                                                                              | Proposed      |
 | error-handling                         | Decide whether and what implementations do after a runtime error                                                                             | Proposed, NEW |
 | expression-attributes                  | Define how   attributes may be attached to expressions                                                                                       | Proposed      |
 | selection-declaration                  | Define what   effect (if any) the annotation of a selector has on subsequence placeholders                                                   | Proposed      |
@@ -137,6 +137,7 @@ What is the status of our various design docs?
 | code-mode-introducer                   | Choose the   pattern for complex messages                                                                                                    | Accepted      |
 | quoted-literals                        | Document the   rationale for including quoted literals in MF and for choosing the \| as the   quote symbol                                   | Accepted      |
 | builtin-registry-capabilities          | Tech Preview   default registry definition                                                                                                   | Accepted      |
+| data-driven-tests                      | Capture the planned approach for the test suite                                                                                              | Accepted      |
 | default-registry-and-mf1-compatibility | Define the   functions necessary for the tech preview                                                                                        | Accepted      |
 | delimiting-variant-patterns            | Balloting of   complex message handling                                                                                                      | Accepted      |
 | exact-match-selector-options           | Choose the name   for the “exact match” selector function (this is `:string`)                                                                | Accepted      |
