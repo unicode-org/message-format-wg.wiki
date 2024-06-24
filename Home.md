@@ -30,6 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-06-24 STA
 * 2024-06-17 ECH
 * 2024-06-10 n/a
 * 2024-06-03 MRR
@@ -55,11 +56,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-06-24** _Regular Teleconference_ https://docs.google.com/document/d/1v4n0L1L3BkEV9E7z-63ivTxucqXtHR0YqVxccSQyYPw/edit
+**2024-07-01** _Regular Teleconference_ https://docs.google.com/document/d/12wIVEMAYXMtMmCHLqN3RIcLJQUs5JnzEwmv8ZVZOths/edit
 
 ## NOTE WELL
 
-The next meeting will be 24 June 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 1 July 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -127,7 +128,6 @@ What is the status of our various design docs?
 |                   Doc                  |                                                                  Description                                                                 |     Status    |
 |:--------------------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
 | bidi-usability                         | Manage bidi isolation                                                                                                                        | Proposed, Discuss      |
-| error-handling                         | Decide whether and what implementations do after a runtime error                                                                             | Proposed, NEW |
 | expression-attributes                  | Define how   attributes may be attached to expressions                                                                                       | Proposed      |
 | selection-declaration                  | Define what   effect (if any) the annotation of a selector has on subsequence placeholders                                                   | Proposed      |
 | beauty-contest                         | Choose between   syntax options                                                                                                              | Obsolete      |
@@ -147,6 +147,7 @@ What is the status of our various design docs?
 | pattern-exterior-whitespace            | Specify how   whitespace inside of a pattern   (at the start/end) works                                                                      | Accepted      |
 | string-selection-formatting            | Define how   selection and formatting of string values takes place.                                                                          | Accepted      |
 | variable-mutability                    | Describe how   variables are named and how externally passed variables and internally   defined variables interact                           | Accepted      |
+| error-handling                         | Decide whether and what implementations do after a runtime error                                                                             | Accepted      |
 
 ## Topic: AOB?
 
