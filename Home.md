@@ -135,19 +135,20 @@ What is the status of our various design docs?
 | variants                               | A collection of   message examples which require a branching logic to handle grammatical   variations                                        | Obsolete      |
 | formatted-parts                        | Define how   format-to-parts works                                                                                                           | NOT accepted  |
 | code-mode-introducer                   | Choose the   pattern for complex messages                                                                                                    | Accepted      |
-| quoted-literals                        | Document the   rationale for including quoted literals in MF and for choosing the \| as the   quote symbol                                   | Accepted      |
 | builtin-registry-capabilities          | Tech Preview   default registry definition                                                                                                   | Accepted      |
 | data-driven-tests                      | Capture the planned approach for the test suite                                                                                              | Accepted      |
 | default-registry-and-mf1-compatibility | Define the   functions necessary for the tech preview                                                                                        | Accepted      |
 | delimiting-variant-patterns            | Balloting of   complex message handling                                                                                                      | Accepted      |
+| error-handling                         | Decide whether and what implementations do after a runtime error                                                                             | Accepted      |
 | exact-match-selector-options           | Choose the name   for the “exact match” selector function (this is `:string`)                                                                | Accepted      |
 | number-selection                       | Define how   selection on numbers happens                                                                                                    | Accepted      |
 | open-close-placeholders                | Describe the use   cases and requirements for placeholders that enclose parts of a pattern                                                   | Accepted      |
 | overriding-extending-namespacing       | Defines how   externally-authored functions can appear in a message; how externally   authored options can appear; and effect of namespacing | Accepted      |
 | pattern-exterior-whitespace            | Specify how   whitespace inside of a pattern   (at the start/end) works                                                                      | Accepted      |
+| quoted-literals                        | Document the   rationale for including quoted literals in MF and for choosing the \| as the   quote symbol                                   | Accepted      |
 | string-selection-formatting            | Define how   selection and formatting of string values takes place.                                                                          | Accepted      |
 | variable-mutability                    | Describe how   variables are named and how externally passed variables and internally   defined variables interact                           | Accepted      |
-| error-handling                         | Decide whether and what implementations do after a runtime error                                                                             | Accepted      |
+
 
 ## Topic: AOB?
 
