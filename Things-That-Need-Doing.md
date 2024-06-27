@@ -25,7 +25,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 
 # Bidi and whitespace handling
 
-- Finish design of bidi isolation support in the message syntax (APP)
+- Finish design of bidi isolation support in the message syntax (APP) https://github.com/unicode-org/message-format-wg/issues/746
 - Address the handling of pattern-exterior whitespace (PEWS) with regard to UAX31 (APP)
 
 # Interchange Data Model
