@@ -20,7 +20,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 # Error handling
 
 - Ensure that a complete enumeration and error types is in place
-- Fix requirements for error handling (ECH)
+- Fix requirements for error handling (ECH) https://github.com/unicode-org/message-format-wg/issues/782
 - Update tests to match
 
 # Bidi and whitespace handling
