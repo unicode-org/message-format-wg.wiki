@@ -108,6 +108,17 @@ Discussion of active PRs. We will merge or reject them in the call.
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
+## Topic: Bidirectional handling
+
+## Topic: Error handling
+
+## Topic: Function Composition
+
+## Topic: Whitespace handling (for 2024-07-15)
+
+## Topic: Attributes/common options (for 2024-07-15)
+
+
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
