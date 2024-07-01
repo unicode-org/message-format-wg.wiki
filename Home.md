@@ -30,6 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-07-01 TIM
 * 2024-06-24 STA
 * 2024-06-17 ECH
 * 2024-06-10 n/a
@@ -56,11 +57,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-07-01** _Regular Teleconference_ https://docs.google.com/document/d/12wIVEMAYXMtMmCHLqN3RIcLJQUs5JnzEwmv8ZVZOths/edit
+**2024-07-08** _Regular Teleconference_ https://docs.google.com/document/d/14687qP9zqK_HzUH-N8kiPIaq52b0N9r5cfBTTanHBTA/edit
 
 ## NOTE WELL
 
-The next meeting will be 1 July 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 8 July 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
