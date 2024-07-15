@@ -31,10 +31,11 @@ This page is to keep track of all of the items that are needed in order to ship 
    - [ ] Are namespaces separated from the name or all-one-field?
 - [ ] Ensure that there are implementations
 - [ ] Update tests
+- [ ] A specification for a one-to-one mapping between the data model and XLIFF (this is one of our [deliverables](docs/goals.md))
 
 ## Function Registry (EAO)
 
-- [ ] Specify or drop the **Registry Data Model** [#815](https://github.com/unicode-org/message-format-wg/pull/815)
+- [X] Specify or drop the **Registry Data Model** [#815](https://github.com/unicode-org/message-format-wg/pull/815)
 - [ ] Establish registry maintenance procedures [#634](https://github.com/unicode-org/message-format-wg/pull/634)
 - [ ] Address default registry options not included in Tech Preview
 - [ ] Update tests
