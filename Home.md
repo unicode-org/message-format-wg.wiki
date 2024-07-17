@@ -30,6 +30,8 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-07-15 LCA, USA
+* 2024-07-08 MIH
 * 2024-07-01 TIM
 * 2024-06-24 STA
 * 2024-06-17 ECH
@@ -57,11 +59,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-07-08** _Regular Teleconference_ https://docs.google.com/document/d/14687qP9zqK_HzUH-N8kiPIaq52b0N9r5cfBTTanHBTA/edit
+**2024-07-22** _Regular Teleconference_ https://docs.google.com/document/d/17-ttLy2ABEX7YERJXDVwYju4I6OA5VGbn_PNXJDB2gM/edit
 
 ## NOTE WELL
 
-The next meeting will be 8 July 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 22 July 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -83,6 +85,7 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
+## Topic: Result of balloting #830/#831
 
 ## Topic: Active PR review
 Discussion of active PRs. We will merge or reject them in the call.
@@ -107,16 +110,6 @@ Discussion of active PRs. We will merge or reject them in the call.
 | #558 | Add &lt;when&gt; to help select the right &lt;match&gt;           | Discuss                                 |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
-
-## Topic: Bidirectional handling
-
-## Topic: Error handling
-
-## Topic: Function Composition
-
-## Topic: Whitespace handling (for 2024-07-15)
-
-## Topic: Attributes/common options (for 2024-07-15)
 
 
 ## Topic: Open Issue Review
