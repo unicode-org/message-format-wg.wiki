@@ -78,7 +78,6 @@ To request that the chair add an agenda item, send email to the message-format-w
 ## Topic: Action Item Review
 
 
-
 ## Info Share
 
 ## Topic: Tech Preview
@@ -86,6 +85,13 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
+## Specific for 2024-07-29
+
+### Topic: Leading whitespace on complex patterns (#809)
+
+### Topic: Contextual Options vs. Expression Attributes (#780)
+
+### Topic: Selection-declaration (#824)
 
 
 ## Topic: Active PR review
