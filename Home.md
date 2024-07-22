@@ -86,7 +86,7 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
-## Topic: Result of balloting #830/#831
+
 
 ## Topic: Active PR review
 Discussion of active PRs. We will merge or reject them in the call.
