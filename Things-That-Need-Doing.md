@@ -16,7 +16,9 @@ This page is to keep track of all of the items that are needed in order to ship 
 ## Error handling
 
 - [ ] Ensure that a complete enumeration and error types is in place
-- [ ] Fix requirements for error handling [#782](https://github.com/unicode-org/message-format-wg/issues/782) (ECH)
+- ~~[ ] Fix requirements for error handling [#782](https://github.com/unicode-org/message-format-wg/issues/782) (ECH)~~
+- [ ] Ensure that error requirements are defined in the specification (EAO)
+- [ ] Ensure that error fallback format is define for each error state (EAO)
 - [ ] Update tests to match
 
 ## Bidi and whitespace handling
