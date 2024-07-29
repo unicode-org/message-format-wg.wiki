@@ -3,14 +3,14 @@ This page is to keep track of all of the items that are needed in order to ship 
 ## Address all `Preview-Feedback` and TechPreview issues
 
 - [ ] Close all [preview-feedback issues](https://github.com/unicode-org/message-format-wg/issues?q=is%3Aissue+is%3Aopen+label%3APreview-Feedback)
-- [ ] How to perform non-integer exact number selection [#675](https://github.com/unicode-org/message-format-wg/issues/675)
+- [ ] How to perform non-integer exact number selection [#675](https://github.com/unicode-org/message-format-wg/issues/675), [#842](https://github.com/unicode-org/message-format-wg/pull/842)
 - [ ] Whether omitting the `*` variant key should be permitted [#603](https://github.com/unicode-org/message-format-wg/issues/603)
 
 ## Function Interaction and Resolved Values
 
 - [ ] How best to define value resolution [#678](https://github.com/unicode-org/message-format-wg/issues/678)
-- [ ] Specify the handling of "resolved values" 
-- [ ] Specify the interaction of declarations, selectors, and variable references.
+- [ ] Specify the handling of "resolved values"
+- [ ] Specify the interaction of declarations, selectors, and variable references. [#824](https://github.com/unicode-org/message-format-wg/pull/824)
 - [ ] Create tests
 
 ## Error handling
