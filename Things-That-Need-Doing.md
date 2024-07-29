@@ -52,7 +52,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 
 ## Tests
 
-- [ ] Create complete tests for syntax
+- [ ] Create complete tests for syntax (TIM)
 - [ ] Create complete tests for formatting
 - [ ] Create complete tests for selection
 - [ ] Create complete tests for each default registry entry
