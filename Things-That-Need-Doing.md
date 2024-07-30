@@ -72,7 +72,7 @@ This includes:
 
 ## Later?
 
-- [ ] Develop a user guide (perhaps by extending [messageformat.dev](https://messageformat.dev/docs/quick-start/)
+- [ ] Develop a user guide (perhaps by extending [messageformat.dev](https://messageformat.dev/docs/quick-start/))
 
 ## Chair Resources
 
