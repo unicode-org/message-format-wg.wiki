@@ -30,6 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-08-05 TIM
 * 2024-07-29 ECH
 * 2024-07-22 HGO
 * 2024-07-15 LCA, USA
@@ -61,16 +62,15 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-08-05** _Regular Teleconference_ https://docs.google.com/document/d/1MGMWsuCBLa_vW6QNzamC89fUkHqcB31rmkJnj9WEsFY/edit
+**2024-08-12** _Regular Teleconference_ https://docs.google.com/document/d/1WupbuoVDd3lnbx28DLYidLSL_kvHttbCVQ1B7EmDES0/edit
 
 ## NOTE WELL
 
-The next meeting will be 5 August 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 12 August 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
 **Selection Declaration**: read the design doc
-**Vote on ballot**: 
 
 
 ## Agenda
@@ -89,9 +89,7 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
-## Specific for 2024-08-05
-
-### Topic: Leading whitespace on complex patterns (#809)
+## Specific for 2024-08-12
 
 ### Topic: Selection-declaration (#824)
 
