@@ -144,37 +144,39 @@ Currently we have 61 open (was 62 last time).
 
 What is the status of our various design docs?
 
-| Doc                                                                                                                           | Description                                                                                                      | Status            |
-| ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [bidi-usability](https://github.com/unicode-org/message-format-wg/blob/main/exploration/bidi-usability.md)                    | Manage bidi isolation                                                                                            | Proposed, Discuss |
-| [dataflow-composability](https://github.com/unicode-org/message-format-wg/blob/main/exploration/dataflow-composability.md)    | Custom formatting functions should be able to inspect the raw value and formatting options of their arguments.   | Proposed          |
-| [expression-attributes](https://github.com/unicode-org/message-format-wg/blob/main/exploration/expression-attributes.md)      | Define how attributes may be attached to expressions                                                             | Proposed          |
-| [function-composition](https://github.com/unicode-org/message-format-wg/blob/main/exploration/function-composition-part-1.md) | The objective of this design document is not to make a concrete proposal, but rather to explore a problem space. | Proposed          |
-| [selection-declaration](https://github.com/unicode-org/message-format-wg/blob/main/exploration/selection-declaration.md)      | Define what effect (if any) the annotation of a selector has on subsequence placeholders                         | Proposed          |
+|                   Doc                  |                                                                  Description                                                                 |            Status           |
+|--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------:|
+| bidi-usability                         | Manage bidi isolation                                                                                                                        | Proposed, Discuss           |
+| dataflow-composability                 | Data Flow for Composable Functions                                                                                                           | Proposed                    |
+| function-composition-part-1            | Function Composition                                                                                                                         | Proposed                    |
+| maintaining-registry                   | Maintaining the function registry                                                                                                            | Proposed (#624), Discuss    |
+| selection-declaration                  | Define what  effect (if any) the annotation of a selector has on subsequence placeholders                                                    | Proposed, Discuss (Agenda+) |
 
 <details>
-<summary>Closed design documents</summary>
+<summary>Accepted, Obsolete, and Rejected Designs</summary>
 
-| Doc                                    | Description                                                                                                                              | Status       |
-| -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| beauty-contest                         | Choose between syntax options                                                                                                            | Obsolete     |
-| syntax-exploration-2                   | Balloting of the revised syntax used in the Tech Preview                                                                                 | Obsolete     |
-| variants                               | A collection of message examples which require a branching logic to handle grammatical variations                                        | Obsolete     |
-| formatted-parts                        | Define how format-to-parts works                                                                                                         | NOT accepted |
-| code-mode-introducer                   | Choose the pattern for complex messages                                                                                                  | Accepted     |
-| builtin-registry-capabilities          | Tech Preview default registry definition                                                                                                 | Accepted     |
-| data-driven-tests                      | Capture the planned approach for the test suite                                                                                          | Accepted     |
-| default-registry-and-mf1-compatibility | Define the functions necessary for the tech preview                                                                                      | Accepted     |
-| delimiting-variant-patterns            | Balloting of complex message handling                                                                                                    | Accepted     |
-| error-handling                         | Decide whether and what implementations do after a runtime error                                                                         | Accepted     |
-| exact-match-selector-options           | Choose the name for the “exact match” selector function (this is `:string`)                                                              | Accepted     |
-| number-selection                       | Define how selection on numbers happens                                                                                                  | Accepted     |
-| open-close-placeholders                | Describe the use cases and requirements for placeholders that enclose parts of a pattern                                                 | Accepted     |
-| overriding-extending-namespacing       | Defines how externally-authored functions can appear in a message; how externally authored options can appear; and effect of namespacing | Accepted     |
-| pattern-exterior-whitespace            | Specify how whitespace inside of a pattern (at the start/end) works                                                                      | Accepted     |
-| quoted-literals                        | Document the rationale for including quoted literals in MF and for choosing the \| as the quote symbol                                   | Accepted     |
-| string-selection-formatting            | Define how selection and formatting of string values takes place.                                                                        | Accepted     |
-| variable-mutability                    | Describe how variables are named and how externally passed variables and internally defined variables interact                           | Accepted     |
+|                   Doc                  |                                                                  Description                                                                 |            Status           |
+|--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------:|
+| beauty-contest                         | Choose between   syntax options                                                                                                              | Obsolete                    |
+| selection-matching-options             | Selection Matching Options (ballot)                                                                                                          | Obsolete                    |
+| syntax-exploration-2                   | Balloting of the   revised syntax used in the Tech Preview                                                                                   | Obsolete                    |
+| variants                               | A collection of   message examples which require a branching logic to handle grammatical   variations                                        | Obsolete                    |
+| formatted-parts                        | Define how   format-to-parts works                                                                                                           | Rejected                    |
+| quoted-literals                        | Document the   rationale for including quoted literals in MF and for choosing the \| as the   quote symbol                                   | Accepted                    |
+| builtin-registry-capabilities          | Tech Preview   default registry definition                                                                                                   | Accepted                    |
+| code-mode-introducer                   | Choose the   pattern for complex messages                                                                                                    | Accepted                    |
+| data-driven-tests                      | Capture the planned approach for the test suite                                                                                              | Accepted                    |
+| default-registry-and-mf1-compatibility | Default Registry and MF1 Compatibility                                                                                                       | Accepted                    |
+| delimiting-variant-patterns            | Delimiting of Patterns in Complex Messages (Ballot)                                                                                          | Accepted                    |
+| error-handling                         | Decide whether and what implementations do after a runtime error                                                                             | Accepted                    |
+| exact-match-selector-options           | Choose the name for the “exact match” selector function (this is `:string`)                                                                  | Accepted                    |
+| expression-attributes                  | Define how attributes may be attached to expressions                                                                                         | Accepted                    |
+| number-selection                       | Define how selection on numbers happens                                                                                                      | Accepted                    |
+| open-close-placeholders                | Describe the use   cases and requirements for placeholders that enclose parts of a pattern                                                   | Accepted                    |
+| overriding-extending-namespacing       | Defines how   externally-authored functions can appear in a message; how externally   authored options can appear; and effect of namespacing | Accepted                    |
+| pattern-exterior-whitespace            | Specify how   whitespace inside of a pattern   (at the start/end) works                                                                      | Accepted                    |
+| string-selection-formatting            | Define how   selection and formatting of string values takes place.                                                                          | Accepted                    |
+| variable-mutability                    | Describe how   variables are named and how externally passed variables and internally   defined variables interact                           | Accepted                    |
 
 </details>
 
