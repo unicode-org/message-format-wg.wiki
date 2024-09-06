@@ -106,32 +106,25 @@ Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-|  PR  |                                  Description                                  |      Recommendation      |
-|:----:|:-----------------------------------------------------------------------------:|:------------------------:|
-| #854 | Allow whitespace at complex-message start                                     | Merge                    |
-| #853 | Add Duplicate Variant error                                                   | Merge                    |
-| #846 | Add Unicode Registry definition                                               | Discuss (#634)           |
-| #845 | Accept attributes design & remove spec note                                   | Discuss                  |
-| #842 | Match numbers numerically                                                     | Discuss                  |
-| #841 | Require at least one keyword for complex messages                             | Reject                   |
-| #840 | Disallow whitespace and special char prefixed . in reserved-statement’s body  | Discuss (Agenda+)        |
-| #834 | Update the stability policy                                                   | Discuss                  |
-| #829 | Do not promise stability with all options                                     | Discuss                  |
-| #824 | Select “Match on variables instead of expressions” for selection-declarations | Discuss (Agenda+)        |
-| #823 | Define function composition for :number and :integer values                   | Discuss                  |
-| #816 | Refine error handling text                                                    | Discuss                  |
-| #814 | Define function composition for date/time values                              | Discuss                  |
-| #811 | DESIGN: Implement non-strict bidi                                             | Merge                    |
-| #806 | DESIGN: Add alternative designs to the design doc on function composition     | Discuss                  |
-| #804 | Error handling                                                                | Discuss                  |
-| #799 | Unify input and local declarations in model                                   | Merge                    |
-| #798 | Define function composition for :string values                                | Discuss                  |
-| #795 | Fix #782: give implementations more flexibility in error handling             | Blocked by #804          |
-| #728 | Add "resolved values" section to formatting                                   | Blocked by #806 and #798 |
-| #673 | Fix whitespace conformance to match UAX31                                     | Discuss                  |
-| #646 | Update spec as if PR #645 were accepted                                       | Discuss                  |
-| #634 | Design doc to capture registry maintenance                                    | Discuss                  |
-| #584 | Add new terms to glossary                                                     | Discuss                  |
+|  PR  |                                   Description                                   |              Recommendation              |
+|:----:|:-------------------------------------------------------------------------------:|:----------------------------------------:|
+| #877 | Match on variables instead of expressions                                       | Discuss (depends on selection consensus) |
+| #869 | Add section on Uniqueness and Equality                                          | Discuss                                  |
+| #859 | [DESIGN] Number selection design refinements                                    | Discuss                                  |
+| #846 | Add Unicode Registry definition                                                 | Discuss (#634)                           |
+| #842 | Match numbers numerically                                                       | Discuss                                  |
+| #841 | Require at least one keyword for complex messages                               | Reject                                   |
+| #840 | Disallow whitespace and special char prefixed . in reserved-statement’s body    | Discuss (Agenda+)                        |
+| #823 | Define function composition for :number and :integer values                     | Discuss                                  |
+| #814 | Define function composition for date/time values                                | Discuss                                  |
+| #806 | DESIGN: Add alternative designs to the design doc on function composition       | Discuss                                  |
+| #799 | Unify input and local declarations in model                                     | Discuss                                  |
+| #798 | Define function composition for :string values                                  | Discuss                                  |
+| #728 | Add "resolved values" section to formatting                                     | Blocked by #806 and #798                 |
+| #673 | Fix whitespace conformance to match UAX31                                       | Discuss                                  |
+| #646 | Update spec as if PR #645 were accepted                                         | Discuss                                  |
+| #634 | [DESIGN] Maintaining the Standard, Optional and Unicode Namespace Function Sets | Discuss (Agenda+)                        |
+| #584 | Add new terms to glossary                                                       | Discuss                                  |
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
