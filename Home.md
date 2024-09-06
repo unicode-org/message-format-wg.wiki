@@ -96,9 +96,9 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
-## Specific for 2024-09-02
+## Specific for 2024-09-09
 
-### Topic: Selection-declaration (#824)
+### Topic: Selection-declaration (#824, #873)
 
 
 ## Topic: Active PR review
