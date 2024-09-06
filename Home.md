@@ -20,7 +20,7 @@ We are open to professionals in the I18N/L10N industry to participate in our wor
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240902T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240909T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -30,7 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
-
+* 2024-09-02 (no quorum)
 * 2024-08-26 ECH
 * 2024-08-19 MIH, ECH
 * 2024-08-12 RGN
@@ -66,11 +66,14 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-**2024-09-02** _Regular Teleconference_ https://docs.google.com/document/d/11rr7444IB_9CLGs566LchbvJ_1C6e9Itqw2aCmqdk6U/edit
+* **2024-09-09** _Regular Teleconference_ https://docs.google.com/document/d/10gtwCHrPN3I4UWPVN58fimMP219QPK3wL4biCSJJdUA/edit
+* **2024-09-10** _Virtual Face-to-Face_ https://docs.google.com/document/d/1lz1yWw_Y8929lFP51Ttqir9izD9ei1EjrSy5et9Rgrg/edit
 
 ## NOTE WELL
 
-The next meeting will be 2 September 2024 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 9 September 2024 and is a **_Regular WG Teleconference_** call.
+
+There will also be a face-to-face call on 10 September and, if necessary, on 11 September.
 
 ## Homework
 
