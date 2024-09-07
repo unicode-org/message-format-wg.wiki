@@ -16,14 +16,14 @@ This page is to keep track of all of the items that are needed in order to ship 
 ## Error handling
 
 - [ ] Ensure that a complete enumeration and error types is in place
-- ~~[ ] Fix requirements for error handling [#782](https://github.com/unicode-org/message-format-wg/issues/782) (ECH)~~
+- [x] Fix requirements for error handling [#782](https://github.com/unicode-org/message-format-wg/issues/782) (ECH)
 - [ ] Ensure that error requirements are defined in the specification (EAO)
 - [ ] Ensure that error fallback format is define for each error state (EAO)
 - [ ] Update tests to match
 
 ## Bidi and whitespace handling
 
-- [ ] Whether to relax constraints on complex message start [#610](https://github.com/unicode-org/message-format-wg/issues/610)
+- [x] Whether to relax constraints on complex message start [#610](https://github.com/unicode-org/message-format-wg/issues/610)
 - [ ] Finish design of bidi isolation support in the message syntax [#746](https://github.com/unicode-org/message-format-wg/issues/746) (APP) 
 - [ ] Address the handling of pattern-exterior whitespace (PEWS) with regard to UAX31 (APP)
 
@@ -48,7 +48,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 
 ## Expression Attributes
 
-- [ ] Whether "attribute-like" behavior is needed and what form it should take [#642](https://github.com/unicode-org/message-format-wg/issues/642)
+- [x] Whether "attribute-like" behavior is needed and what form it should take [#642](https://github.com/unicode-org/message-format-wg/issues/642)
 
 ## Tests
 
@@ -60,7 +60,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 ## Informative Annexes
 
 This includes:
-- [ ] format to parts (EAO) (on 2024-06-24 the WG discussed not including this)
+- [x] format to parts (EAO) (on 2024-06-24 the WG discussed not including this)
 
 
 ## Publication
