@@ -10,21 +10,21 @@ This page is to keep track of all of the items that are needed in order to ship 
 
 - [ ] How best to define value resolution [#678](https://github.com/unicode-org/message-format-wg/issues/678)
 - [ ] Specify the handling of "resolved values"
-- [ ] Specify the interaction of declarations, selectors, and variable references. [#824](https://github.com/unicode-org/message-format-wg/pull/824)
+- [x] Specify the interaction of declarations, selectors, and variable references. [#824](https://github.com/unicode-org/message-format-wg/pull/824)
 - [ ] Create tests
 
 ## Error handling
 
-- [ ] Ensure that a complete enumeration and error types is in place
+- [x] Ensure that a complete enumeration and error types is in place
 - [x] Fix requirements for error handling [#782](https://github.com/unicode-org/message-format-wg/issues/782) (ECH)
-- [ ] Ensure that error requirements are defined in the specification (EAO)
-- [ ] Ensure that error fallback format is define for each error state (EAO)
+- [x] Ensure that error requirements are defined in the specification (EAO)
+- [x] Ensure that error fallback format is define for each error state (EAO)
 - [ ] Update tests to match
 
 ## Bidi and whitespace handling
 
 - [x] Whether to relax constraints on complex message start [#610](https://github.com/unicode-org/message-format-wg/issues/610)
-- [ ] Finish design of bidi isolation support in the message syntax [#746](https://github.com/unicode-org/message-format-wg/issues/746) (APP) 
+- [x] Finish design of bidi isolation support in the message syntax [#746](https://github.com/unicode-org/message-format-wg/issues/746) (APP) 
 - [ ] Address the handling of pattern-exterior whitespace (PEWS) with regard to UAX31 (APP)
 
 ## Interchange Data Model
