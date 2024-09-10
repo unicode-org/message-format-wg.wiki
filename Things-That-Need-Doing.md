@@ -32,10 +32,11 @@ This page is to keep track of all of the items that are needed in order to ship 
 _This is no longer a required deliverable. It is an informative annex. As a result, none of the following are required to exit Tech Preview._
 
 - [ ] Specify the **Interchange Data Model**
-   - [ ] Are namespaces separated from the name or all-one-field?
+   - [ ] Are namespaces separated from the name or all-one-field? (blocking)
 - [ ] Ensure that there are implementations
 - [ ] Update tests
 - [ ] A specification for a one-to-one mapping between the data model and XLIFF (this is one of our [deliverables](docs/goals.md))
+
 
 ## Function ~~Registry~~ Sets (EAO)
 
