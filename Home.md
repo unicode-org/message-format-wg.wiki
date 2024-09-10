@@ -30,6 +30,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-09-09 HGO
 * 2024-09-02 (no quorum)
 * 2024-08-26 ECH
 * 2024-08-19 MIH, ECH
@@ -71,7 +72,7 @@ Recent scribes:
 
 ## NOTE WELL
 
-The next meeting will be 9 September 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 16 September 2024 and is a **_Regular WG Teleconference_** call.
 
 There will also be a face-to-face call on 10 September and, if necessary, on 11 September.
 
