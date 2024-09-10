@@ -29,17 +29,19 @@ This page is to keep track of all of the items that are needed in order to ship 
 
 ## Interchange Data Model
 
+_This is no longer a required deliverable. It is an informative annex. As a result, none of the following are required to exit Tech Preview._
+
 - [ ] Specify the **Interchange Data Model**
    - [ ] Are namespaces separated from the name or all-one-field?
 - [ ] Ensure that there are implementations
 - [ ] Update tests
 - [ ] A specification for a one-to-one mapping between the data model and XLIFF (this is one of our [deliverables](docs/goals.md))
 
-## Function Registry (EAO)
+## Function ~~Registry~~ Sets (EAO)
 
 - [X] Specify or drop the **Registry Data Model** [#815](https://github.com/unicode-org/message-format-wg/pull/815)
-- [ ] Establish registry maintenance procedures [#634](https://github.com/unicode-org/message-format-wg/pull/634)
-- [ ] Address default registry options not included in Tech Preview
+- [ ] Establish function set maintenance procedures [#634](https://github.com/unicode-org/message-format-wg/pull/634)
+- [ ] Address default function set options not included in Tech Preview
 - [ ] Update tests
 
 ## Markup
@@ -61,6 +63,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 
 This includes:
 - [x] format to parts (EAO) (on 2024-06-24 the WG discussed not including this)
+- [ ] interchange data model (see above)
 
 
 ## Publication
