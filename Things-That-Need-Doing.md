@@ -35,7 +35,7 @@ _This is no longer a required deliverable. It is an informative annex. As a resu
    - [ ] Are namespaces separated from the name or all-one-field? (blocking)
 - [ ] Ensure that there are implementations
 - [ ] Update tests
-- [ ] A specification for a one-to-one mapping between the data model and XLIFF (this is one of our [deliverables](docs/goals.md))
+- [ ] A specification for a one-to-one mapping between the data model and XLIFF 
 
 
 ## Function ~~Registry~~ Sets (EAO)
