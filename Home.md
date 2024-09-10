@@ -6,12 +6,23 @@ Welcome to the home page for the MessageFormat Working Group, a subgroup of the 
 
 The Message Format Working Group (MFWG) is tasked with developing an industry standard for the representation of localizable message strings to be a successor to ICU MessageFormat. MFWG will recommend how to remove redundancies, make the syntax more usable, and support more complex features, such as gender, inflections, and speech. MFWG will also consider the integration of the new standard with programming environments, including, but not limited to, ICU, DOM, and ECMAScript, and with localization platform interchange. The output of MFWG will be a specification for the new syntax, which is expected to be on track to become a Unicode Technical Standard.
 
-## Joining
+## Participation / Joining the Working Group
 
-We are open to professionals in the I18N/L10N industry to participate in our working group!  To join:
+We are looking for participation from software developers, localization engineers and others with experience
+in Internationalization (I18N) and Localization (L10N). 
+If you wish to contribute to this work, please review the information about the Contributor License Agreement. 
 
+To follow this work:
 1. Apply to join our [mailing list](https://groups.google.com/a/chromium.org/forum/#!forum/message-format-wg)
 2. Watch this repository (use the "Watch" button in the upper right corner)
+
+To contribute to this work, in addition to the above:
+1. Each individual MUST have a copy of the CLA on file.
+2. Individuals who are employees of Unicode Member organizations SHOULD contact their member representative.
+   Individuals who are not employees of Unicode Member organizations MUST contact the chair to request Invited Expert status.
+   Employees of Unicode Member organizations MAY also apply for Invited Expert status,
+   subject to approval from their member representative.
+
 
 ---
 
