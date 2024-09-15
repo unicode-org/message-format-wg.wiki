@@ -164,11 +164,10 @@ What is the status of our various design docs?
 
 |                   Doc                  |                                                                  Description                                                                 |            Status           |
 |--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------:|
-| bidi-usability                         | Manage bidi isolation                                                                                                                        | Proposed, Discuss           |
 | dataflow-composability                 | Data Flow for Composable Functions                                                                                                           | Proposed                    |
 | function-composition-part-1            | Function Composition                                                                                                                         | Proposed                    |
 | maintaining-registry                   | Maintaining the function registry                                                                                                            | Proposed (#624), Discuss    |
-| selection-declaration                  | Define what  effect (if any) the annotation of a selector has on subsequence placeholders                                                    | Proposed, Discuss (Agenda+) |
+
 
 <details>
 <summary>Accepted, Obsolete, and Rejected Designs</summary>
@@ -195,6 +194,8 @@ What is the status of our various design docs?
 | pattern-exterior-whitespace            | Specify how   whitespace inside of a pattern   (at the start/end) works                                                                      | Accepted                    |
 | string-selection-formatting            | Define how   selection and formatting of string values takes place.                                                                          | Accepted                    |
 | variable-mutability                    | Describe how   variables are named and how externally passed variables and internally   defined variables interact                           | Accepted                    |
+| bidi-usability                         | Manage bidi isolation                                                                                                                        | Accepted                     |
+| selection-declaration                  | Effect of selectors on subsequent placeholders                                                    | Accepted                    |
 
 </details>
 
