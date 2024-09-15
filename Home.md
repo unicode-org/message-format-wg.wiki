@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240909T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240916T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -78,14 +78,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-09-09** _Regular Teleconference_ https://docs.google.com/document/d/10gtwCHrPN3I4UWPVN58fimMP219QPK3wL4biCSJJdUA/edit
-* **2024-09-10** _Virtual Face-to-Face_ https://docs.google.com/document/d/1lz1yWw_Y8929lFP51Ttqir9izD9ei1EjrSy5et9Rgrg/edit
+* **2024-09-16** _Regular Teleconference_ https://docs.google.com/document/d/1zofxbu8PdxEpHbRVA1EtHnbPyrmEAPv4_jqjFL4hx5o/edit
 
 ## NOTE WELL
 
 The next regular meeting will be 16 September 2024 and is a **_Regular WG Teleconference_** call.
-
-There will also be a face-to-face call on 10 September and, if necessary, on 11 September.
 
 ## Homework
 
@@ -108,9 +105,19 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
-## Specific for 2024-09-09
+## Specific for 2024-09-16
 
-### Topic: Selection-declaration (#824, #873)
+## Topic: LDML46 Final Touches
+_Let’s make sure we address open issues for LDML46 and reach consensus of what is included in our milestone Tech Preview release._
+
+
+## Topic: String Equality (#885, #869)
+_Addison proposed changes to address string equality. There is one controversial detail: whether literals require NFC for equality or not._
+
+## Topic: Whitespace Handling (#884, #847)
+_This pull request implements the design discussion from #811 (“bidi-usability.md” design) and addresses UAX31/UTS55 requirements. Discuss merging._
+
+
 
 
 ## Topic: Active PR review
@@ -118,25 +125,7 @@ Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-|  PR  |                                   Description                                   |              Recommendation              |
-|:----:|:-------------------------------------------------------------------------------:|:----------------------------------------:|
-| #877 | Match on variables instead of expressions                                       | Discuss (depends on selection consensus) |
-| #869 | Add section on Uniqueness and Equality                                          | Discuss                                  |
-| #859 | [DESIGN] Number selection design refinements                                    | Discuss                                  |
-| #846 | Add Unicode Registry definition                                                 | Discuss (#634)                           |
-| #842 | Match numbers numerically                                                       | Discuss                                  |
-| #841 | Require at least one keyword for complex messages                               | Reject                                   |
-| #840 | Disallow whitespace and special char prefixed . in reserved-statement’s body    | Discuss (Agenda+)                        |
-| #823 | Define function composition for :number and :integer values                     | Discuss                                  |
-| #814 | Define function composition for date/time values                                | Discuss                                  |
-| #806 | DESIGN: Add alternative designs to the design doc on function composition       | Discuss                                  |
-| #799 | Unify input and local declarations in model                                     | Discuss                                  |
-| #798 | Define function composition for :string values                                  | Discuss                                  |
-| #728 | Add "resolved values" section to formatting                                     | Blocked by #806 and #798                 |
-| #673 | Fix whitespace conformance to match UAX31                                       | Discuss                                  |
-| #646 | Update spec as if PR #645 were accepted                                         | Discuss                                  |
-| #634 | [DESIGN] Maintaining the Standard, Optional and Unicode Namespace Function Sets | Discuss (Agenda+)                        |
-| #584 | Add new terms to glossary                                                       | Discuss                                  |
+
 
 * The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 
@@ -144,16 +133,30 @@ Discussion of active PRs. We will merge or reject them in the call.
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 61 open (was 62 last time).
-- 16 are Preview-Feedback
-- 0 are resolve-candidate and proposed for close.
-- 0 are Agenda+ and proposed for discussion.
-- 3 are LDML45
+Currently we have 49 open (was 56 last time).
+- 14 are Preview-Feedback
+- 3 are resolve-candidate and proposed for close.
+- 2 are Agenda+ and proposed for discussion.
+- None are ballots
 
-
-| Issue |                  Description                  |         Recommendation         |
-|:-----:|:---------------------------------------------:|:------------------------------:|
-|   |  |          |
+|  PR  |                                Description                                |      Recommendation      |
+|:----:|:-------------------------------------------------------------------------:|:------------------------:|
+| #885 | Address name and literal equality                                         | Discuss                  |
+| #884 | Add bidi support and address UAX31/UTS55 requirements                     | Discuss                  |
+| #882 | Specify bad-option for bad digit size option values                       | Merge                    |
+| #869 | Add section on Uniqueness and Equality                                    | Competes with #885       |
+| #859 | [DESIGN] Number selection design refinements                              | Merge (Proposed)         |
+| #846 | Add Unicode Registry definition                                           | Discuss (#634)           |
+| #842 | Match numbers numerically                                                 | Discuss (Reject)         |
+| #823 | Define function composition for :number and :integer values               | Discuss                  |
+| #814 | Define function composition for date/time values                          | Discuss                  |
+| #806 | DESIGN: Add alternative designs to the design doc on function composition | Discuss                  |
+| #799 | Unify input and local declarations in model                               | Discuss                  |
+| #798 | Define function composition for :string values                            | Discuss                  |
+| #728 | Add "resolved values" section to formatting                               | Blocked by #806 and #798 |
+| #673 | Fix whitespace conformance to match UAX31                                 | Discuss                  |
+| #646 | Update spec as if PR #645 were accepted                                   | Discuss                  |
+| #584 | Add new terms to glossary                                                 | Discuss                  |
 
 ## Topic: Design Status
 
