@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-09-30 EAO
 * 2024-09-09 HGO
 * 2024-09-02 (no quorum)
 * 2024-08-26 ECH
@@ -78,11 +79,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-09-16** _Regular Teleconference_ https://docs.google.com/document/d/1zofxbu8PdxEpHbRVA1EtHnbPyrmEAPv4_jqjFL4hx5o/edit
+* **2024-10-07** _Regular Teleconference_ https://docs.google.com/document/d/1foCMuoIAj3byl-UP350QcAaFVZXZEXbAlr-hqTCz_to/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 16 September 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 7 October 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -105,20 +106,14 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
-## Specific for 2024-09-16
+## Specific for 2024-10-07
 
-## Topic: LDML46 Final Touches
-_Let’s make sure we address open issues for LDML46 and reach consensus of what is included in our milestone Tech Preview release._
+### Close `resolved-candidate` issues?
+_Seeking a consensus close on these issues:_
+* #837, #721, #635
 
-
-## Topic: String Equality (#885, #869)
-_Addison proposed changes to address string equality. There is one controversial detail: whether literals require NFC for equality or not._
-
-## Topic: Whitespace Handling (#884, #847)
-_This pull request implements the design discussion from #811 (“bidi-usability.md” design) and addresses UAX31/UTS55 requirements. Discuss merging._
-
-
-
+### UTF-16 and unpaired surrogate handling (#895)
+_Discussion of how to handle unpaired surrogates._
 
 ## Topic: Active PR review
 Discussion of active PRs. We will merge or reject them in the call.
@@ -133,11 +128,14 @@ Discussion of active PRs. We will merge or reject them in the call.
 ## Topic: Open Issue Review
 https://github.com/unicode-org/message-format-wg/issues
 
-Currently we have 49 open (was 56 last time).
-- 14 are Preview-Feedback
-- 3 are resolve-candidate and proposed for close.
-- 2 are Agenda+ and proposed for discussion.
-- None are ballots
+Currently we have 48 open (was 50 last time).
+~~3~~ 2 are (late for) LDML46
+15 are for 46.1
+14 are Preview-Feedback
+3 are resolve-candidate and proposed for close.
+3 are Agenda+ and proposed for discussion.
+None are ballots
+
 
 |  PR  |                                Description                                |      Recommendation      |
 |:----:|:-------------------------------------------------------------------------:|:------------------------:|
