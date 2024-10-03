@@ -65,6 +65,7 @@ _This is no longer a required deliverable. It is an informative annex. As a resu
 This includes:
 - [x] format to parts (EAO) (on 2024-06-24 the WG discussed not including this)
 - [ ] interchange data model (see above)
+- [ ] explainer
 
 
 ## Publication
