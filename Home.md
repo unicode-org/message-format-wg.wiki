@@ -80,11 +80,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-10-07** _Regular Teleconference_ https://docs.google.com/document/d/1foCMuoIAj3byl-UP350QcAaFVZXZEXbAlr-hqTCz_to/edit
+* **2024-10-14** _Regular Teleconference_ https://docs.google.com/document/d/10QKeAxzR7rZvv-AR2iPz16jO4PgxX-dBG74jq3gymvg/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 7 October 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 14 October 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -109,12 +109,30 @@ Let’s review the Task List:
 
 ## Specific for 2024-10-07
 
-### Close `resolved-candidate` issues?
-_Seeking a consensus close on these issues:_
-* #837, #721, #635
+## Topic: Info Share
 
-### UTF-16 and unpaired surrogate handling (#895)
-_Discussion of how to handle unpaired surrogates._
+## Topic: Schedule for Release
+
+## Topic: `resolve-candidate`
+The following issues are proposed for resolve:
+* #797
+* #786
+* #752
+* #703
+
+
+### Topic: Allow surrogates in content
+The previous consensus was to allow unpaired surrogate code points in text but not in literal or other constructs. Mihai points out some issues with this.
+
+### Topic: Add alternative designs to the design doc on function composition
+This topic should take only a minute. The discussion here is whether to merge PR #806, marking the design as “obsolete” or just close the PR.
+
+###: Topic: #799/#786 Possible simplification of the data model/unify input/local definitions
+This was homework for this week. The PR proposes to unify local and input declarations in the data model. We should accept or reject this proposal.
+
+
+### Topic: #603 We should not require * if the variant keys exhaust all possibilities
+We should review this proposal and categorically accept or reject it for 46.1
 
 ## Topic: Active PR review
 Discussion of active PRs. We will merge or reject them in the call.
@@ -122,40 +140,22 @@ The recommendation "discuss" is to ensure there is WG consensus before merging. 
 Discussion of active PRs. We will merge or reject them in the call.
 
 
-
-* The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
-
-
-## Topic: Open Issue Review
-https://github.com/unicode-org/message-format-wg/issues
-
-Currently we have 48 open (was 50 last time).
-~~3~~ 2 are (late for) LDML46
-15 are for 46.1
-14 are Preview-Feedback
-3 are resolve-candidate and proposed for close.
-3 are Agenda+ and proposed for discussion.
-None are ballots
-
-
-|  PR  |                                Description                                |      Recommendation      |
-|:----:|:-------------------------------------------------------------------------:|:------------------------:|
-| #885 | Address name and literal equality                                         | Discuss                  |
-| #884 | Add bidi support and address UAX31/UTS55 requirements                     | Discuss                  |
-| #882 | Specify bad-option for bad digit size option values                       | Merge                    |
-| #869 | Add section on Uniqueness and Equality                                    | Competes with #885       |
-| #859 | [DESIGN] Number selection design refinements                              | Merge (Proposed)         |
-| #846 | Add Unicode Registry definition                                           | Discuss (#634)           |
-| #842 | Match numbers numerically                                                 | Discuss (Reject)         |
-| #823 | Define function composition for :number and :integer values               | Discuss                  |
-| #814 | Define function composition for date/time values                          | Discuss                  |
-| #806 | DESIGN: Add alternative designs to the design doc on function composition | Discuss                  |
-| #799 | Unify input and local declarations in model                               | Discuss                  |
-| #798 | Define function composition for :string values                            | Discuss                  |
-| #728 | Add "resolved values" section to formatting                               | Blocked by #806 and #798 |
-| #673 | Fix whitespace conformance to match UAX31                                 | Discuss                  |
-| #646 | Update spec as if PR #645 were accepted                                   | Discuss                  |
-| #584 | Add new terms to glossary                                                 | Discuss                  |
+|   PR  |                                Description                                |       Recommendation       |
+|:-----:|:-------------------------------------------------------------------------:|:--------------------------:|
+| #906  | Allow surrogates in content                                               | Discuss, Agenda+           |
+| #905  | Apply NFC normalization during :string key comparison                     | Merge                      |
+| #904  | Add tests for changes due to #885 (name/literal equality)                 | Merge                      |
+| #903  | Fix fallback value definition and use                                     |                            |
+| #902  | Add tests for changes due to bidi/whitespace                              | Merge                      |
+| #901  | Clarify note about eager vs. lazy evaluation                              | Discuss                    |
+| #859  | [DESIGN] Number selection design refinements                              | Discuss                    |
+| #846  | Add Unicode Registry definition                                           | Discuss (#634)             |
+|  #842 | Match numbers numerically                                                 | Discuss (Reject)           |
+| #814  | Define function composition for date/time values                          | Discuss                    |
+| #806  | DESIGN: Add alternative designs to the design doc on function composition | Merge as Obsolete, Agenda+ |
+| #799  | Unify input and local declarations in model                               | Discuss (for 14 Oct)       |
+| #798  | Define function composition for :string values                            | Discuss                    |
+| #584  | Add new terms to glossary                                                 | Discuss                    |
 
 ## Topic: Design Status
 
