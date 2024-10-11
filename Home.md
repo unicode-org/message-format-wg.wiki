@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-10-07 TIM
 * 2024-09-30 EAO
 * 2024-09-09 HGO
 * 2024-09-02 (no quorum)
