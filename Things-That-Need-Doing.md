@@ -78,7 +78,7 @@ This includes:
 
 ## Later?
 
-- [ ] Develop a user guide (perhaps by extending [messageformat.dev](https://messageformat.dev/docs/quick-start/))
+- [ ] Develop a user guide (perhaps by extending [messageformat.dev](https://messageformat.dev/docs/quick-start/) - PRs can be submitted [here](https://github.com/lucacasonato/messageformat.dev/).)
 
 ## Chair Resources
 
