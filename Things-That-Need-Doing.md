@@ -26,7 +26,7 @@ This page is to keep track of all of the items that are needed in order to ship 
 - [x] Whether to relax constraints on complex message start [#610](https://github.com/unicode-org/message-format-wg/issues/610)
 - [x] Finish design of bidi isolation support in the message syntax [#746](https://github.com/unicode-org/message-format-wg/issues/746) (APP) 
 - [x] Address the handling of pattern-exterior whitespace (PEWS) with regard to UAX31 (APP)
-- [ ] Write tests
+- [ ] Write tests (See [#902](https://github.com/unicode-org/message-format-wg/pull/902) and [#904](https://github.com/unicode-org/message-format-wg/pull/904)) (TIM)
 
 ## Interchange Data Model
 
