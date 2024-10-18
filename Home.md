@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20240916T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20241021T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-10-14 MIH
 * 2024-10-07 TIM
 * 2024-09-30 EAO
 * 2024-09-09 HGO
@@ -80,11 +81,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-10-14** _Regular Teleconference_ https://docs.google.com/document/d/10QKeAxzR7rZvv-AR2iPz16jO4PgxX-dBG74jq3gymvg/edit
+* **2024-10-21** _Regular Teleconference_ https://docs.google.com/document/d/1CtnyF6H9Cevex0YfknmclRfszedIZUfxCJvR7JFCv4M/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 14 October 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 21 October 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -109,53 +110,43 @@ Let’s review the Task List:
 
 ## Specific for 2024-10-14
 
-## Topic: Info Share
+### Bag of options vs. semantic skeletons
 
-## Topic: Schedule for Release
+### Topic: Clarify eager vs. lazy evaluation (#901)
 
-## Topic: `resolve-candidate`
-The following issues are proposed for resolve:
-* #797
-* #786
-* #752
-* #703
+This PR exposes the problem of function handlers that might evaluate differently in different parts of a message, e.g. “getCurrentSystemTime”. Let’s discuss.
 
+### Topic: Fix fallback value definition and use (#903)
 
-### Topic: Allow surrogates in content
-The previous consensus was to allow unpaired surrogate code points in text but not in literal or other constructs. Mihai points out some issues with this.
+This PR adds a comma to the text. But the discussion of that comma proved… interesting. Suggest we merge the PR and add text in [this comment](https://github.com/unicode-org/message-format-wg/pull/903#discussion_r1797082895) using a separate PR that we merge aggressively.
 
-### Topic: Add alternative designs to the design doc on function composition
-This topic should take only a minute. The discussion here is whether to merge PR #806, marking the design as “obsolete” or just close the PR.
+### Topic: Allow surrogates in content (#906)
 
-###: Topic: #799/#786 Possible simplification of the data model/unify input/local definitions
-This was homework for this week. The PR proposes to unify local and input declarations in the data model. We should accept or reject this proposal.
+Waiting on edits.
 
 
-### Topic: #603 We should not require * if the variant keys exhaust all possibilities
-We should review this proposal and categorically accept or reject it for 46.1
+### Topic: Add a :number offset option (#701)
+
+Mark proposed adding an `offset` option to `:number` for parity with MF1. Let’s have a short discussion of whether to do that in this release.
 
 ## Topic: Active PR review
+
 Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
 
-|   PR  |                                Description                                |       Recommendation       |
-|:-----:|:-------------------------------------------------------------------------:|:--------------------------:|
-| #906  | Allow surrogates in content                                               | Discuss, Agenda+           |
-| #905  | Apply NFC normalization during :string key comparison                     | Merge                      |
-| #904  | Add tests for changes due to #885 (name/literal equality)                 | Merge                      |
-| #903  | Fix fallback value definition and use                                     |                            |
-| #902  | Add tests for changes due to bidi/whitespace                              | Merge                      |
-| #901  | Clarify note about eager vs. lazy evaluation                              | Discuss                    |
-| #859  | [DESIGN] Number selection design refinements                              | Discuss                    |
-| #846  | Add Unicode Registry definition                                           | Discuss (#634)             |
-|  #842 | Match numbers numerically                                                 | Discuss (Reject)           |
-| #814  | Define function composition for date/time values                          | Discuss                    |
-| #806  | DESIGN: Add alternative designs to the design doc on function composition | Merge as Obsolete, Agenda+ |
-| #799  | Unify input and local declarations in model                               | Discuss (for 14 Oct)       |
-| #798  | Define function composition for :string values                            | Discuss                    |
-| #584  | Add new terms to glossary                                                 | Discuss                    |
+|   PR  |                        Description                        |  Recommendation  |
+|:-----:|:---------------------------------------------------------:|:----------------:|
+| #906  | Allow surrogates in content                               | Discuss, Agenda+ |
+| #904  | Add tests for changes due to #885 (name/literal equality) | Merge            |
+| #903  | Fix fallback value definition and use                     | Discuss, Merge   |
+| #901  | Clarify note about eager vs. lazy evaluation              | Discuss          |
+| #859  | [DESIGN] Number selection design refinements              | Discuss          |
+| #846  | Add u: options namespace                                  | Merge            |
+|  #842 | Match numbers numerically                                 | Discuss (Reject) |
+| #798  | Define function composition for :string values            | Merge            |
+| #584  | Add new terms to glossary                                 | Discuss          |
 
 ## Topic: Design Status
 
@@ -163,9 +154,9 @@ What is the status of our various design docs?
 
 |                   Doc                  |                                                                  Description                                                                 |            Status           |
 |--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------:|
-| dataflow-composability                 | Data Flow for Composable Functions                                                                                                           | Proposed                    |
-| function-composition-part-1            | Function Composition                                                                                                                         | Proposed                    |
-| maintaining-registry                   | Maintaining the function registry                                                                                                            | Proposed (#624), Discuss    |
+| dataflow-composability                 | Data Flow for Composable Functions                                                                                                           | Proposed (Obsolete?)         |
+| maintaining-registry                   | Maintaining the function registry                                                                                                            | Proposed, Discuss            |
+| number-selection                       | Define how selection on numbers happens                                                                                                      | Revision Proposed            |
 
 
 <details>
@@ -173,6 +164,7 @@ What is the status of our various design docs?
 
 |                   Doc                  |                                                                  Description                                                                 |            Status           |
 |--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------:|
+| function-composition-part-1            | Function Composition                                                                                                                         | Obsolete                    |
 | beauty-contest                         | Choose between   syntax options                                                                                                              | Obsolete                    |
 | selection-matching-options             | Selection Matching Options (ballot)                                                                                                          | Obsolete                    |
 | syntax-exploration-2                   | Balloting of the   revised syntax used in the Tech Preview                                                                                   | Obsolete                    |
@@ -187,7 +179,6 @@ What is the status of our various design docs?
 | error-handling                         | Decide whether and what implementations do after a runtime error                                                                             | Accepted                    |
 | exact-match-selector-options           | Choose the name for the “exact match” selector function (this is `:string`)                                                                  | Accepted                    |
 | expression-attributes                  | Define how attributes may be attached to expressions                                                                                         | Accepted                    |
-| number-selection                       | Define how selection on numbers happens                                                                                                      | Accepted                    |
 | open-close-placeholders                | Describe the use   cases and requirements for placeholders that enclose parts of a pattern                                                   | Accepted                    |
 | overriding-extending-namespacing       | Defines how   externally-authored functions can appear in a message; how externally   authored options can appear; and effect of namespacing | Accepted                    |
 | pattern-exterior-whitespace            | Specify how   whitespace inside of a pattern   (at the start/end) works                                                                      | Accepted                    |
