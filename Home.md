@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-10-21 APP
 * 2024-10-14 MIH
 * 2024-10-07 TIM
 * 2024-09-30 EAO
@@ -81,11 +82,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-10-21** _Regular Teleconference_ https://docs.google.com/document/d/1CtnyF6H9Cevex0YfknmclRfszedIZUfxCJvR7JFCv4M/edit
+* **2024-10-28** _Regular Teleconference_ https://docs.google.com/document/d/1S2OqVVRfuCYUGfvc49PpoNedUgTTcedmCzzv5GrUmWM/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 21 October 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 28 October 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -108,26 +109,25 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
-## Specific for 2024-10-14
-
-### Bag of options vs. semantic skeletons
+## Specific for 2024-10-28
 
 ### Topic: Clarify eager vs. lazy evaluation (#901)
-
-This PR exposes the problem of function handlers that might evaluate differently in different parts of a message, e.g. “getCurrentSystemTime”. Let’s discuss.
+This PR exposes the problem of function handlers that might evaluate differently in different parts of a message, e.g. “getCurrentSystemTime”. Tim did revise the text. Let’s discuss.
 
 ### Topic: Fix fallback value definition and use (#903)
-
 This PR adds a comma to the text. But the discussion of that comma proved… interesting. Suggest we merge the PR and add text in [this comment](https://github.com/unicode-org/message-format-wg/pull/903#discussion_r1797082895) using a separate PR that we merge aggressively.
 
-### Topic: Allow surrogates in content (#906)
-
-Waiting on edits.
-
-
 ### Topic: Add a :number offset option (#701)
+Mark proposed adding an `offset` option to `:number` for parity with MF1. We discussed including this last week, but need a PR.
 
-Mark proposed adding an `offset` option to `:number` for parity with MF1. Let’s have a short discussion of whether to do that in this release.
+### Topic: Currency and Unit Formatting (#838, #908)
+Eemeli has helpfully provided a PR for optional currency and unit formatting in 46.1. In #838 we discussed the right approach to use. Addison suggests making currency and unit separate, optional, functions. We should make a crisp decision about whether to bundle or unbundle these formatters from `:number` and `:integer`, since we’ll have to live with it forever.
+
+### Topic: Data model name structure (#909)
+Eemeli suggests dropping the request for TP feedback on whether the data model should split namespace/name or keep name as an opaque string. We’ve discussed this before. This discussion should be limited to whether to drop the note. Time allocated: 5 minutes.
+
+### Topic: Numeric Selection (#859)
+Addison has updated the design doc to include a proposal for non-integer serialization.
 
 ## Topic: Active PR review
 
@@ -136,17 +136,16 @@ The recommendation "discuss" is to ensure there is WG consensus before merging. 
 Discussion of active PRs. We will merge or reject them in the call.
 
 
-|   PR  |                        Description                        |  Recommendation  |
-|:-----:|:---------------------------------------------------------:|:----------------:|
-| #906  | Allow surrogates in content                               | Discuss, Agenda+ |
-| #904  | Add tests for changes due to #885 (name/literal equality) | Merge            |
-| #903  | Fix fallback value definition and use                     | Discuss, Merge   |
-| #901  | Clarify note about eager vs. lazy evaluation              | Discuss          |
-| #859  | [DESIGN] Number selection design refinements              | Discuss          |
-| #846  | Add u: options namespace                                  | Merge            |
-|  #842 | Match numbers numerically                                 | Discuss (Reject) |
-| #798  | Define function composition for :string values            | Merge            |
-| #584  | Add new terms to glossary                                 | Discuss          |
+|   PR  |                     Description                     |  Recommendation  |
+|:-----:|:---------------------------------------------------:|:----------------:|
+| #913  | Add link to messageformat.dev to README file        | Discuss          |
+| #911  | Define locale options for :datetime :date and :time | Discuss          |
+| #908  | Define currency and unit formatting                 | Discuss, Agenda+ |
+| #903  | Fix fallback value definition and use               | Discuss          |
+| #901  | Clarify note about eager vs. lazy evaluation        | Discuss, Merge   |
+| #859  | [DESIGN] Number selection design refinements        | Discuss, Agenda+ |
+|  #842 | Match numbers numerically                           | Discuss (Reject) |
+| #584  | Add new terms to glossary                           | Discuss          |
 
 ## Topic: Design Status
 
