@@ -104,6 +104,10 @@ To request that the chair add an agenda item, send email to the message-format-w
 
 ## Info Share
 
+- ECMA TC39 TG5 (User Research) - [UX study on MF2](https://github.com/tc39/tg5/issues/3)
+  * @mcoblenz and @shumbo designing a UX study, timeline to begin is very soon
+  * Would like feedback on initial design ([slides](https://github.com/tc39/tg5/issues/3))
+
 ## Topic: Tech Preview
 
 Let’s review the Task List:
