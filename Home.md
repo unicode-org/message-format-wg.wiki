@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-10-28 HGO
 * 2024-10-21 APP
 * 2024-10-14 MIH
 * 2024-10-07 TIM
@@ -82,11 +83,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-10-28** _Regular Teleconference_ https://docs.google.com/document/d/1S2OqVVRfuCYUGfvc49PpoNedUgTTcedmCzzv5GrUmWM/edit
+* **2024-11-04** _Regular Teleconference_ https://docs.google.com/document/d/1dGyCMmn6DEtnQ_SiC-4b85OA9VmfjFI46NPjZhWrHWI/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 28 October 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 4 November 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -113,25 +114,25 @@ To request that the chair add an agenda item, send email to the message-format-w
 Let’s review the Task List:
 - https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
 
-## Specific for 2024-10-28
+## Specific for 2024-11-04
+
+### Topic: TG5 user survey
+The ECMA TG5 folks want to discuss their upcoming user survey on our behalf. 15 minutes timeboxed.
+
+### Topic: various bidirectional PRs (#919, #917)
+Let’s discuss the implementation of bidi and details thereof.
 
 ### Topic: Clarify eager vs. lazy evaluation (#901)
 This PR exposes the problem of function handlers that might evaluate differently in different parts of a message, e.g. “getCurrentSystemTime”. Tim did revise the text. Let’s discuss.
 
-### Topic: Fix fallback value definition and use (#903)
-This PR adds a comma to the text. But the discussion of that comma proved… interesting. Suggest we merge the PR and add text in [this comment](https://github.com/unicode-org/message-format-wg/pull/903#discussion_r1797082895) using a separate PR that we merge aggressively.
-
 ### Topic: Add a :number offset option (#701)
-Mark proposed adding an `offset` option to `:number` for parity with MF1. We discussed including this last week, but need a PR.
+Mark proposed adding an `offset` option to `:number` for parity with MF1. We discussed including this last week, but need a PR. Mihai is creating the PR.
 
-### Topic: Currency and Unit Formatting (#838, #908)
-Eemeli has helpfully provided a PR for optional currency and unit formatting in 46.1. In #838 we discussed the right approach to use. Addison suggests making currency and unit separate, optional, functions. We should make a crisp decision about whether to bundle or unbundle these formatters from `:number` and `:integer`, since we’ll have to live with it forever.
+### Topic: Currency and Unit Formatting (#838, #908, #915)
+Last week we discussed separating functions. Addison has proposed the currency function. Unit remains to be done. We need to consider whether to make these standard or optional.
 
-### Topic: Data model name structure (#909)
-Eemeli suggests dropping the request for TP feedback on whether the data model should split namespace/name or keep name as an opaque string. We’ve discussed this before. This discussion should be limited to whether to drop the note. Time allocated: 5 minutes.
-
-### Topic: Numeric Selection (#859)
-Addison has updated the design doc to include a proposal for non-integer serialization.
+### Topic: Numeric Selection (#842, #859)
+Addison has updated the design doc to include a proposal for non-integer serialization. Let’s discuss. Let’s make a decision about rejecting (or accepting) #842
 
 ## Topic: Active PR review
 
