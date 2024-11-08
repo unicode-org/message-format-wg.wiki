@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-11-03 ECH
 * 2024-10-28 HGO
 * 2024-10-21 APP
 * 2024-10-14 MIH
@@ -96,43 +97,40 @@ The next regular meeting will be 4 November 2024 and is a **_Regular WG Teleconf
 
 ## Agenda
 
-To request that the chair add an _issue_ to the agenda, add the label `Agenda+`
-To request that the chair add an agenda item, send email to the message-format-wg group email.
+## Topic: Info Share
 
 
-## Topic: Action Item Review
+## Topic: Schedule for Release
+
+## Topic: `resolve-candidate`
+The following issues are proposed for resolve:
 
 
-## Info Share
 
-- ECMA TC39 TG5 (User Research) - [UX study on MF2](https://github.com/tc39/tg5/issues/3)
-  * @mcoblenz and @shumbo designing a UX study, timeline to begin is very soon
-  * Would like feedback on initial design ([slides](https://github.com/tc39/tg5/issues/3))
 
-## Topic: Tech Preview
-
-Let’s review the Task List:
-- https://github.com/unicode-org/message-format-wg/wiki/Things-That-Need-Doing
-
-## Specific for 2024-11-04
-
-### Topic: TG5 user survey
-The ECMA TG5 folks want to discuss their upcoming user survey on our behalf. 15 minutes timeboxed.
-
-### Topic: various bidirectional PRs (#919, #917)
-Let’s discuss the implementation of bidi and details thereof.
-
-### Topic: Clarify eager vs. lazy evaluation (#901)
-This PR exposes the problem of function handlers that might evaluate differently in different parts of a message, e.g. “getCurrentSystemTime”. Tim did revise the text. Let’s discuss.
+## Topic: Agenda+ Topics
+### Topic: Stability policy should cover option values (#928)
+This is an issue that is an outgrowth of #925. We should discuss this minor alteration of the proposed stability policy.
 
 ### Topic: Add a :number offset option (#701)
-Mark proposed adding an `offset` option to `:number` for parity with MF1. We discussed including this last week, but need a PR. Mihai is creating the PR.
+Mark proposed adding an `offset` option to `:number` for parity with MF1. We discussed including this last week, but need a PR. Mihai created a PR.
 
-### Topic: Currency and Unit Formatting (#838, #908, #915)
-Last week we discussed separating functions. Addison has proposed the currency function. Unit remains to be done. We need to consider whether to make these standard or optional.
 
-### Topic: Numeric Selection (#842, #859)
-Addison has updated the design doc to include a proposal for non-integer serialization. Let’s discuss. Let’s make a decision about rejecting (or accepting) #842
+### Topic: Fix fallback value definition and use (#903)
+This change appears to be complete, but has no approvals. Please review this work before the call.
+
+### Topic: Defining “locale” options for date/time related functions (#911)
+These options don’t appear to be controversial, but details of their nomenclature and such are still outstanding. Let’s discuss before merging any changes.
+
+### Topic: Currency Formatting (#915)
+Last week we discussed concluding this work. The remaining topic of discussion is the `currencyDisplay` option’s values. Let’s discuss that option and then merge the results.
+
+### Topic: Unit Formatting (#922)
+Last week we discussed taking :unit as optional if our work was done. Propose merging it.
+
+
+To request that the chair add an _issue_ to the agenda, add the label `Agenda+`
+To request that the chair add an agenda item, send email to the message-format-wg group email.
 
 ## Topic: Active PR review
 
