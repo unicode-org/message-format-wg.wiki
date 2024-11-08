@@ -140,17 +140,18 @@ Discussion of active PRs. We will merge or reject them in the call.
 The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
 Discussion of active PRs. We will merge or reject them in the call.
 
-
-|   PR  |                     Description                     |  Recommendation  |
-|:-----:|:---------------------------------------------------:|:----------------:|
-| #913  | Add link to messageformat.dev to README file        | Discuss          |
-| #911  | Define locale options for :datetime :date and :time | Discuss          |
-| #908  | Define currency and unit formatting                 | Discuss, Agenda+ |
-| #903  | Fix fallback value definition and use               | Discuss          |
-| #901  | Clarify note about eager vs. lazy evaluation        | Discuss, Merge   |
-| #859  | [DESIGN] Number selection design refinements        | Discuss, Agenda+ |
-|  #842 | Match numbers numerically                           | Discuss (Reject) |
-| #584  | Add new terms to glossary                           | Discuss          |
+|   PR  |                                Description                                | Recommendation |
+|:-----:|:-------------------------------------------------------------------------:|:--------------:|
+| #927  | Replace Composition with Resolved Value sections for default functions    | Merge          |
+| #926  | Adding a :number offset option                                            | Discuss        |
+| #925  | Provide normative guidance on function/option/option value implementation | Merge          |
+| #923  | Test schema: allow src property to either be a string or array of strings | Discuss, Merge |
+| #922  | Implement :unit as OPTIONAL in the registry                               | Merge          |
+| #915  | Implement :currency function in default registry                          | Discuss, Merge |
+| #911  | Define locale options for :datetime :date and :time                       | Discuss, Merge |
+| #903  | Fix fallback value definition and use                                     | Discuss        |
+|  #842 | Match numbers numerically                                                 | Reject         |
+| #584  | Add new terms to glossary                                                 | Reject         |
 
 ## Topic: Design Status
 
