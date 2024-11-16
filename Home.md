@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-11-11 MIH
 * 2024-11-03 ECH
 * 2024-10-28 HGO
 * 2024-10-21 APP
@@ -99,57 +100,64 @@ The next regular meeting will be 11 November 2024 and is a **_Regular WG Telecon
 
 ## Topic: Info Share
 
+### Are we done?
 
-## Topic: Schedule for Release
+*Call to submit MessageFormat 2.0 for balloting by the working group. If approved in next week’s call, the resulting specification would be (hopefully) approved by CLDR-TC for publication in v46.1 and made final in v47 in the spring. This is the last chance to discuss if we have accomplished our goals.*
 
-## Topic: `resolve-candidate`
-The following issues are proposed for resolve:
+### Topic: Cleanup
 
+*There is a need for an end-to-end cleanup of the spec (removing Tech Preview comments from v45, addressing minor editorial issues). The chair proposes to make a PR to accomplish this before labeling the official release candidate and producing HTML in the LDML spec. Let’s discuss the logistics of this.*
 
+### Topic: Resolving :math or offset (#932)
 
-
-## Topic: Agenda+ Topics
-### Topic: Stability policy should cover option values (#928)
-This is an issue that is an outgrowth of #925. We should discuss this minor alteration of the proposed stability policy.
-
-### Topic: Add a :number offset option (#701)
-Mark proposed adding an `offset` option to `:number` for parity with MF1. We discussed including this last week, but need a PR. Mihai created a PR.
-
-
-### Topic: Fix fallback value definition and use (#903)
-This change appears to be complete, but has no approvals. Please review this work before the call.
-
-### Topic: Defining “locale” options for date/time related functions (#911)
-These options don’t appear to be controversial, but details of their nomenclature and such are still outstanding. Let’s discuss before merging any changes.
-
-### Topic: Currency Formatting (#915)
-Last week we discussed concluding this work. The remaining topic of discussion is the `currencyDisplay` option’s values. Let’s discuss that option and then merge the results.
+*The chair merged #932 in spite of Mihai’s unresolved comment. We need to consider if changes to :math should be made or the function reverted in favor of e.g. an \`offset\` option. PR link: [view it on GitHub](https://github.com/unicode-org/message-format-wg/pull/932#issuecomment-2480160980)*
 
 ### Topic: Unit Formatting (#922)
-Last week we discussed taking :unit as optional if our work was done. Propose merging it.
 
+*Last week we discussed taking :unit as optional if our work was done. Propose merging it.*
 
-To request that the chair add an _issue_ to the agenda, add the label `Agenda+`
-To request that the chair add an agenda item, send email to the message-format-wg group email.
+## **Topic: PR Review**
 
-## Topic: Active PR review
+*Timeboxed review of items ready for merge.*
 
-Discussion of active PRs. We will merge or reject them in the call.
-The recommendation "discuss" is to ensure there is WG consensus before merging. The recommendation "merge with edits" is to merge once existing comments have been addressed.
-Discussion of active PRs. We will merge or reject them in the call.
+| PR | Description | Recommendation |
+| ----- | ----- | ----- |
+| #940 | Add tests for :currency | Merge |
+| #939 | Drop exp value for :number tests with bad option values | Merge |
+| #923 | Test schema: allow src property to either be a string or array of strings | Discuss, Merge |
+| #922 | Implement :unit as OPTIONAL in the registry | Merge |
+| #911 | Define locale options for :datetime :date and :time | Discuss, Merge |
+| #584 | Add new terms to glossary | Reject |
 
-|   PR  |                                Description                                | Recommendation |
-|:-----:|:-------------------------------------------------------------------------:|:--------------:|
-| #927  | Replace Composition with Resolved Value sections for default functions    | Merge          |
-| #926  | Adding a :number offset option                                            | Discuss        |
-| #925  | Provide normative guidance on function/option/option value implementation | Merge          |
-| #923  | Test schema: allow src property to either be a string or array of strings | Discuss, Merge |
-| #922  | Implement :unit as OPTIONAL in the registry                               | Merge          |
-| #915  | Implement :currency function in default registry                          | Discuss, Merge |
-| #911  | Define locale options for :datetime :date and :time                       | Discuss, Merge |
-| #903  | Fix fallback value definition and use                                     | Discuss        |
-|  #842 | Match numbers numerically                                                 | Reject         |
-| #584  | Add new terms to glossary                                                 | Reject         |
+## Topic: Issue review
+
+[https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
+
+Currently we have 31 open (was 30 last time).
+
+* 14 are tagged for 46.1 (3 are blocker-candidate)  
+* 6 are tagged for 47  
+* 4 are tagged “Seek-Feedback-in-Preview”  
+* 5 are tagged “Future”  
+* 6 are `Preview-Feedback`  
+* 7 are `resolve-candidate` and proposed for close.  
+* 3 are `Agenda+` and proposed for discussion.  
+* None are ballots
+
+| Issue | Description | Recommendation |
+| ----- | ----- | ----- |
+| #937 | Clarify boilerplate about operand and resolved value | Agenda+ |
+| #936 | Add short timezone identifies | Agenda+ |
+| #935 | Well-formed vs. valid | Agenda+ |
+| #847 | Conformance with UAX31 and UTS55 | Blocker-candidate |
+| #843 | Create complete tests for syntax | Blocker-candidate |
+| #838 | Unit and currency formatting should be supported | Blocker-candidate, Resolve (waiting on #922) |
+| #856 | Update CLDR test data | Resolve |
+| #819 | \[FEEDBACK\] semantic diff between local and input | Resolve |
+| #818 | \[FEEDBACK\] reuse of :function between annotation and output | Resolve |
+| #724 | \[FEEDBACK\] MF unquoted literals | Resolve |
+| #680 | Restrict literals for :date and :time | Resolve |
+| #663 | Provide structure in the registry for distinguishing types of options | Resolve |
 
 ## Topic: Design Status
 
