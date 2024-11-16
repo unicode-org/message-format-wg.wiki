@@ -85,15 +85,16 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-11-11** _Regular Teleconference_ https://docs.google.com/document/d/1uY-e9FLeoImpivv9z5MbCyBXBpWbkjX2mZeVHcubLXE/edit
+* **2024-11-18** _Regular Teleconference_ https://docs.google.com/document/d/1K9QxgVtQnt7igVspg2N5VqeazuRfwrcL-aro8hl7DQU/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 11 November 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 18 November 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
 * Review all PRs!
+* Review all issues for blockers or closing
 
 
 ## Agenda
