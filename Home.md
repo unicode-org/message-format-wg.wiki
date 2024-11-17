@@ -119,16 +119,18 @@ The next regular meeting will be 18 November 2024 and is a **_Regular WG Telecon
 
 ## **Topic: PR Review**
 
-*Timeboxed review of items ready for merge.*
-
-| PR | Description | Recommendation |
-| ----- | ----- | ----- |
-| #940 | Add tests for :currency | Merge |
-| #939 | Drop exp value for :number tests with bad option values | Merge |
+|  PR  |                                Description                                | Recommendation |
+|:----:|:-------------------------------------------------------------------------:|:--------------:|
+| #944 | Address “implementation-defined” literal and type values                  | Discuss, Merge |
+| #943 | Rename :currency option currencySign as sign                              | Discuss, Merge |
+| #942 | Always apply isolation when u:dir is set                                  | Discuss, Merge |
+| #941 | Linkify stability policy                                                  | Merge          |
+| #940 | Add tests for :currency                                                   | Merge          |
+| #939 | Drop exp value for :number tests with bad option values                   | Merge          |
 | #923 | Test schema: allow src property to either be a string or array of strings | Discuss, Merge |
-| #922 | Implement :unit as OPTIONAL in the registry | Merge |
-| #911 | Define locale options for :datetime :date and :time | Discuss, Merge |
-| #584 | Add new terms to glossary | Reject |
+| #922 | Implement :unit as OPTIONAL in the registry                               | Merge          |
+| #911 | Define locale options for :datetime :date and :time                       | Discuss, Merge |
+| #584 | Add new terms to glossary                                                 | Reject         |
 
 ## Topic: Issue review
 
