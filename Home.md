@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-11-18 ECH
 * 2024-11-11 MIH
 * 2024-11-03 ECH
 * 2024-10-28 HGO
@@ -85,11 +86,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-11-18** _Regular Teleconference_ https://docs.google.com/document/d/1K9QxgVtQnt7igVspg2N5VqeazuRfwrcL-aro8hl7DQU/edit
+* **2024-11-25** _Regular Teleconference_ https://docs.google.com/document/d/1dNBofwurU8Bmk3OjddFCjKnjDCGv3zCiycfrNHpT3ck/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 18 November 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 25 November 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -107,11 +108,7 @@ The next regular meeting will be 18 November 2024 and is a **_Regular WG Telecon
 
 ### Topic: Cleanup
 
-*There is a need for an end-to-end cleanup of the spec (removing Tech Preview comments from v45, addressing minor editorial issues). The chair proposes to make a PR to accomplish this before labeling the official release candidate and producing HTML in the LDML spec. Let’s discuss the logistics of this.*
-
-### Topic: Resolving :math or offset (#932)
-
-*The chair merged #932 in spite of Mihai’s unresolved comment. We need to consider if changes to :math should be made or the function reverted in favor of e.g. an \`offset\` option. PR link: [view it on GitHub](https://github.com/unicode-org/message-format-wg/pull/932#issuecomment-2480160980)*
+*Call to submit MessageFormat 2.0 for balloting by the working group. This is the last chance to discuss if we have accomplished our goals.*
 
 ### Topic: Unit Formatting (#922)
 
@@ -121,46 +118,25 @@ The next regular meeting will be 18 November 2024 and is a **_Regular WG Telecon
 
 |  PR  |                                Description                                | Recommendation |
 |:----:|:-------------------------------------------------------------------------:|:--------------:|
-| #944 | Address “implementation-defined” literal and type values                  | Discuss, Merge |
-| #943 | Rename :currency option currencySign as sign                              | Discuss, Merge |
-| #942 | Always apply isolation when u:dir is set                                  | Discuss, Merge |
-| #941 | Linkify stability policy                                                  | Merge          |
-| #940 | Add tests for :currency                                                   | Merge          |
-| #939 | Drop exp value for :number tests with bad option values                   | Merge          |
-| #923 | Test schema: allow src property to either be a string or array of strings | Discuss, Merge |
+| #923 | Test schema: allow src property to either be a string or array of strings | Discuss        |
 | #922 | Implement :unit as OPTIONAL in the registry                               | Merge          |
-| #911 | Define locale options for :datetime :date and :time                       | Discuss, Merge |
-| #584 | Add new terms to glossary                                                 | Reject         |
+
 
 ## Topic: Issue review
 
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
-Currently we have 31 open (was 30 last time).
+Currently we have 31 open (was 31 last time).
 
-* 14 are tagged for 46.1 (3 are blocker-candidate)  
-* 6 are tagged for 47  
-* 4 are tagged “Seek-Feedback-in-Preview”  
-* 5 are tagged “Future”  
-* 6 are `Preview-Feedback`  
-* 7 are `resolve-candidate` and proposed for close.  
-* 3 are `Agenda+` and proposed for discussion.  
-* None are ballots
+5 are tagged for 46.1 (3 are blocker-candidate)
+13 are tagged for 47
+4 are tagged “Seek-Feedback-in-Preview”
+6 are tagged “Future”
+8 are Preview-Feedback
+7 are resolve-candidate and proposed for close.
+0 are Agenda+ and proposed for discussion.
+1 is a ballot (!!)
 
-| Issue | Description | Recommendation |
-| ----- | ----- | ----- |
-| #937 | Clarify boilerplate about operand and resolved value | Agenda+ |
-| #936 | Add short timezone identifies | Agenda+ |
-| #935 | Well-formed vs. valid | Agenda+ |
-| #847 | Conformance with UAX31 and UTS55 | Blocker-candidate |
-| #843 | Create complete tests for syntax | Blocker-candidate |
-| #838 | Unit and currency formatting should be supported | Blocker-candidate, Resolve (waiting on #922) |
-| #856 | Update CLDR test data | Resolve |
-| #819 | \[FEEDBACK\] semantic diff between local and input | Resolve |
-| #818 | \[FEEDBACK\] reuse of :function between annotation and output | Resolve |
-| #724 | \[FEEDBACK\] MF unquoted literals | Resolve |
-| #680 | Restrict literals for :date and :time | Resolve |
-| #663 | Provide structure in the registry for distinguishing types of options | Resolve |
 
 ## Topic: Design Status
 
