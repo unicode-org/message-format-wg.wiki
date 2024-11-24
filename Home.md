@@ -128,14 +128,14 @@ The next regular meeting will be 25 November 2024 and is a **_Regular WG Telecon
 
 Currently we have 31 open (was 31 last time).
 
-5 are tagged for 46.1 (3 are blocker-candidate)
-13 are tagged for 47
-4 are tagged “Seek-Feedback-in-Preview”
-6 are tagged “Future”
-8 are Preview-Feedback
-7 are resolve-candidate and proposed for close.
-0 are Agenda+ and proposed for discussion.
-1 is a ballot (!!)
+- 5 are tagged for 46.1 (3 are blocker-candidate)
+- 13 are tagged for 47
+- 4 are tagged “Seek-Feedback-in-Preview”
+- 6 are tagged “Future”
+- 8 are Preview-Feedback
+- 7 are resolve-candidate and proposed for close.
+- 0 are Agenda+ and proposed for discussion.
+- 1 is a ballot (!!)
 
 
 ## Topic: Design Status
