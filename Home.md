@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20241021T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20241209T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -41,6 +41,7 @@ This block reserved for scribe rotation.
 
 Recent scribes:
 
+* 2024-11-25 TIM
 * 2024-11-18 ECH
 * 2024-11-11 MIH
 * 2024-11-03 ECH
@@ -86,11 +87,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-11-25** _Regular Teleconference_ https://docs.google.com/document/d/1dNBofwurU8Bmk3OjddFCjKnjDCGv3zCiycfrNHpT3ck/edit
+* **2024-12-09** _Regular Teleconference_ https://docs.google.com/document/d/1syzrF9MohDgHiKcSMCbc1jkZAN8eFPq6i9dZFECwsSI/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 25 November 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 9 December 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -102,40 +103,30 @@ The next regular meeting will be 25 November 2024 and is a **_Regular WG Telecon
 
 ## Topic: Info Share
 
-### Are we done?
 
-*Call to submit MessageFormat 2.0 for balloting by the working group. If approved in next week’s call, the resulting specification would be (hopefully) approved by CLDR-TC for publication in v46.1 and made final in v47 in the spring. This is the last chance to discuss if we have accomplished our goals.*
-
-### Topic: Cleanup
-
-*Call to submit MessageFormat 2.0 for balloting by the working group. This is the last chance to discuss if we have accomplished our goals.*
-
-### Topic: Unit Formatting (#922)
-
-*Last week we discussed taking :unit as optional if our work was done. Propose merging it.*
 
 ## **Topic: PR Review**
 
 |  PR  |                                Description                                | Recommendation |
 |:----:|:-------------------------------------------------------------------------:|:--------------:|
 | #923 | Test schema: allow src property to either be a string or array of strings | Discuss        |
-| #922 | Implement :unit as OPTIONAL in the registry                               | Merge          |
+
 
 
 ## Topic: Issue review
 
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
-Currently we have 31 open (was 31 last time).
-
-- 5 are tagged for 46.1 (3 are blocker-candidate)
-- 13 are tagged for 47
+https://github.com/unicode-org/message-format-wg/issues
+Currently we have 36 open (was 31 last time).
+- 3 are tagged for 46.1 (2 are resolve-candidate, 1 is Action-Item)
+- 15 are tagged for 47
 - 4 are tagged “Seek-Feedback-in-Preview”
 - 6 are tagged “Future”
-- 8 are Preview-Feedback
+- 13 are Preview-Feedback
 - 7 are resolve-candidate and proposed for close.
 - 0 are Agenda+ and proposed for discussion.
-- 1 is a ballot (!!)
+- 0 are ballots
 
 
 ## Topic: Design Status
