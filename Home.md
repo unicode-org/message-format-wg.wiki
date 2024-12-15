@@ -40,7 +40,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
-
+* 2024-12-xx RGN
 * 2024-11-25 TIM
 * 2024-11-18 ECH
 * 2024-11-11 MIH
@@ -87,11 +87,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2024-12-09** _Regular Teleconference_ https://docs.google.com/document/d/1syzrF9MohDgHiKcSMCbc1jkZAN8eFPq6i9dZFECwsSI/edit
+* **2024-12-16** _Regular Teleconference_ https://docs.google.com/document/d/1veQNSxRlA02QmU17CGk56YGTykWfaVYvgKb0EY1uHvI/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 9 December 2024 and is a **_Regular WG Teleconference_** call.
+The next regular meeting will be 16 December 2024 and is a **_Regular WG Teleconference_** call.
 
 ## Homework
 
@@ -103,14 +103,15 @@ The next regular meeting will be 9 December 2024 and is a **_Regular WG Teleconf
 
 ## Topic: Info Share
 
+### Topic: Default Bidi Strategy
+_Tim has raised some issues with the default bidi strategy description. Let’s discuss._
+
+
+### Topic: Preview-Feedback Issues
+_A chance to discuss some of the preview feedback issues. @sffc: this is primarily in response to your recently filed issues, #959 through #963._
 
 
 ## **Topic: PR Review**
-
-|  PR  |                                Description                                | Recommendation |
-|:----:|:-------------------------------------------------------------------------:|:--------------:|
-| #923 | Test schema: allow src property to either be a string or array of strings | Discuss        |
-
 
 
 ## Topic: Issue review
@@ -118,15 +119,16 @@ The next regular meeting will be 9 December 2024 and is a **_Regular WG Teleconf
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
 https://github.com/unicode-org/message-format-wg/issues
-Currently we have 36 open (was 31 last time).
-- 3 are tagged for 46.1 (2 are resolve-candidate, 1 is Action-Item)
+Currently we have 31 open (was 36 last time).
+- 2 are tagged for 46.1 (1 is resolve-candidate, 1 is Action-Item)
 - 15 are tagged for 47
-- 4 are tagged “Seek-Feedback-in-Preview”
+- 3 are tagged “Seek-Feedback-in-Preview”
 - 6 are tagged “Future”
-- 13 are Preview-Feedback
-- 7 are resolve-candidate and proposed for close.
+- 11 are Preview-Feedback
+- 2 are resolve-candidate and proposed for close.
 - 0 are Agenda+ and proposed for discussion.
 - 0 are ballots
+
 
 
 ## Topic: Design Status
