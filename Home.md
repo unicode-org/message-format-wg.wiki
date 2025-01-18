@@ -40,6 +40,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-01-13 ECH
 * 2024-12-16 MIH
 * 2024-12-09 RGN
 * 2024-11-25 TIM
@@ -70,11 +71,17 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-01-13** _Regular Teleconference_ https://docs.google.com/document/d/1upT-1Kt3fvN4tCDg6LkXWz84GSVIw9jwjZDzYijJiXs/edit
+~~* **2025-01-13** _Regular Teleconference_ https://docs.google.com/document/d/1upT-1Kt3fvN4tCDg6LkXWz84GSVIw9jwjZDzYijJiXs/edit~~
+
+* **2025-01-21** Working Group Teleconference https://docs.google.com/document/d/1zY9FgXix7bfRedhNT1Bh987Kg3YFciLYQpq6QQ4YEmI/edit
 
 ## NOTE WELL
 
-The next regular meeting will be 13 January 2025 and is a **_Regular WG Teleconference_** call.
+The next meeting will be 21 January 2025 and is a **_WG Teleconference_** call.
+
+> [!IMPORTANT]
+> This meeting is not on the regular day or at the regular time. 
+> This call will be held on a Tuesday and is at 10:15 Pacific.
 
 ## Homework
 
@@ -84,7 +91,7 @@ The next regular meeting will be 13 January 2025 and is a **_Regular WG Teleconf
 ## Topic: Info Share
 
 ### Topic: Status and Planning
-Version 46.1 shipped. Version 47 is coming fast. Let’s discuss what needs doing to achieve a successful conclusion to our Final Candidate period.
+
 
 ### Topic: PR Review
 Merge what is mergeable. Close what is closeable.
@@ -97,9 +104,6 @@ Merge what is mergeable. Close what is closeable.
 
 ### Topic: Preview-Feedback Issues
 A chance to discuss some of the preview feedback issues. 
-
-### Topic: Issue 724: MF Unquoted Literals
-Mark would like to propose text to allow a future relaxation of the range of unquoted literals in the syntax. We might also accomplish this in 47. Or we might reject the possibility. Added for discussion.
 
 
 ## Topic: Issue review
