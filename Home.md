@@ -33,6 +33,9 @@ on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7.
 
 See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250127T173000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
+> [!IMPORTANT]
+> The above information does not apply to the call on 2025-01-21. See below for correct date/time link.
+
 Information on joining calls is found in the calendar invite.
 
 ## Scribe
