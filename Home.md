@@ -82,6 +82,7 @@ The next meeting will be 21 January 2025 and is a **_WG Teleconference_** call.
 > [!IMPORTANT]
 > This meeting is not on the regular day or at the regular time. 
 > This call will be held on a Tuesday and is at 10:15 Pacific.
+> Check your local time [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250121T174500&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268)
 
 ## Homework
 
