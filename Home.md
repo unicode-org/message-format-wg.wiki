@@ -33,9 +33,6 @@ on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7.
 
 See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250127T173000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
-> [!IMPORTANT]
-> The above information does not apply to the call on 2025-01-21. See below for correct date/time link.
-
 Information on joining calls is found in the calendar invite.
 
 ## Scribe
@@ -43,6 +40,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-01-21 MRR
 * 2025-01-13 ECH
 * 2024-12-16 MIH
 * 2024-12-09 RGN
@@ -74,59 +72,63 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-~~* **2025-01-13** _Regular Teleconference_ https://docs.google.com/document/d/1upT-1Kt3fvN4tCDg6LkXWz84GSVIw9jwjZDzYijJiXs/edit~~
+* **2025-01-27** _Regular Teleconference_ https://docs.google.com/document/d/1myFvyNi4L0V6IK7Ho-C9SCg-lGJ9HG7diaXXGMxprPY/edit
 
-* **2025-01-21** Working Group Teleconference https://docs.google.com/document/d/1zY9FgXix7bfRedhNT1Bh987Kg3YFciLYQpq6QQ4YEmI/edit
+
 
 ## NOTE WELL
 
-The next meeting will be 21 January 2025 and is a **_WG Teleconference_** call.
-
-> [!IMPORTANT]
-> This meeting is not on the regular day or at the regular time. 
-> This call will be held on a Tuesday and is at 10:15 Pacific.
-> Check your local time [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250121T183000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268)
+The next meeting will be 27 January 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
 
 ## Agenda
 
+To request that the chair add an *issue* to the agenda, add the label `Agenda+` To request that the chair add an agenda item, send email to the message-format-wg group email.
+
 ## Topic: Info Share
 
-### Topic: Status and Planning
+## Topic: TC39-TG5 user study
+*The user study was completed. Reserving time to review.*
 
+## Topic: PR Review
+*Timeboxed review of items ready for merge.*
 
-### Topic: PR Review
-Merge what is mergeable. Close what is closeable.
+| PR | Description | Recommendation |
+| ----- | ----- | ----- |
+| \#989 | Simplify syntax character definitions | Discuss |
+| \#988 | Add :percent | Discuss |
+| \#986 | Deduplicate the section "Default Value of `select` Option" | Discuss |
+| \#985 | Drop :currency currencyDisplay=formalSymbol option value | Discuss |
+| \#983 | Drop reference to “registry” | Discuss, Merge |
+| \#923 | Test schema ‘src’ property | Discuss |
 
-|  PR  |                               Description                               | Recommendation |
-|:----:|:-----------------------------------------------------------------------:|:--------------:|
-| #974 | Split spec/registry.md into parts                                       | Merge          |
-| #968 | Clarification to default bidi strategy                                  | Discuss        |
-| #923 | Test schema: allow src property to either be string or array of strings | Discuss        |
-
-### Topic: Preview-Feedback Issues
-A chance to discuss some of the preview feedback issues. 
-
-
-## Topic: Issue review
+## \#\# Topic: Issue review
 
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
-https://github.com/unicode-org/message-format-wg/issues
-Currently we have 31 open (was 31 last time).
-- 2 are tagged for 46.1 (1 is resolve-candidate, 1 is Action-Item)
-- 16 are tagged for 47
-- 3 are tagged “Seek-Feedback-in-Preview”
-- 6 are tagged “Future”
-- 11 are Preview-Feedback
-- 2 are resolve-candidate and proposed for close.
-- 1 is Agenda+ and proposed for discussion.
-- 0 are ballots
+Currently we have 35 open (was 35 last time).
 
+* 1 is tagged for 46.1 (Action-Item)  
+* 19 are tagged for 47  
+* 3 are tagged “Seek-Feedback-in-Preview”  
+* 6 are tagged “Future”  
+* 14 are `Preview-Feedback`  
+* 1 is `resolve-candidate` and proposed for close.  
+* 3 are `Agenda+` and proposed for discussion.  
+* 0 are ballots
 
+| Issue | Description | Recommendation |
+| ----- | ----- | ----- |
+| [935](https://github.com/unicode-org/message-format-wg/issues/935) | Well-formed vs. valid | Discuss |
+| [724](https://github.com/unicode-org/message-format-wg/issues/724) | Message Format Unquoted Literals | Discuss |
+| \#865 | TC39-TG5 user study | Discuss |
+|  |  |  |
+|  |  |  |
+|  |  |  |
 
+## **\#\# Topic: AOB?**
 
 ## Topic: Design Status
 
