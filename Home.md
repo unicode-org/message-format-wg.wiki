@@ -40,6 +40,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-01-28 MRR <- overachiever
 * 2025-01-21 MRR
 * 2025-01-13 ECH
 * 2024-12-16 MIH
@@ -72,13 +73,13 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-01-27** _Regular Teleconference_ https://docs.google.com/document/d/1myFvyNi4L0V6IK7Ho-C9SCg-lGJ9HG7diaXXGMxprPY/edit
+* **2025-02-03** _Regular Teleconference_ https://docs.google.com/document/d/1GHJWkgB7f_YKXG2hqZUIlyPOO5vOjSOhBHCUHenaHtY/edit
 
 
 
 ## NOTE WELL
 
-The next meeting will be 27 January 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 3 February 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
@@ -89,8 +90,6 @@ To request that the chair add an *issue* to the agenda, add the label `Agenda+` 
 
 ## Topic: Info Share
 
-## Topic: TC39-TG5 user study
-*The user study was completed. Reserving time to review.*
 
 ## Topic: PR Review
 *Timeboxed review of items ready for merge.*
@@ -128,7 +127,7 @@ Currently we have 35 open (was 35 last time).
 |  |  |  |
 |  |  |  |
 
-## **\#\# Topic: AOB?**
+## Topic: AOB?**
 
 ## Topic: Design Status
 
