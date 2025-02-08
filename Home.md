@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250127T173000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250210T173000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -40,6 +40,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-02-03 MIH
 * 2025-01-28 MRR <- overachiever
 * 2025-01-21 MRR
 * 2025-01-13 ECH
@@ -73,13 +74,13 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-02-03** _Regular Teleconference_ https://docs.google.com/document/d/1GHJWkgB7f_YKXG2hqZUIlyPOO5vOjSOhBHCUHenaHtY/edit
+* **2025-02-10** _Regular Teleconference_ https://docs.google.com/document/d/1F23eTcqztd6Y0lWrSGgurgEiAX0zkKpBEAv205ZNi4s/edit
 
 
 
 ## NOTE WELL
 
-The next meeting will be 3 February 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 10 February 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
@@ -88,44 +89,56 @@ The next meeting will be 3 February 2025 and is a regular **_WG Teleconference_*
 
 To request that the chair add an *issue* to the agenda, add the label `Agenda+` To request that the chair add an agenda item, send email to the message-format-wg group email.
 
-## Topic: Info Share
-
+## Topic: Info Share, Project Planning
 
 ## Topic: PR Review
+
 *Timeboxed review of items ready for merge.*
 
 | PR | Description | Recommendation |
 | ----- | ----- | ----- |
+| \#999 | Remove “coercion” from :string tests | Merge |
+| \#996 | Add missing “literal” specifier for key equality | Discuss |
+| \#990 | Allow name-char as first character of unquoted | Discuss |
 | \#989 | Simplify syntax character definitions | Discuss |
 | \#988 | Add :percent | Discuss |
-| \#986 | Deduplicate the section "Default Value of `select` Option" | Discuss |
-| \#985 | Drop :currency currencyDisplay=formalSymbol option value | Discuss |
 | \#983 | Drop reference to “registry” | Discuss, Merge |
 | \#923 | Test schema ‘src’ property | Discuss |
 
-## \#\# Topic: Issue review
+## Topic: Schedule, possibility of not being final in v47
+
+*There is some pushback from the ICU-TC to making our spec final in v47. Reserving some time to discuss the status of this.*
+
+## Topic: Semantic skeletons (\#866)
+
+*Shane has requested that we review how to include semantic date/time skeletons in 47*
+
+## Topic: Handling the \`\*\` key vs. literal key value \`\*\` (\#996)
+
+*Mihai raised the issue that the fallback key is not distinct from its literal representation. Eemeli created a PR to address it. Conversation has ensued.*
+
+## Topic: Unquoted Literal Syntax (\#[724](https://github.com/unicode-org/message-format-wg/issues/724))
+
+## Topic: Issue review
 
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
-Currently we have 35 open (was 35 last time).
+Currently we have 38 open (was 36 last time).
 
-* 1 is tagged for 46.1 (Action-Item)  
-* 19 are tagged for 47  
+* 21 are tagged for 47  
 * 3 are tagged “Seek-Feedback-in-Preview”  
 * 6 are tagged “Future”  
 * 14 are `Preview-Feedback`  
 * 1 is `resolve-candidate` and proposed for close.  
-* 3 are `Agenda+` and proposed for discussion.  
+* 4 are `Agenda+` and proposed for discussion (see below)  
 * 0 are ballots
 
 | Issue | Description | Recommendation |
 | ----- | ----- | ----- |
-| [935](https://github.com/unicode-org/message-format-wg/issues/935) | Well-formed vs. valid | Discuss |
+| [935](https://github.com/unicode-org/message-format-wg/issues/935) | Well-formed vs. valid (particularly [https://github.com/unicode-org/message-format-wg/issues/935\#issuecomment-2529306693](https://github.com/unicode-org/message-format-wg/issues/935#issuecomment-2529306693))  | Discuss |
 | [724](https://github.com/unicode-org/message-format-wg/issues/724) | Message Format Unquoted Literals | Discuss |
 | \#865 | TC39-TG5 user study | Discuss |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| \#866 | CLDR semantic datetime skeleton spec is nearly ready and MF2 should use it | Discuss |
 
 ## Topic: AOB?**
 
