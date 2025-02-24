@@ -40,6 +40,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-02-24 MIH, TIM
 * 2025-02-17 RGN
 * 2025-02-10 MED, MRR
 * 2025-02-03 MIH
