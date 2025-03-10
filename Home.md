@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250310T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250317T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -40,6 +40,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-03-10 USA
 * 2025-02-24 MIH, TIM
 * 2025-02-17 RGN
 * 2025-02-10 MED, MRR
@@ -55,35 +56,17 @@ Recent scribes:
 * 2024-11-03 ECH
 * 2024-10-28 HGO
 * 2024-10-21 APP
-* 2024-10-14 MIH
-* 2024-10-07 TIM
-* 2024-09-30 EAO
-* 2024-09-09 HGO
-* 2024-09-02 (no quorum)
-* 2024-08-26 ECH
-* 2024-08-19 MIH, ECH
-* 2024-08-12 RGN
-* 2024-08-05 TIM
-* 2024-07-29 ECH
-* 2024-07-22 HGO
-* 2024-07-15 LCA, USA
-* 2024-07-08 MIH
-* 2024-07-01 TIM
-* 2024-06-24 STA
-* 2024-06-17 ECH
-* 2024-06-10 n/a
-* 2024-06-03 MRR
-(removing pre-2024 history)
+
 
 ## Notes Document for The Upcoming Call
 
-* **2025-03-10** _Regular Teleconference_ https://docs.google.com/document/d/1HismRkeu2K2ZZUhQN1DLrtTxYO-UUGohb3XT860dgoY/edit
+* **2025-03-17** _Regular Teleconference_ https://docs.google.com/document/d/1h7z52uYh5QfW_wCHk6I1v-kB8pAG1Rd5vV35peetUzs/edit
 
 
 
 ## NOTE WELL
 
-The next meeting will be 10 March 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 17 March 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
@@ -112,13 +95,7 @@ Chair: changes to repo, labels, feedback template for post-47
 
 *We need to set goals for the working group since we’ve partly or wholly disposed of the ones we had.*
 
-## Topic: W3C TAG Review
-
-*The W3C TAG has not quite officially completed their review, but the proto-comments are present. Let’s review and respond.*
-
-## Topic: Development, Deployment, and Maintenance of the former “messageformat.dev” (\#1043)
-
-*Luca Casonato kindly donated the documentation site to Unicode. We need to start planning how to maintain, deploy, and manage it.*
+## Topic: Semantic Date/Time Skeletons (#866)
 
 ## Topic: Issue review
 
