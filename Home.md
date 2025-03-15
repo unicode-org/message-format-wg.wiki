@@ -77,52 +77,48 @@ To request that the chair add an *issue* to the agenda, add the label `Agenda+` 
 
 ## Topic: Info Share, Project Planning
 
-Chair: changes to repo, labels, feedback template for post-47
-
 ## Topic: PR Review
 
 *Timeboxed review of items ready for merge.*
 
 | PR | Description | Recommendation |
 | ----- | ----- | ----- |
-| \#1056 | @can-copy can copy | Merge |
-| \#1054 | Make option resolution return something if rv is a fallback value | Discuss |
 | \#1050 | Drop tests relying on u:locale | Discuss |
-| \#1048 | Fix select tests to not presume fallback for formatting | Merge |
-| \#1011 | Require prioritizing syntax and data model errors | Discuss |
 
 ## Topic: Rechartering and Goals (\#1051)
 
-*We need to set goals for the working group since we’ve partly or wholly disposed of the ones we had.*
+*We need to set goals for the working group since we’ve partly or wholly disposed of the ones we had.*  
+[https://github.com/unicode-org/message-format-wg/issues/1051](https://github.com/unicode-org/message-format-wg/issues/1051)
 
-## Topic: Semantic Date/Time Skeletons (#866)
+[https://github.com/unicode-org/message-format-wg/blob/main/docs/goals.md](https://github.com/unicode-org/message-format-wg/blob/main/docs/goals.md)
+
+## Topic: Semantic Date/Time Skeletons (\#866)
+
+*[Shane Carr ሀ](mailto:shane@unicode.org) has requested that we consider the incorporation of semantic date/time skeletons into MF2’s date/time functions. Reserving time to discuss.*
+
+## Topic: Managing the ‘messageformat.dev’/ messageformat.unicode.org site
+
+*Further discussion of how to host and operate the documentation site.*
 
 ## Topic: Issue review
 
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
-Currently we have 40 open (was 39 last time).
+Currently we have 33 open (was 40 last time).
 
-* 0 are tagged for 47  
-* 25 are tagged for 48  
-* 2 are tagged “Seek-Feedback-in-Preview”  
-* 5 are tagged “Future”  
-* 15 are `Preview-Feedback`  
-* 1 is tagged Feedback  
+* 22 are tagged for 48  
+* 3 are tagged “Future”  
+* 13 are `Preview-Feedback`  
+* 2 are tagged Feedback  
 * 0 are `resolve-candidate` and proposed for close.  
-* 4 are `Agenda+` and proposed for discussion (see below)  
+* 3 are `Agenda+` and proposed for discussion (see below)  
 * 0 are ballots
 
 | Issue | Description | Recommendation |
 | ----- | ----- | ----- |
-| \#1052 | \[FEEDBACK\] TAG Review | Discuss |
+| \#866 | CLDR semantic datetime skeleton spec is nearly ready and MF2 should use it | Discuss |
+| \#1043 | Deployment, development, and maintenance of messageformat.unicode.org | Discuss |
 | \#1051 | Plans for v48 | Discuss |
-| \#1043 | Deployment, Development, and Maintenance of “messageformat.dev” | Discuss |
-| \#866 | CLDR semantic datetime skeleton spec is nearly ready and MF2 should use it | Discuss (next week) |
-|  |  |  |
-|  |  |  |
-
-We should review the “seek-feedback-in-preview” and “future” items.
 
 ## Topic: AOB?
 
