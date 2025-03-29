@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat subcommittee. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250324T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250331T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the calendar invite.
 
@@ -40,6 +40,7 @@ Information on joining calls is found in the calendar invite.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-03-24 TIM
 * 2025-03-17 MIH
 * 2025-03-10 USA
 * 2025-02-24 MIH, TIM
@@ -61,12 +62,12 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-03-24** _Regular Teleconference_ https://docs.google.com/document/d/1HhX6Zt0wvGUrvoJjQw714p1jRbNEx9sFKFcqnAi_jVA/edit
+* **2025-03-31** _Regular Teleconference_ https://docs.google.com/document/d/1aPLFOo4nioRMQnhWLFrqXmv9M2MG6FKArIri8qW0opk/edit
 
 
 ## NOTE WELL
 
-The next meeting will be 24 March 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 31 March 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
@@ -83,7 +84,8 @@ To request that the chair add an *issue* to the agenda, add the label `Agenda+` 
 
 | PR | Description | Recommendation |
 | ----- | ----- | ----- |
-| \#1050 | Drop tests relying on u:locale | Discuss |
+| \#1061 | In test suite, drop source from non-fallback formatted parts | Discuss |
+| \#1050 | Add test tags, initial for u: options | Discuss |
 
 ## Topic: Rechartering and Goals (\#1051)
 
@@ -92,31 +94,32 @@ To request that the chair add an *issue* to the agenda, add the label `Agenda+` 
 
 [https://github.com/unicode-org/message-format-wg/blob/main/docs/goals.md](https://github.com/unicode-org/message-format-wg/blob/main/docs/goals.md)
 
-## Topic: Semantic Date/Time Skeletons (\#866)
+## Topic: Inflection Support
 
-*[Shane Carr ሀ](mailto:shane@unicode.org) has requested that we consider the incorporation of semantic date/time skeletons into MF2’s date/time functions. Reserving time to discuss.*
+*Discussion of proposals for inflection support and next steps.*
 
 ## Topic: Managing the ‘messageformat.dev’/ messageformat.unicode.org site
 
 *Further discussion of how to host and operate the documentation site.*
 
+[*https://messageformat.unicode.org/*](https://messageformat.unicode.org/)
+
 ## Topic: Issue review
 
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
-Currently we have 33 open (was 40 last time).
+Currently we have 34 open (was 33 last time).
 
 * 22 are tagged for 48  
 * 3 are tagged “Future”  
 * 13 are `Preview-Feedback`  
 * 2 are tagged Feedback  
 * 0 are `resolve-candidate` and proposed for close.  
-* 3 are `Agenda+` and proposed for discussion (see below)  
+* 2 are `Agenda+` and proposed for discussion (see below)  
 * 0 are ballots
 
 | Issue | Description | Recommendation |
 | ----- | ----- | ----- |
-| \#866 | CLDR semantic datetime skeleton spec is nearly ready and MF2 should use it | Discuss |
 | \#1043 | Deployment, development, and maintenance of messageformat.unicode.org | Discuss |
 | \#1051 | Plans for v48 | Discuss |
 
