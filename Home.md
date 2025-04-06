@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat Working Group of the CLDR-TC. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250331T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250407T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the [calendar invite](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MGk0dDJzZmFtN25vY3JhZDAxMmV2cTVqcDJfMjAyNTAzMzFUMTYzMDAwWiBjXzBlODAwNDZjOWQ5MzdlYTAxNDI0YzE3NjhkMmUzN2U5YTlkNmRmOGFiNjRkZGNhZmY2YTVhNjI3NmUyNGViNDlAZw&tmsrc=c_0e80046c9d937ea01424c1768d2e37e9a9d6df8ab64ddcaff6a5a6276e24eb49%40group.calendar.google.com&scp=ALL).
 
@@ -40,6 +40,7 @@ Information on joining calls is found in the [calendar invite](https://calendar.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-03-31 MIH
 * 2025-03-24 TIM
 * 2025-03-17 MIH
 * 2025-03-10 USA
@@ -62,12 +63,12 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-03-31** _Regular Teleconference_ https://docs.google.com/document/d/1aPLFOo4nioRMQnhWLFrqXmv9M2MG6FKArIri8qW0opk/edit
+* **2025-04-07** _Regular Teleconference_ https://docs.google.com/document/d/1z-dYNF_wNCLr0GgR_7i3rZrf3lJ1_KhHis8xfgICtOo/edit?tab=t.0
 
 
 ## NOTE WELL
 
-The next meeting will be 31 March 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 7 April 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
@@ -84,37 +85,46 @@ To request that the chair add an *issue* to the agenda, add the label `Agenda+` 
 
 | PR | Description | Recommendation |
 | ----- | ----- | ----- |
-| \#1061 | In test suite, drop source from non-fallback formatted parts | Discuss |
-| \#1050 | Add test tags, initial for u: options | Discuss |
+| \#1067 | Semantic skeletons design | Discuss (but probably premature) |
+| \#1066 | Make the Default Bidi Strategy required and default | Discuss |
+| \#1065 | Draft new charter and goals for v49/v50 and beyond | Discuss, Agenda+ |
+| \#1064 | Rebranding Unicode MessageFormat | Discuss |
+| \#1063 | Fix test tags documentation | Merge |
 
-## Topic: Rechartering and Goals (\#1051)
+## Topic: Rechartering and Goals (\#1051) and Rebranding (\#1064)
 
-*We need to set goals for the working group since we’ve partly or wholly disposed of the ones we had.*  
-[https://github.com/unicode-org/message-format-wg/issues/1051](https://github.com/unicode-org/message-format-wg/issues/1051)
+*We need to set goals for the working group since we’ve partly or wholly disposed of the ones we had. To that end, Addison has drafted new goals/charter. He presented these to CLDR-TC, asking for feedback. Let’s review:*  
+[https://github.com/unicode-org/message-format-wg/issues/1051](https://github.com/unicode-org/message-format-wg/issues/1051)  
+[https://github.com/unicode-org/message-format-wg/pull/1065](https://github.com/unicode-org/message-format-wg/pull/1065)   
+[https://github.com/unicode-org/message-format-wg/blob/aphillips-draft-charter/docs/goals.md](https://github.com/unicode-org/message-format-wg/blob/aphillips-draft-charter/docs/goals.md) 
 
-[https://github.com/unicode-org/message-format-wg/blob/main/docs/goals.md](https://github.com/unicode-org/message-format-wg/blob/main/docs/goals.md)
+## Topic: Semantic Skeletons
+
+*Reserving time to discuss the design.*
+
+[https://github.com/unicode-org/message-format-wg/pull/1067](https://github.com/unicode-org/message-format-wg/pull/1067) 
+
+## Topic: Percent Formatting (\#956)
+
+*Reserving time to discuss whether to go with \`:percent\` or whether to use \`:unit unit=percent\` and how to handle percents if unscaled.*
 
 ## Topic: Inflection Support
 
 *Discussion of proposals for inflection support and next steps.*
 
-## Topic: Managing the ‘messageformat.dev’/ messageformat.unicode.org site
-
-*Further discussion of how to host and operate the documentation site.*
-
-[*https://messageformat.unicode.org/*](https://messageformat.unicode.org/)
+Baha sent us this proposal: [https://docs.google.com/document/d/1ByapCVm0Fge\_X3oPAi8NHtJl03ZFMj-NjXxgmAgJBaM/edit?usp=sharing](https://docs.google.com/document/d/1ByapCVm0Fge_X3oPAi8NHtJl03ZFMj-NjXxgmAgJBaM/edit?usp=sharing) 
 
 ## Topic: Issue review
 
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
-Currently we have 34 open (was 33 last time).
+Currently we have 34 open (was 34 last time).
 
 * 22 are tagged for 48  
 * 3 are tagged “Future”  
 * 13 are `Preview-Feedback`  
 * 2 are tagged Feedback  
-* 0 are `resolve-candidate` and proposed for close.  
+* 1 is `resolve-candidate` and proposed for close.  
 * 2 are `Agenda+` and proposed for discussion (see below)  
 * 0 are ballots
 
@@ -122,6 +132,7 @@ Currently we have 34 open (was 33 last time).
 | ----- | ----- | ----- |
 | \#1043 | Deployment, development, and maintenance of messageformat.unicode.org | Discuss |
 | \#1051 | Plans for v48 | Discuss |
+
 
 ## Topic: AOB?
 
