@@ -142,9 +142,9 @@ What is the status of our various design docs?
 
 |                   Doc                  |                                                                  Description                                                                 |            Status           |
 |--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------:|
-| dataflow-composability                 | Data Flow for Composable Functions                                                                                                           | Proposed (Obsolete?)         |
-| maintaining-registry                   | Maintaining the function registry                                                                                                            | Proposed, Discuss            |
-| number-selection                       | Define how selection on numbers happens                                                                                                      | Revision Proposed            |
+| semantic-skeletons                     | Addition of semantic skeletons to date/time formatting  | Proposed |
+| maintaining-registry                   | Maintaining the function registry                                                                                                            | Needs Attention              |
+| number-selection                       | Define how selection on numbers happens                                                                                                      | Needs Attention              |
 
 
 <details>
@@ -152,6 +152,7 @@ What is the status of our various design docs?
 
 |                   Doc                  |                                                                  Description                                                                 |            Status           |
 |--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------|:---------------------------:|
+| dataflow-composability                 | Data Flow for Composable Functions                                                                                                           | Obsolete                    |
 | function-composition-part-1            | Function Composition                                                                                                                         | Obsolete                    |
 | beauty-contest                         | Choose between   syntax options                                                                                                              | Obsolete                    |
 | selection-matching-options             | Selection Matching Options (ballot)                                                                                                          | Obsolete                    |
