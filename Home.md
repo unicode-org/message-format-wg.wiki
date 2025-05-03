@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat Working Group of the CLDR-TC. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250428T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250505T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the [calendar invite](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MGk0dDJzZmFtN25vY3JhZDAxMmV2cTVqcDJfMjAyNTAzMzFUMTYzMDAwWiBjXzBlODAwNDZjOWQ5MzdlYTAxNDI0YzE3NjhkMmUzN2U5YTlkNmRmOGFiNjRkZGNhZmY2YTVhNjI3NmUyNGViNDlAZw&tmsrc=c_0e80046c9d937ea01424c1768d2e37e9a9d6df8ab64ddcaff6a5a6276e24eb49%40group.calendar.google.com&scp=ALL).
 
@@ -40,6 +40,7 @@ Information on joining calls is found in the [calendar invite](https://calendar.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-04-28 MIH <- let's give him a break
 * 2025-04-21 MIH
 * 2025-04-07 USA
 * 2025-03-31 MIH
@@ -65,12 +66,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-04-28** _Regular Teleconference_ https://docs.google.com/document/d/18ac37Vk2-DTTdQkY-ia15gYdd0-XMij6VrhLiBNGXgk/edit 
-
+* **2025-05-05** _Regular Teleconference_ https://docs.google.com/document/d/18ac37Vk2-DTTdQkY-ia15gYdd0-XMij6VrhLiBNGXgk/edit
 
 ## NOTE WELL
 
-The next meeting will be 28 April 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 5 May 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
@@ -88,46 +88,44 @@ To request that the chair add an *issue* to the agenda, add the label `Agenda+` 
 | PR | Description | Recommendation |
 | ----- | ----- | ----- |
 | \#1071 | Currency and unit conformance | Discuss |
-| \#1070 | Allow clamping of digit size options | Discuss, Merge? |
+| \#1070 | Allow clamping of digit size options | Discuss |
 | \#1068 | Design document for percent formatting | Discuss |
 | \#1067 | Semantic skeletons design | Discuss |
 | \#1065 | Draft new charter and goals for v49/v50 and beyond | Discuss |
-|  |  |  |
+
+## Topic: Currency and Unit Conformance
+
+*… and the related topic of option resolved value transitivity. This will be the primary focus of this call.*
+
+## Topic: Digit size option clamping
+
+*In the last call, MIH had an action to add text saying all bad options deliver up a Bad Option error. We still need to resolve the normative text about clamping.*
 
 ## Topic: Semantic Skeletons
 
-*Reserving time to discuss the design.*
+*Let’s discuss next steps in completing the design.*
 
-[https://github.com/unicode-org/message-format-wg/pull/1067](https://github.com/unicode-org/message-format-wg/pull/1067)   
-[https://github.com/unicode-org/message-format-wg/pull/1067/files?short\_path=ee0a5f2\#diff-ee0a5f2b733a9fdd85ab9880271f9f036decc3910f560655df115e939ed168e4](https://github.com/unicode-org/message-format-wg/pull/1067/files?short_path=ee0a5f2#diff-ee0a5f2b733a9fdd85ab9880271f9f036decc3910f560655df115e939ed168e4)
-
-## Topic: Percent Formatting (\#956)
-
-*Reserving time to discuss whether to go with \`:percent\` or whether to use \`:unit unit=percent\` and how to handle percents if unscaled.*
-
-## 
+https://github.com/unicode-org/message-format-wg/pull/1067  
 
 ## Topic: Issue review
 
 [https://github.com/unicode-org/message-format-wg/issues](https://github.com/unicode-org/message-format-wg/issues)
 
-Currently we have 30 open (was 31 last time).
+Currently we have 28 open (was 33 last time).
 
-* 20 are tagged for 48  
+* 19 are tagged for 48  
 * 3 are tagged “Future”  
-* 2 are `PR needed` and in need of a PR  
 * 13 are `Preview-Feedback`  
-* 2 are tagged Feedback  
-* 1 is `resolve-candidate` and proposed for close.  
+* 1 is tagged Feedback  
+* 0 are `resolve-candidate` and proposed for close.  
 * 3 are `Agenda+` and proposed for discussion (see below)  
 * 0 are ballots
 
 | Issue | Description | Recommendation |
 | ----- | ----- | ----- |
+| \#866 | CLDR semantic datetime skeleton spec is nearly ready and MF2 should use it | Discuss |
+| \#978 | Interoperability concerns and normative-optional features | Discuss |
 | \#1051 | Plans for v48 | Discuss |
-| \#978 | Interop concerns and normative-optional features | Discuss |
-| \#866 | Semantic date/time skeletons | PR design in progress |
-
 
 ## Topic: AOB?
 
