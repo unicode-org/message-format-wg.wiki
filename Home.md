@@ -95,11 +95,11 @@ To request that the chair add an *issue* to the agenda, add the label `Agenda+` 
 
 ## Topic: Working Group Charter and Goals
 
-## *The proposed working group charter and proposed goals have been available for a few weeks. Having completed a ballot, let’s resolve any issues and submit to the TC.*
+*The proposed working group charter and proposed goals have been available for a few weeks. Having completed a ballot, let’s resolve any issues and submit to the TC.*
 
 ## Topic: Percent Formatting (\#1068)
 
-*Not having achieved consensus previously, let’s discuss the options or proceed to a ballot. In the previous calls we reintroduced \`style=percent\`. Eemeli does not want \`:integer\` to include \`style=percent\`. It’s unclear if \`:unit unit=percent\` has consensus support or not. We have not yet established a clear split-vs-lump policy or criteria for functions, so \`:percent\` might still be a possibility.*
+_Not having achieved consensus previously, let’s discuss the options or proceed to a ballot. In the previous calls we reintroduced \`style=percent\`. Some delegates do not want \`:integer\` to include \`style=percent\`. It’s unclear if \`:unit unit=percent\` has consensus support or not. We have not yet established a clear split-vs-lump policy or criteria for functions, so \`:percent\` might still be a possibility._
 
 ## Topic: Semantic Skeletons
 
