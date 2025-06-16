@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat Working Group of the CLDR-TC. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250609T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250616T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the [calendar invite](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MGk0dDJzZmFtN25vY3JhZDAxMmV2cTVqcDJfMjAyNTAzMzFUMTYzMDAwWiBjXzBlODAwNDZjOWQ5MzdlYTAxNDI0YzE3NjhkMmUzN2U5YTlkNmRmOGFiNjRkZGNhZmY2YTVhNjI3NmUyNGViNDlAZw&tmsrc=c_0e80046c9d937ea01424c1768d2e37e9a9d6df8ab64ddcaff6a5a6276e24eb49%40group.calendar.google.com&scp=ALL).
 
@@ -69,11 +69,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-06-09** _Regular Teleconference_ https://docs.google.com/document/d/1b7Kg0L2SwVQXiXjezSReRJXzf6ut8a6PdGP837R2sOo/edit
+* **2025-06-16** _Regular Teleconference_ https://docs.google.com/document/d/1b7Kg0L2SwVQXiXjezSReRJXzf6ut8a6PdGP837R2sOo/edit
 
 ## NOTE WELL
 
-The next meeting will be 9 June 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 16 June 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
