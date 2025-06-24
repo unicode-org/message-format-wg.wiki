@@ -40,7 +40,8 @@ Information on joining calls is found in the [calendar invite](https://calendar.
 This block reserved for scribe rotation.
 
 Recent scribes:
-* 2026-06-02 RGN
+* 2025-06-23 MIH
+* 2025-06-02 RGN
 * 2025-05-12 TIM
 * 2025-05-05 MIH <- it's getting embarrassing folks
 * 2025-04-28 MIH <- let's give him a break
@@ -69,11 +70,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-06-16** _Regular Teleconference_ https://docs.google.com/document/d/1b7Kg0L2SwVQXiXjezSReRJXzf6ut8a6PdGP837R2sOo/edit
+* **2025-06-30** _Regular Teleconference_ https://docs.google.com/document/d/1dlkPADe4oIzCU2Hh7fDl6jnf9KSvQg0SbCHNUmofNSc/edit
 
 ## NOTE WELL
 
-The next meeting will be 16 June 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 30 June 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
