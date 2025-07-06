@@ -31,7 +31,7 @@ To contribute to this work, in addition to the above:
 This is the agenda document for upcoming calls of the MessageFormat Working Group of the CLDR-TC. We normally meet _weekly_ 
 on Mondays at 9:30 Pacific (`America/Los_Angeles`). This is currently UTC+7. 
 
-See [here](https://www.timeanddate.com/worldclock/converter.html?iso=20250616T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
+See [here](https://www.timeanddate.com/worldclock/converter.html?iso=202500707T163000&p1=224&p2=248&p3=136&p4=179&p5=33&p6=101&p7=268) for your local time.
 
 Information on joining calls is found in the [calendar invite](https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=MGk0dDJzZmFtN25vY3JhZDAxMmV2cTVqcDJfMjAyNTAzMzFUMTYzMDAwWiBjXzBlODAwNDZjOWQ5MzdlYTAxNDI0YzE3NjhkMmUzN2U5YTlkNmRmOGFiNjRkZGNhZmY2YTVhNjI3NmUyNGViNDlAZw&tmsrc=c_0e80046c9d937ea01424c1768d2e37e9a9d6df8ab64ddcaff6a5a6276e24eb49%40group.calendar.google.com&scp=ALL).
 
@@ -40,6 +40,7 @@ Information on joining calls is found in the [calendar invite](https://calendar.
 This block reserved for scribe rotation.
 
 Recent scribes:
+* 2025-06-30 RGN
 * 2025-06-23 MIH
 * 2025-06-02 RGN
 * 2025-05-12 TIM
@@ -70,11 +71,11 @@ Recent scribes:
 
 ## Notes Document for The Upcoming Call
 
-* **2025-06-30** _Regular Teleconference_ https://docs.google.com/document/d/1dlkPADe4oIzCU2Hh7fDl6jnf9KSvQg0SbCHNUmofNSc/edit
+* **2025-07-07** _Regular Teleconference_ https://docs.google.com/document/d/1Y2BoqtWjEdEgOe9x0gJe8tlIDnxZrOT8JggnO8TiHio/edit
 
 ## NOTE WELL
 
-The next meeting will be 30 June 2025 and is a regular **_WG Teleconference_** call.
+The next meeting will be 7 July 2025 and is a regular **_WG Teleconference_** call.
 
 ## Homework
 
@@ -91,23 +92,17 @@ To request that the chair add an *issue* to the agenda, add the label `Agenda+` 
 
 | PR | Description | Recommendation |
 | ----- | ----- | ----- |
+| \#1084 | Fix contradiction in markup resolution | Discuss |
+| \#1083 | Include :date, :datetime, and :time with minimal options | Discuss |
+| \#1078 | Define time zone values and conversions | Discuss |
+| \#1077 | Include :datetime, :date, and :time with style options only | Discuss |
+| \#1076 | Make expErrors use an array (and only an array) | Discuss |
 | \#1068 | Design document for percent formatting | Merge |
 | \#1067 | Semantic skeletons design | Discuss |
-| \#1065 | Draft new charter and goals for v49/v50 and beyond | Discuss, Agenda+ |
 
-## Topic: Working Group Charter and Goals
+## Topic: v48 datetime/date/time formatting
 
-*The proposed working group charter and proposed goals have been available for a few weeks. Having completed a ballot, let’s resolve any issues and submit to the TC.*
-
-## Topic: Percent Formatting (\#1068)
-
-_Not having achieved consensus previously, let’s discuss the options or proceed to a ballot. In the previous calls we reintroduced \`style=percent\`. Some delegates do not want \`:integer\` to include \`style=percent\`. It’s unclear if \`:unit unit=percent\` has consensus support or not. We have not yet established a clear split-vs-lump policy or criteria for functions, so \`:percent\` might still be a possibility._
-
-## Topic: Semantic Skeletons
-
-*Let’s discuss next steps in completing the design.*
-
-[https://github.com/unicode-org/message-format-wg/pull/1067](https://github.com/unicode-org/message-format-wg/pull/1067)   
+## Topic: Percent formatting
 
 ## Topic: Issue review
 
@@ -115,22 +110,19 @@ _Not having achieved consensus previously, let’s discuss the options or procee
 
 Currently we have 27 open (was 26 last time).
 
-* 17 are tagged for 48  
+* 19 are tagged for 48  
 * 3 are tagged “Future”  
 * 10 are `Preview-Feedback`  
-* 2 are tagged Feedback  
+* 1 is tagged Feedback  
 * 2 are `resolve-candidate` and proposed for close.  
-* 4 are `Agenda+` and proposed for discussion (see below)  
-* 2 are `PR-Needed` and need a pull request  
-* 1 is a ballot (\!\!)
+* 2 are `Agenda+` and proposed for discussion (see below)  
+* 1 is `PR-Needed` and needs a pull request  
+* 0 are ballots
 
 | Issue | Description | Recommendation |
 | ----- | ----- | ----- |
 | \#866 | CLDR semantic datetime skeleton spec is nearly ready and MF2 should use it | Discuss |
 | \#978 | Interoperability concerns and normative-optional features | Discuss |
-| \#1051 | Plans for v48 | Close? |
-| \#1074 | \[^BALLOT^\] Approve the new MFWG charter | Discuss |
-
 
 
 ## Topic: AOB?
